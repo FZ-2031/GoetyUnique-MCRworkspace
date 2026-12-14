@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "goety_unique:chiseled_polished_obsidian"
+    },
+    "b": {
+      "item": "minecraft:respawn_anchor"
+    }
+  },
+  "result": {
+    "item": "goety_unique:obsidian_light",
+    "count": 8
+  }
+}

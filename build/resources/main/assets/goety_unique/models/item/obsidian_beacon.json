@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "goety_unique:item/obsb"
+  },
+  "render_type": "translucent"
+}

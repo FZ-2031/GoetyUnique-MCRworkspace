@@ -1,0 +1,18 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\Users\zuowe\.mcreator\gradle\jdks\eclipse_adoptium-17-amd64-windows.2\bin\java.exe
+ - -jar
+ - C:\Users\zuowe\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\mergetool\1.1.7\3d41564f78f123d64573cae7948014baf3aaba3f\mergetool-1.1.7-fatjar.jar
+ - --client
+ - C:\Users\zuowe\.mcreator\gradle\caches\neoformruntime\intermediate_results\stripClient_fed9113f31c9b80c774757b5c9c7387b2b057075_output.jar
+ - --server
+ - C:\Users\zuowe\.mcreator\gradle\caches\neoformruntime\intermediate_results\stripServer_6c966a429bc6260787e30fcef55c3f4af6929214_output.jar
+ - --ann
+ - 1.20.1
+ - --output
+ - ./output.jar
+ - --inject
+ - false
+--------------------------------------------------------------------------------
+

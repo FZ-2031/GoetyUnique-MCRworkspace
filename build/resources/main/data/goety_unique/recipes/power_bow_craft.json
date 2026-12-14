@@ -1,0 +1,34 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "minecraft:bow"
+  },
+  "craftType": "forge",
+  "soulCost": 1,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "goety:haunted_planks"
+    },
+    {
+      "item": "goety_unique:forging_core"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "item": "goety:launch_focus"
+    }
+  ],
+  "result": {
+    "item": "goety_unique:power_bow",
+    "count": 1
+  }
+}

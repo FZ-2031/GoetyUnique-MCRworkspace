@@ -1,0 +1,7 @@
+{
+  "parent": "goety_unique:custom/voidquiver",
+  "textures": {
+    "5": "goety_unique:block/voidquiver3",
+    "particle": "goety_unique:item/voidquiver3"
+  }
+}

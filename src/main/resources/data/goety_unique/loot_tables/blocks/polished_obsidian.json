@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "goety_unique:blocks/polished_obsidian",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety_unique:polished_obsidian"
+        }
+      ]
+    }
+  ]
+}

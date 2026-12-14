@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "Items.FIREWORK_CHARGE"
+      },
+      {
+        "value": "Items.FIREWORKS"
+      },
+      {
+        "value": "Items.FIREWORK_CHARGE"
+      },
+      {
+        "value": "Items.FIREWORKS"
+      },
+      {
+        "value": "Blocks.STONE#2"
+      },
+      {
+        "value": "Items.FIREWORKS"
+      },
+      {
+        "value": "Items.FIREWORK_CHARGE"
+      },
+      {
+        "value": "Items.FIREWORKS"
+      },
+      {
+        "value": "Items.FIREWORK_CHARGE"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:GiantFireworkRocket"
+    },
+    "name": "gfr_craft_2",
+    "namespace": "mod"
+  }
+}

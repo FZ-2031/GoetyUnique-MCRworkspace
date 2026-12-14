@@ -1,0 +1,8 @@
+{
+  "_fv": 79,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable type=\"Entity\" id=\"e\">e</variable></variables><block type=\"entity_haspotioneffect\" x=\"430\" y=\"116\"><field name=\"potion\">CUSTOM:Overcharge</field></block><block type=\"event_trigger\" deletable=\"false\" x=\"63\" y=\"238\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"variables_set_entity\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" is_player_var=\"false\" has_entity=\"false\"></mutation><field name=\"VAR\">local:e</field><value name=\"VAL\"><block type=\"entity_from_deps\"></block></value><next><block type=\"return_logic\"><value name=\"return\"><block type=\"java_code_get\"><field name=\"CODE\">((java.util.function.Supplier&lt;Boolean&gt;) () -&gt; {&amp;#10;    net.minecraft.world.phys.HitResult _hit = entity.pick(8.0D, 1.0F, false);&amp;#10;    if (_hit instanceof net.minecraft.world.phys.BlockHitResult _bhit)&amp;#10;        return entity.level().getBlockState(_bhit.getBlockPos()).getBlock()&amp;#10;            == net.mcreator.goetyunique.init.GoetyUniqueModBlocks.OBSIDIAN_BEACON.get();&amp;#10;    return false;&amp;#10;}).get()&amp;#10;</field></block></value></block></next></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goetydelight:cursed_ingot_knife"
+  },
+  "craftType": "forge",
+  "soulCost": 1,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "goety:soul_heal_focus"
+    },
+    {
+      "item": "goety_unique:forging_core"
+    },
+    {
+      "item": "goety:soul_ruby"
+    },
+    {
+      "tag": "forge:gems/diamond"
+    }
+  ],
+  "result": {
+    "item": "goety_unique:cacaphonous_cleaver",
+    "count": 1
+  }
+}

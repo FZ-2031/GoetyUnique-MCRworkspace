@@ -1,0 +1,9 @@
+{
+  "type": "goety:cursed_infuser_recipes",
+  "ingredient": { "item": "goety_unique:polished_obsidian" },
+  "result": "cataclysm:obsidian_bricks",
+  "cookingTime": 20,
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "cataclysm" }
+  ]
+}

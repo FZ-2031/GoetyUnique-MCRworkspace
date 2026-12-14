@@ -1,0 +1,46 @@
+{
+  "_fv": 79,
+  "_type": "enchantment",
+  "definition": {
+    "name": "Reinforcement",
+    "supportedSlots": "any",
+    "weight": 10,
+    "anvilCost": 2,
+    "maxLevel": 3,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      {
+        "value": "CUSTOM:ElitePowerBow"
+      },
+      {
+        "value": "CUSTOM:SoulCrossbow"
+      },
+      {
+        "value": "CUSTOM:LightningQuiver"
+      },
+      {
+        "value": "CUSTOM:VoidQuiver"
+      },
+      {
+        "value": "CUSTOM:CorruptedCrossbow"
+      },
+      {
+        "value": "CUSTOM:CacaphonousCleaver"
+      },
+      {
+        "value": "CUSTOM:Darkshard"
+      },
+      {
+        "value": "CUSTOM:CursedRanger.body"
+      },
+      {
+        "value": "CUSTOM:CloseRanger"
+      }
+    ],
+    "isTreasureEnchantment": false,
+    "isCurse": false,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": true
+  }
+}

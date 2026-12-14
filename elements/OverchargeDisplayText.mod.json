@@ -1,0 +1,8 @@
+{
+  "_fv": 79,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"event_trigger\" x=\"54\" y=\"133\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"return_string\"><value name=\"return\"><block type=\"text_join\"><mutation items=\"2\"/><value name=\"ADD0\"><block type=\"get_localized_text\"><value name=\"key\"><block type=\"text\"><field name=\"TEXT\">hud.goety_unique.overcharge</field></block></value></block></value><value name=\"ADD1\"><block type=\"text_format_number\"><value name=\"number\"><block type=\"entity_nbt_num_get\"><value name=\"entity\"><block type=\"entity_from_deps\"/></value><value name=\"tagName\"><block type=\"text\"><field name=\"TEXT\">overchargelevels</field></block></value></block></value><value name=\"format\"><block type=\"text\"><field name=\"TEXT\">##.##</field></block></value></block></value></block></value></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

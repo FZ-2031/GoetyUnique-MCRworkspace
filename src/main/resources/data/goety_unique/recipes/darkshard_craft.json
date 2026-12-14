@@ -1,0 +1,10 @@
+{
+  "type": "goety:brazier",
+  "ingredients": [
+    { "item": "minecraft:iron_sword" },
+    { "item": "goety:resonance_crystal" },
+    { "item": "goety_unique:amethyst_alloy_ingot" }
+  ],
+  "result": { "item": "goety_unique:darkshard", "count": 1 },
+  "soulCost": 500
+}

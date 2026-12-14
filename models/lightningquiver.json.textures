@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "lightningquiver"
+      },
+      "name": "default"
+    },
+    "activated": {
+      "map": {
+        "1": "lightningquiveractivate"
+      },
+      "name": "activated"
+    },
+    "ranout": {
+      "map": {
+        "1": "lightningquiverranout"
+      },
+      "name": "ranout"
+    }
+  }
+}

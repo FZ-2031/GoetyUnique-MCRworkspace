@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "goety_unique:spike_pattern_obsidian_light",
+    "goety_unique:monstrosity_pattern_obsidian_light",
+    "goety_unique:halo_pattern_obsidian_light",
+    "goety_unique:hunger_pattern_obsidian_light",
+    "goety_unique:snout_pattern_obsidian_light",
+    "goety_unique:obsidian_light"
+  ]
+}

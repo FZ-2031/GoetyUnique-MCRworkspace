@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "5": "voidquiver"
+      },
+      "name": "default"
+    },
+    "activated": {
+      "map": {
+        "5": "voidquiver3"
+      },
+      "name": "activated"
+    },
+    "runout": {
+      "map": {
+        "5": "voidquiverrunout"
+      },
+      "name": "runout"
+    }
+  }
+}

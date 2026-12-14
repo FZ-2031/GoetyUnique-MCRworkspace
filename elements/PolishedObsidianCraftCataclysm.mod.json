@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "TAG:forge:gems/amethyst"
+      },
+      {
+        "value": "TAG:forge:gems/amethyst"
+      },
+      {
+        "value": "TAG:forge:gems/amethyst"
+      },
+      {
+        "value": "TAG:forge:gems/amethyst"
+      },
+      {
+        "value": "CUSTOM:ForgingCore"
+      },
+      {
+        "value": "Items.ECHO_SHARD"
+      },
+      {
+        "value": "Items.ECHO_SHARD"
+      },
+      {
+        "value": "Items.ECHO_SHARD"
+      },
+      {
+        "value": "Items.ECHO_SHARD"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:AmethystAlloyIngot"
+    },
+    "name": "polished_obsidian_craft_cataclysm",
+    "namespace": "mod"
+  }
+}

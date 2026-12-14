@@ -1,0 +1,123 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "goety_unique:item/elitepowerbow1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 1
+      },
+      "model": "goety_unique:item/elite_power_bow_0"
+    },
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 2
+      },
+      "model": "goety_unique:item/elite_power_bow_1"
+    },
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 3
+      },
+      "model": "goety_unique:item/elite_power_bow_2"
+    },
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 4
+      },
+      "model": "goety_unique:item/elite_power_bow_3"
+    },
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 4,
+        "goety_unique:elite_power_bow_levels": 2
+      },
+      "model": "goety_unique:item/elite_power_bow_4"
+    },
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 4,
+        "goety_unique:elite_power_bow_levels": 3
+      },
+      "model": "goety_unique:item/elite_power_bow_5"
+    },
+    {
+      "predicate": {
+        "goety_unique:elite_power_bow_ticks": 4,
+        "goety_unique:elite_power_bow_levels": 4
+      },
+      "model": "goety_unique:item/elite_power_bow_6"
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -80,
+        260,
+        -40
+      ],
+      "translation": [
+        -1,
+        -2,
+        2.5
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -80,
+        -280,
+        40
+      ],
+      "translation": [
+        -1,
+        -2,
+        2.5
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

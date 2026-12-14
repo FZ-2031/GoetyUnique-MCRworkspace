@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "goety_unique:polished_obsidian_slab"
+    }
+  },
+  "result": {
+    "item": "goety_unique:chiseled_polished_obsidian",
+    "count": 1
+  }
+}

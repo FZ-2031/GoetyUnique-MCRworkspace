@@ -1,0 +1,47 @@
+{
+  "name": "Quivers",
+  "icon": "minecraft:arrow",
+  "category": "goety:goetyunique/crafts",
+   "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The quivers can make your arrows give powerful effects. They slowly release arrows into your inventory, after you shift right-clicked to activate them. Enchant with Reinforcement to make the effects more powerful and persistant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "To fill them, shift right-click to open the fletching table with both hands empty. Put any arrow into the first slot, quivers into the second, and a specific material into the third. When the button is pressed, all arrows go into your quiver, and it will consume one material in the third slot."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_unique:lighting_quiver",
+      "title": "Lightning Quiver",
+      "link_recipe": true,
+      "text": "Produces thundering arrows that give the storm's wrath effect. The material required to fill it is a copper block."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:lightning_quiver_craft"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_unique:void_quiver",
+      "title": "Void Quiver",
+      "link_recipe": true,
+      "text": "Produces void arrows that give the void touched effect.The material required to fill it is a void block."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:void_quiver_craft"
+    },
+   {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Capacity",
+      "text": "This enchantment allows your quiver to hold more arrows. Without the enchantment there could be only 16, and each level increases the capacity by 16."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:void_quiver": 5,
+    "goety_unique:lightning_quiver":3
+  }
+}

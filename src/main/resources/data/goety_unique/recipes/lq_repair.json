@@ -1,0 +1,6 @@
+{
+  "type": "goety_unique:quiver_repair",
+  "quiver": { "item": "goety_unique:void_quiver" },
+  "stacked_item": { "tag": "minecraft:arrows" },
+  "single_item": { "item": "goety:void_block" }
+}

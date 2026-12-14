@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "goety_unique:block/chiseled_polished_obsidian_2",
+    "up": "goety_unique:block/chiseled_polished_obsidian_2",
+    "north": "goety_unique:block/chiseled_polished_obsidian_2",
+    "east": "goety_unique:block/chiseled_polished_obsidian_2",
+    "south": "goety_unique:block/chiseled_polished_obsidian_2",
+    "west": "goety_unique:block/chiseled_polished_obsidian_2",
+    "particle": "goety_unique:block/chiseled_polished_obsidian_2"
+  },
+  "render_type": "solid"
+}

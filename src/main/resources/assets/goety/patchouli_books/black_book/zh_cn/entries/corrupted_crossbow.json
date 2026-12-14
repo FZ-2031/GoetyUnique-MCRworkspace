@@ -1,0 +1,23 @@
+{
+  "name": "腐化弩",
+  "icon": "goety_unique:corrupted_crossbow",
+  "category": "goety:goetyunique/crafts",
+  "advancement": "goety:goety/gain_night_beacon"
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "这把弩允许你释放腐化聚晶的力量，无视无敌帧且灵魂消耗更少。发射所装填的箭矢的同时，将发射小型的腐化光束，灵魂不足时将光束替换为使徒的死亡之箭。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:corrupted_crossbow_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "附魔强化来提高光束数量，但是每两级附魔只能增加一道光束。"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:corrupted_crossbow": 2
+  }
+}

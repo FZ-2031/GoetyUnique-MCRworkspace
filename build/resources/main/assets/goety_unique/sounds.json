@@ -1,0 +1,146 @@
+{
+  "entity.soulbolt.shoot": {
+    "subtitle": "subtitles.entity.soulbolt.shoot",
+    "sounds": [
+      {
+        "name": "goety_unique:soulboltfire",
+        "stream": false
+      }
+    ]
+  },
+  "entity.soulbolt.hit": {
+    "subtitle": "subtitles.entity.soulbolt.hit",
+    "sounds": [
+      {
+        "name": "goety_unique:soulboltimpact_2",
+        "stream": false
+      }
+    ]
+  },
+  "entity.thunder_arrow.shoot": {
+    "subtitle": "subtitles.entity.thunder_arrow.shoot",
+    "sounds": [
+      {
+        "name": "goety_unique:thunderarrow",
+        "stream": false
+      }
+    ]
+  },
+  "entity.void_arrow.shoot": {
+    "subtitle": "subtitles.entity.void_arrow.shoot",
+    "sounds": [
+      {
+        "name": "goety_unique:voidarrow",
+        "stream": false
+      }
+    ]
+  },
+  "entity.minicorruptionbeam.shoot": {
+    "subtitle": "subtitles.entity.minicorruptionbeam.shoot",
+    "sounds": [
+      {
+        "name": "goety_unique:corruptedcrossbow",
+        "stream": false
+      }
+    ]
+  },
+  "block.beacon.open": {
+    "subtitle": "subtitles.block.beacon.open",
+    "sounds": [
+      {
+        "name": "goety_unique:beaconopen",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.power_bow": {
+    "subtitle": "subtitles.block.dark_altar.pick.power_bow",
+    "sounds": [
+      {
+        "name": "goety_unique:powerbowpick",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.elite_power_bow": {
+    "subtitle": "subtitles.block.dark_altar.pick.elite_power_bow",
+    "sounds": [
+      {
+        "name": "goety_unique:epbpick",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.soul_crossbow": {
+    "subtitle": "subtitles.block.dark_altar.pick.soul_crossbow",
+    "sounds": [
+      {
+        "name": "goety_unique:soulcrossbowpick",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.corrupted_crossbow": {
+    "subtitle": "subtitles.block.dark_altar.pick.corrupted_crossbow",
+    "sounds": [
+      {
+        "name": "goety_unique:corruptedcrossbowpick",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.claymore": {
+    "subtitle": "subtitles.block.dark_altar.pick.claymore",
+    "sounds": [
+      {
+        "name": "goety_unique:claymorepick",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.soul_heal": {
+    "subtitle": "subtitles.block.dark_altar.pick.soul_heal",
+    "sounds": [
+      {
+        "name": "goety_unique:soulheal",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.lightning_quiver": {
+    "subtitle": "subtitles.block.dark_altar.pick.lightning_quiver",
+    "sounds": [
+      {
+        "name": "goety_unique:thunderquiver",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.void_quiver": {
+    "subtitle": "subtitles.block.dark_altar.pick.void_quiver",
+    "sounds": [
+      {
+        "name": "goety_unique:voidquiver",
+        "stream": false
+      }
+    ]
+  },
+  "item.powerbow.shoot": {
+    "subtitle": "subtitles.item.powerbow.shoot",
+    "sounds": [
+      {
+        "name": "goety_unique:pbshoot",
+        "stream": false
+      }
+    ]
+  },
+  "item.eiltepowerbow.shoot": {
+    "subtitle": "subtitles.item.eiltepowerbow.shoot",
+    "sounds": [
+      {
+        "name": "goety_unique:epbshoot",
+        "stream": false
+      }
+    ]
+  }
+}

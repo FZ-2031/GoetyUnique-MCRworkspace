@@ -1,0 +1,76 @@
+plugins {
+    id 'eclipse'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.115'
+}
+
+version = '1.0'
+base.archivesName = "modid"
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+legacyForge {
+    version = "1.20.1-47.4.29"
+
+    runs {
+        client {
+            client()
+
+            def mcreatorJvmOptions = System.getenv('MCREATOR_JVM_OPTIONS')
+            if (mcreatorJvmOptions) {
+                mcreatorJvmOptions.split("\\s+").findAll { it.trim() }.each { arg ->
+                    jvmArgument(arg)
+                }
+            }
+        }
+        server {
+            server()
+        }
+
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        mcreator {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+mixin {
+    if (file("src/main/resources/goety_unique.mixins.json").exists()) {
+        add sourceSets.main, "goety_unique.refmap.json"
+        config "goety_unique.mixins.json"
+    }
+}
+
+dependencies {
+    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:0.5.0"))
+   implementation(jarJar("io.github.llamalad7:mixinextras-forge:0.5.0"))
+
+}
+
+jar {
+    if (file("src/main/resources/goety_unique.mixins.json").exists()) {
+        manifest.attributes([
+                "MixinConfigs": "goety_unique.mixins.json"
+        ])
+    }
+}
+
+apply from: 'mcreator.gradle'
+// ===== 用户定制：外部依赖（MCreator 版本更新后需重新粘贴）=====
+repositories {
+    maven { url "https://www.cursemaven.com" }
+}
+
+dependencies {
+    compileOnly "curse.maven:goety-586095:9170420"
+    compileOnly "curse.maven:curios-309927:6418456"
+}

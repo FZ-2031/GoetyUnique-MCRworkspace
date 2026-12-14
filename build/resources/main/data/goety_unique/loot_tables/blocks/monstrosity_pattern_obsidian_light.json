@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "goety_unique:blocks/monstrosity_pattern_obsidian_light",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety_unique:monstrosity_pattern_obsidian_light"
+        }
+      ]
+    }
+  ]
+}

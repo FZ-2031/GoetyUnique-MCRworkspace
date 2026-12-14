@@ -1,0 +1,6 @@
+{
+  "type": "goety_unique:quiver_repair",
+  "quiver": { "item": "goety_unique:lightning_quiver" },
+  "stacked_item": { "tag": "minecraft:arrows" },
+  "single_item": { "tag":"forge:storage_blocks/copper"}
+}

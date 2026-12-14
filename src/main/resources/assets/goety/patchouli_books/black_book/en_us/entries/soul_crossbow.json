@@ -1,0 +1,22 @@
+{
+  "name": "Soul Crossbow",
+  "icon": "goety_unique:soul_crossbow",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It was the dream of so much to never have to worry about arrows for ranged weapons, in addition not making their items bear the curse of the impossibility of experience mending. Now with the power of souls you can make it true."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:soul_crossbow_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "What's more, it deals magic damage, ignoring I-frames. However, its soul cost increases by the maximum lavel of the Soul Eater enchantment among all items you hold. You cannot use it with unenough souls."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:soul_crossbow": 2
+  }
+}

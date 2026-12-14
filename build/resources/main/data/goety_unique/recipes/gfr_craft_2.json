@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:firework_rocket"
+    },
+    "b": {
+      "item": "minecraft:firework_star"
+    },
+    "c": {
+      "item": "goety:ominous_orb"
+    }
+  },
+  "result": {
+    "item": "goety_unique:giant_firework_rocket",
+    "count": 4
+  }
+}

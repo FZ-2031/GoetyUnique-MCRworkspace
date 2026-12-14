@@ -1,0 +1,21 @@
+{
+  "parent": "goety_unique:custom/voidquiver",
+  "textures": {
+    "5": "goety_unique:block/voidquiver",
+    "particle": "goety_unique:item/voidquiver"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_unique:void_quiver_activated": 1
+      },
+      "model": "goety_unique:item/void_quiver_0"
+    },
+    {
+      "predicate": {
+        "goety_unique:void_quiver_runout": 1
+      },
+      "model": "goety_unique:item/void_quiver_1"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+package net.mcreator.goetyunique.item;
+
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.network.chat.Component;
+
+import net.mcreator.goetyunique.procedures.QuiversActivateProcedure;
+import net.mcreator.goetyunique.procedures.GiveVoidArrowsProcedure;
+import net.mcreator.goetyunique.procedures.GUItemLoresProcedure;
+
+import java.util.List;
+
+public class VoidQuiverItem extends Item {
+	public VoidQuiverItem() {
+		super(new Item.Properties().stacksTo(1));
+	}
+
+	@Override
+	public int getEnchantmentValue() {
+		return 10;
+	}
+
+	@Override
+	public void appendHoverText(ItemStack itemstack, Level level, List<Component> list, TooltipFlag flag) {
+		super.appendHoverText(itemstack, level, list, flag);
+		Entity entity = itemstack.getEntityRepresentation();
+		String hoverText = GUItemLoresProcedure.execute(itemstack);
+		if (hoverText != null) {
+			for (String line : hoverText.split("\n")) {
+				list.add(Component.literal(line));
+			}
+		}
+	}
+
+	@Override
+	public InteractionResultHolder<ItemStack> use(Level world, Player entity, InteractionHand hand) {
+		InteractionResultHolder<ItemStack> ar = super.use(world, entity, hand);
+		QuiversActivateProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity, ar.getObject());
+		return ar;
+	}
+
+	@Override
+	public void inventoryTick(ItemStack itemstack, Level world, Entity entity, int slot, boolean selected) {
+		super.inventoryTick(itemstack, world, entity, slot, selected);
+		GiveVoidArrowsProcedure.execute(world, entity, itemstack);
+	}
+}

@@ -1,0 +1,7 @@
+{
+  "name": "合成",
+  "description": "流传于世界各地的神秘工艺，黑法师绝不能错过。",
+  "icon": "goety:focus_pack",
+  "parent": "goety:goetyunique",
+  "sortnum": 0
+}

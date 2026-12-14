@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a ",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "goety_unique:polished_obsidian"
+    }
+  },
+  "result": {
+    "item": "goety_unique:polished_obsidian_stairs",
+    "count": 4
+  }
+}

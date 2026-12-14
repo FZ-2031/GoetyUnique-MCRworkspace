@@ -1,0 +1,21 @@
+{
+  "parent": "goety_unique:custom/lightningquiver",
+  "textures": {
+    "1": "goety_unique:block/lightningquiver",
+    "particle": "goety_unique:item/lightningquiveractivate"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_unique:lightning_quiver_activated": 1
+      },
+      "model": "goety_unique:item/lightning_quiver_0"
+    },
+    {
+      "predicate": {
+        "goety_unique:lightning_quiver_ranout": 1
+      },
+      "model": "goety_unique:item/lightning_quiver_1"
+    }
+  ]
+}

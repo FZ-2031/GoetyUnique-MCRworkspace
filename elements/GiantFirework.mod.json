@@ -1,0 +1,31 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "Items.FIREWORKS"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.firework.shoot"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 2.0,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "ModelGiantFirework",
+    "customModelTexture": "giantfirework.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "GiantFireworkHit"
+    },
+    "onHitsEntity": {
+      "name": "GiantFireworkHitEntity"
+    },
+    "onFlyingTick": {
+      "name": "GiantFireworksParticle"
+    }
+  }
+}

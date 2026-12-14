@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "goety_unique:blocks/hunger_pattern_obsidian_light",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety_unique:hunger_pattern_obsidian_light"
+        }
+      ]
+    }
+  ]
+}

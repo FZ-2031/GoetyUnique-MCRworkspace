@@ -1,0 +1,43 @@
+{
+  "parent": "goety_unique:custom/closeranger_fixed",
+  "textures": {
+    "4": "goety_unique:block/closedranger",
+    "particle": "goety_unique:item/closedranger"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_unique:close_ranger_ticks": 1,
+        "goety_unique:close_ranger_charged": 0
+      },
+      "model": "goety_unique:item/close_ranger_0"
+    },
+    {
+      "predicate": {
+        "goety_unique:close_ranger_ticks": 2,
+        "goety_unique:close_ranger_charged": 0
+      },
+      "model": "goety_unique:item/close_ranger_1"
+    },
+    {
+      "predicate": {
+        "goety_unique:close_ranger_ticks": 3,
+        "goety_unique:close_ranger_charged": 0
+      },
+      "model": "goety_unique:item/close_ranger_2"
+    },
+    {
+      "predicate": {
+        "goety_unique:close_ranger_ticks": 4,
+        "goety_unique:close_ranger_charged": 0
+      },
+      "model": "goety_unique:item/close_ranger_3"
+    },
+    {
+      "predicate": {
+        "goety_unique:close_ranger_charged": 1
+      },
+      "model": "goety_unique:item/close_ranger_4"
+    }
+  ]
+}

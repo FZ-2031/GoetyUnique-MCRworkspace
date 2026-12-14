@@ -1,0 +1,47 @@
+{
+  "name": "箭袋",
+  "icon": "minecraft:arrow",
+  "category": "goety:goetyunique/crafts",
+   "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "箭袋给你的箭矢附上强大的效果，潜行右键来激活它们，之后它们将把箭矢缓慢地添加到你的物品栏中。给它们附魔强化以提升效果强度和持续时间。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "装填箭袋需要双手为空时潜行右键打开制箭台。在第一格放置任意种类的箭矢，第二格放箭袋，第三格放置一个特定的材料。按下按钮，所有的箭矢将被收入箭袋，而第三格的物品则将消耗1个。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_unique:lighting_quiver",
+      "title": "雷霆箭袋",
+      "link_recipe": true,
+      "text": "给予雷霆之箭，附加风暴之怒效果。在制箭台中装填它需要的材料是铜块。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:lightning_quiver_craft"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_unique:void_quiver",
+      "title": "虚空箭袋",
+      "link_recipe": true,
+      "text": "给予虚空之箭，附加虚空之蚀效果。在制箭台中装填它需要的材料是虚空块。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:void_quiver_craft"
+    },
+   {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "容量",
+      "text": "这个附魔允许你的箭袋容纳更多箭矢。没有此附魔，箭袋只能装16只箭，每级附魔增加16."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:void_quiver": 5,
+    "goety_unique:lightning_quiver":3
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.neoforged",
+    "module": "DevLaunch",
+    "version": "1.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "DevLaunch-1.0.2.jar",
+          "url": "DevLaunch-1.0.2.jar",
+          "size": 3309,
+          "sha512": "91c258322ff5afdd2cc94a349aef1fc8ebff3c0483f3814a7fd923ade218ebc103c8bd5852585997fd1900dac4e72bc6d64f83bc64b19ffcdc172a571d90718c",
+          "sha256": "28eb1f28bd996090dcf901d2314b902a2dcbb30d2db7f80e205d97e42506f583",
+          "sha1": "5ac124b6a630c24dfde9e064fdcbd86043e71fdf",
+          "md5": "404d9e442ac280fb002724e2bb069fe6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "DevLaunch-1.0.2.jar",
+          "url": "DevLaunch-1.0.2.jar",
+          "size": 3309,
+          "sha512": "91c258322ff5afdd2cc94a349aef1fc8ebff3c0483f3814a7fd923ade218ebc103c8bd5852585997fd1900dac4e72bc6d64f83bc64b19ffcdc172a571d90718c",
+          "sha256": "28eb1f28bd996090dcf901d2314b902a2dcbb30d2db7f80e205d97e42506f583",
+          "sha1": "5ac124b6a630c24dfde9e064fdcbd86043e71fdf",
+          "md5": "404d9e442ac280fb002724e2bb069fe6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "DevLaunch-1.0.2-sources.jar",
+          "url": "DevLaunch-1.0.2-sources.jar",
+          "size": 2135,
+          "sha512": "a7474e2c3451c7185f17e4da859f66156b7c76b440558b0566a33b05b4ef8d313fcee50a69cd99b1e80696f73760f439ed3ab6cb58642a6f5c427ea0463d9c74",
+          "sha256": "c3d563209bd8cde6e27f9074a13e23b2acce4068938b74ea18dcf16cf26e8eee",
+          "sha1": "91727bf1a90a91b1c85b372e44f92858699a6cde",
+          "md5": "7f99b9e9eefef726e457d3dccd13ffeb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "goety_unique:block/polished_obsidian",
+    "bottom": "goety_unique:block/polished_obsidian",
+    "top": "goety_unique:block/polished_obsidian",
+    "side": "goety_unique:block/polished_obsidian"
+  },
+  "render_type": "solid"
+}

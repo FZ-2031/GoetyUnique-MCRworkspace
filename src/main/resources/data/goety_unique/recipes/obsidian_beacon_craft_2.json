@@ -1,0 +1,53 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:barricade_focus"
+  },
+  "craftType": "expert_nether",
+  "research": "bygone",
+  "soulCost": 333,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goety:shredding_focus"
+    },
+    {
+      "item": "goety:ministrous_focus"
+    },
+    {
+      "item": "goety:hogging_focus"
+    },
+    {
+      "item": "goety:rotting_focus"
+    },
+    {
+      "item": "goety:philosophers_stone"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "minecraft:chain"
+    },
+    {
+      "tag": "goety_unique:obsidian_lights"
+    },
+    {
+      "tag": "goety_unique:obsidian_lights"
+    },
+    {
+      "item": "minecraft:respawn_anchor"
+    },
+    {
+      "item": "minecraft:respawn_anchor"
+    }
+  ],
+  "result": {
+    "item": "goety_unique:obsidian_beacon",
+    "count": 1
+  }
+}

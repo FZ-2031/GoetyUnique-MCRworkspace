@@ -1,0 +1,11 @@
+
+== ?????(????) ==
+-- : --
+-- https://maven.neoforged.net/mojang-meta/
+-- https://libraries.minecraft.net/
+-- https://maven.aliyun.com/repository/public
+-- https://bmclapi2.bangbang93.com/maven
+-- file:/D:/goetyunique（2）/local-maven/
+-- https://bmclapi2.bangbang93.com/maven
+-- https://maven.minecraftforge.net/
+-- https://www.cursemaven.com

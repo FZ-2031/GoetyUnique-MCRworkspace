@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "goety_unique:obsidian_light"
+  },
+  "result": "goety_unique:snout_pattern_obsidian_light"
+}

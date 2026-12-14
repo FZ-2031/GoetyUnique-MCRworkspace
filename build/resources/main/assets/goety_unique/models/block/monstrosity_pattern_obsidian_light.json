@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "goety_unique:block/monstrosity_obsidian_light",
+    "up": "goety_unique:block/monstrosity_obsidian_light",
+    "north": "goety_unique:block/monstrosity_obsidian_light",
+    "east": "goety_unique:block/monstrosity_obsidian_light",
+    "south": "goety_unique:block/monstrosity_obsidian_light",
+    "west": "goety_unique:block/monstrosity_obsidian_light",
+    "particle": "goety_unique:block/monstrosity_obsidian_light"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,35 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:cursed_knight_chestplate"
+  },
+  "craftType": "forge",
+  "research": "haunting",
+  "soulCost": 1,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "goety:bulwark_focus"
+    },
+    {
+      "item": "goety_unique:forging_core"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "goety:cursed_ingot"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "item": "goety:rotation_focus"
+    }
+  ],
+  "result": {
+    "item": "goety_unique:cursed_ranger_chestplate",
+    "count": 1
+}
+}

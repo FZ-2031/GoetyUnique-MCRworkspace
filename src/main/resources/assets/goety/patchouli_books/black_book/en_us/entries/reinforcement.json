@@ -1,0 +1,11 @@
+{
+  "name": "Reinforcement",
+  "icon": "minecraft:enchanted_book",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "An enchantment similar to Potency, strengthening unique items."
+    },
+   ],
+  }

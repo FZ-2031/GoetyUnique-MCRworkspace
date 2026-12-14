@@ -1,0 +1,7 @@
+{
+  "parent": "goety_unique:custom/lightningquiver",
+  "textures": {
+    "1": "goety_unique:block/lightningquiveractivate",
+    "particle": "goety_unique:item/lightningquiveractivate"
+  }
+}

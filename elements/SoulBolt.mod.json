@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "Blocks.SOUL_LANTERN"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "CUSTOM:entity.soulbolt.shoot"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 1.0,
+    "damage": 0.0,
+    "knockback": 5,
+    "entityModel": "Modelsoulbolt",
+    "customModelTexture": "soul_bolt.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "SoulBoltHitBlock"
+    },
+    "onHitsEntity": {
+      "name": "SoulBoltHitEntity"
+    }
+  }
+}

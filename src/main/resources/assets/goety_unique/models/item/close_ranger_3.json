@@ -1,0 +1,7 @@
+{
+  "parent": "goety_unique:custom/closeranger4_fixed",
+  "textures": {
+    "7": "goety_unique:block/closeranger4",
+    "particle": "goety_unique:item/closeranger4"
+  }
+}

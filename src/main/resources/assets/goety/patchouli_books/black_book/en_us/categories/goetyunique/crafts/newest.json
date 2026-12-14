@@ -1,0 +1,7 @@
+{
+  "name": "Newest Crafts",
+  "description": "You may have heard the recent activities of the Illagers, and the rumors about an unknown dimension. You are sure to make them help with your dark magic.",
+  "icon": "goety_unique:soul_projectile_icon",
+  "parent": "goety:goetyunique/crafts",
+  "sortnum": 0
+}
