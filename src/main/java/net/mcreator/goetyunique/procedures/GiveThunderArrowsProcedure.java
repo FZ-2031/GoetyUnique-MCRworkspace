@@ -21,7 +21,13 @@ public class GiveThunderArrowsProcedure {
 				itemstack.getOrCreateTag().putDouble("ticks", 0);
 				if (NoArrowsProcedure.execute(itemstack) == 0) {
 					itemstack.getOrCreateTag().putDouble("arrows", (itemstack.getOrCreateTag().getDouble("arrows") - 1));
-					arrow = (new ItemStack(GoetyUniqueModItems.THUNDERING_ARROW.get()).copy()).copy();
+					if (itemstack.getItem() == GoetyUniqueModItems.LIGHTNING_QUIVER.get()) {
+						arrow = (new ItemStack(GoetyUniqueModItems.THUNDERING_ARROW.get()).copy()).copy();
+					} else {
+						if (itemstack.getItem() == GoetyUniqueModItems.VOID_QUIVER.get()) {
+							arrow = (new ItemStack(GoetyUniqueModItems.VOIDED_ARROW.get()).copy()).copy();
+						}
+					}
 					arrow.getOrCreateTag().putDouble("amplifier", (0 + itemstack.getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get())));
 					arrow.getOrCreateTag().putDouble("duration", (itemstack.getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get())));
 					if (entity instanceof Player _player) {

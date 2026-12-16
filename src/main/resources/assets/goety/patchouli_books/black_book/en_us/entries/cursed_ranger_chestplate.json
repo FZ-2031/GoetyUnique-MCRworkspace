@@ -1,0 +1,26 @@
+{
+  "name": "Cursed Ranger Chestplate",
+  "icon": "goety_unique:cursed_ranger_chestplate",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A light and easily portable shield was forged onto the arm of this chestplate, and your left hand is now free to hold other items. The shield automaticly blocks all sourced damage from the left and you don't have to hold your right key. Enchanting with Reinforcements expands the range of blocking. The crafting has also unleashed the arcane power of cursed ingots, now this chestplate gives you soul discount and resistance to several types of damage when you equip the rest parts of Cursed Knight Armor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you don't like maths you can skip this page. The mechanism of the blocking is calculating the angle between two vectors--The vector from the wearer to the direct attacker, and the vector of the wearer's view. Watching from above, if the angle is between 60° and 120° and the first vector is counter-clockwise from the second,the blocking is activated. Each level of the Reinforcement enchantment expands the range of the angle by 15° on both clockwise and counterclockwise directions. The maximum range is from 15° to 165°, the effect of Reinforcement III."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:cursed_ranger_chestplate_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§o"A protective chestplate with thick pauldrons to deflect ranged attacks." Note--the source of this description is unknown as it differs from the actual item."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:cursed_ranger_chestplate": 3
+  }
+}

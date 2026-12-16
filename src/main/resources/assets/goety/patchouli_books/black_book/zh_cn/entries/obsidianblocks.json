@@ -1,0 +1,20 @@
+{
+  "name": "磨制黑曜石装饰方块",
+  "icon": "goety_unique:polished_obsidian",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "下界冥教用加工过的黑曜石来搭建巨柱，使下界生物群系侵蚀主世界，或者保护他们的黑暗之主。 然而，如果某个位于末地的文明抢先一步掌握了使用黑曜石合成的技术，那么制造这种方块的唯一方法就是用诅咒注入器为他们的黑曜石装饰方块注入魔力。"
+    },
+{
+ "type":"patchouli:crafting",
+ "recipe":"goety_unique:chiseled_obsidian_light",
+ "title":"黑曜石灯",
+ "text":"用重生锚的力量点亮这种黑暗的矿物，让它哭泣。"
+}
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:chiseled_obsidian_light": 2
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Cacaphonous Cleaver",
+  "icon": "goety_unique:cacaphonous_cleaver",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Using the ruby treasured by illagers to enhance the power of soul healing, the Cacaphonous Cleaver generates a soul that could heal you 10% health upon the defeat of each mob. Each level of the Reinforcement enchantment produces one more soul."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:cacaphonous_cleaver_craft"
+    },
+{
+ "type":"patchouli:text",
+ "text": "If the world you explore circulates the craft of some kitchenware and the dark mages are delighted to combine it with magic, you may not have to forge this weapon starting from scratch."
+},
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:cacaphonous_cleaver_craft_gfd"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§oA mystical meat cleaver that serves souls for dessert."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:cacaphonous_cleaver": 2
+  }
+}

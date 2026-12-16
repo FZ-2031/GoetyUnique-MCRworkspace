@@ -13,14 +13,14 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "goety_unique:lighting_quiver",
+      "item": "goety_unique:lightning_quiver",
       "title": "雷霆箭袋",
       "link_recipe": true,
       "text": "给予雷霆之箭，附加风暴之怒效果。在制箭台中装填它需要的材料是铜块。"
     },
     {
       "type": "goety:ritual",
-      "recipe": "goety_unique:lightning_quiver_craft"
+      "recipe": "goety_unique:thundering_quiver_craft"
     },
     {
       "type": "patchouli:spotlight",

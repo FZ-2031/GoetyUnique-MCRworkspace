@@ -1,0 +1,7 @@
+{
+  "name": "最新工艺",
+  "description": "你可能打听到了灾厄村民们的最新动向，还有关于神秘新维度的传言。你已经准备好使这一切帮助你提高黑魔法技艺。",
+  "icon": "minecraft:note_block",
+  "parent": "goety:goetyunique/crafts",
+  "sortnum": 0
+}

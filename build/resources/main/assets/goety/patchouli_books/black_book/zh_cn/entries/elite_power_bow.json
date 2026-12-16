@@ -1,0 +1,18 @@
+{
+  "name": "精英力量弓",
+  "icon": "goety_unique:elite_power_bow",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "拉到极限，最强大的生物也将闻风丧胆。你需要附魔强化来使其更加有力。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:elite_power_bow_craft"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:elite_power_bow": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "力量弓",
+  "icon": "goety_unique:power_bow",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "手持此弓的怪物就是冒险者的噩梦。那些曾陷入成群手持力量弓身披重甲的骷髅包围的战士们大多身负重伤。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:power_bow_craft"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:power_bow": 2
+  }
+}

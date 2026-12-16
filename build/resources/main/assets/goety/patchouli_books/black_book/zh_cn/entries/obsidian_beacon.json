@@ -1,0 +1,23 @@
+{
+  "name": "黑曜石信标",
+  "icon": "goety_unique:obsidian_beacon",
+  "category": "goety:goetyunique/crafts",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "使徒使用黑曜石柱保护自身，那是一种魔法装置还是生物？不过，使用雕刻着巨柱上纹路的聚晶、黑曜石和贤者之石，你制造了一种机械，可以为你自己搭建这种保护性的图腾。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:obsidian_beacon_craft_2"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "投入哭泣黑曜石来开始召唤巨柱。每召唤4个巨柱，信标都要冷却3分钟。这台信标实在太大太重，每次你放下它都需要过3分钟才能放置下一个。"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:obsidian_beacon": 2
+  }
+}

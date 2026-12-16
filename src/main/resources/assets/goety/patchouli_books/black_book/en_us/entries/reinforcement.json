@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "An enchantment similar to Potency, strengthening unique items."
-    },
-   ],
+      "text": "An enchantment similar to Potency, strengthening items of this mod."
+    }
+   ]
   }

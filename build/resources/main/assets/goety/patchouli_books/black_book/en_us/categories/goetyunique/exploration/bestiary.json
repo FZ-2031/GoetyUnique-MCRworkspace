@@ -1,0 +1,7 @@
+{
+  "name": "Bestiary",
+  "description": "Documentations of the creatures that inhabit this world",
+  "icon": "minecraft:spawner",
+  "parent": "goety:goetyunique/exploration",
+  "sortnum": 0
+}

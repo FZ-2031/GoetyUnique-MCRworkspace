@@ -1,0 +1,30 @@
+{
+  "name": "灵魂砍刀",
+  "icon": "goety_unique:cacaphonous_cleaver",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "运用灾厄村民们珍贵红宝石的力量，你增强了灵魂治疗术。灵魂砍刀每打败一个生物，都会生成灵魂，恢复你10%的血量。每级强化附魔可以多生成一个灵魂。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:cacaphonous_cleaver_craft"
+    },
+{
+ "type":"patchouli:text",
+ "text": "如果你探索的世界流传着制造厨具的技术，而黑巫师们认为这是一件乐事，你或许不必从头开始打造这把武器。"
+},
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:cacaphonous_cleaver_craft_gfd"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§o神秘的剁肉刀，能把灵魂作为甜点奉上。"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:cacaphonous_cleaver": 2
+  }
+}

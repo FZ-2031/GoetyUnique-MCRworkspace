@@ -1,0 +1,7 @@
+{
+  "name": "Crafts",
+  "description": "Splendid handicrafts spreaded over the world, which could not be missed by dark mages.",
+  "icon": "minecraft:crafting_table",
+  "parent": "goety:goetyunique",
+  "sortnum": 0
+}

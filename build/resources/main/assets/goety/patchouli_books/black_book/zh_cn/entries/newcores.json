@@ -1,0 +1,19 @@
+{
+  "name": "新的魔法核心",
+  "icon": "goety_unique:forging_core",
+  "category": "goety:goetyunique/crafts",
+   "pages": [
+         {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:forging_core_craft"
+    },
+       {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:duplication_core_craft"
+    } 
+],
+  "extra_recipe_mappings": {
+    "goety_unique:forging_core": 1,
+    "goety_unique:duplication_core":2
+  }
+}

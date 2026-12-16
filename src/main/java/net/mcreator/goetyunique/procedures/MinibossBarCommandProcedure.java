@@ -1,0 +1,25 @@
+package net.mcreator.goetyunique.procedures;
+
+import net.minecraft.world.entity.Entity;
+import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.commands.CommandSourceStack;
+
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import com.mojang.brigadier.context.CommandContext;
+
+public class MinibossBarCommandProcedure {
+	public static void execute(CommandContext<CommandSourceStack> arguments) {
+		Entity entity = null;
+		entity = commandParameterEntity(arguments, "target");
+		net.mcreator.goetyunique.MinibossBarHandler.register(entity);
+	}
+
+	private static Entity commandParameterEntity(CommandContext<CommandSourceStack> arguments, String parameter) {
+		try {
+			return EntityArgument.getEntity(arguments, parameter);
+		} catch (CommandSyntaxException e) {
+			e.printStackTrace();
+			return null;
+		}
+	}
+}

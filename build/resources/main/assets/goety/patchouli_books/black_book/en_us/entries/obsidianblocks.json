@@ -1,0 +1,20 @@
+{
+  "name": "Polished Obsidian Decoration Blocks",
+  "icon": "goety_unique:polished_obsidian",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Nether Cult uses a processed form of obsidian to build monoliths, making Nether biomes erose the Overworld or protecting their dark lords. Unfortunately, if you also find some civilization in the End that mastered obsidian crafting before the Nether cultists could, the only way to craft this kind of block is to use the cursed infuser to imbue their obsidian decoration bricks with magic."
+    },
+{
+ "type":"patchouli:crafting",
+ "recipe":"goety_unique:chiseled_obsidian_light",
+"title":"Obsidian Lights",
+"text":"Use the power of respawning anchors to light the dark subtance--to make it cry."
+}
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:chiseled_obsidian_light": 1
+  }
+}

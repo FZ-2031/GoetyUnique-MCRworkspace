@@ -10,7 +10,7 @@
     {
       "type": "goety:ritual",
       "recipe": "goety_unique:power_bow_craft"
-    },
+    }
  ],
   "extra_recipe_mappings": {
     "goety_unique:power_bow": 2

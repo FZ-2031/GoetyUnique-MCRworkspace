@@ -2870,6 +2870,36 @@
           "src/main/resources/data/goety_unique/recipes/cursed_ranger_chestplate_craft.json"
         ]
       }
+    },
+    {
+      "name": "MinibossBarHandler",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "miniboss_bar_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/MinibossBarHandler.java"
+        ]
+      }
+    },
+    {
+      "name": "MinibossBarCommand",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miniboss_bar_command",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/MinibossBarCommandProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],

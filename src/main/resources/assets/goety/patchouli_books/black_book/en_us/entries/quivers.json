@@ -13,7 +13,7 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "goety_unique:lighting_quiver",
+      "item": "goety_unique:lightning_quiver",
       "title": "Lightning Quiver",
       "link_recipe": true,
       "text": "Produces thundering arrows that give the storm's wrath effect. The material required to fill it is a copper block."

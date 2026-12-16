@@ -11,7 +11,7 @@
       "type": "goety:ritual",
       "recipe": "goety_unique:soul_crossbow_craft"
     },
- {
+   {
       "type": "patchouli:text",
       "text": "而且，它造成的是无视无敌帧的魔法伤害。但是，其灵魂消耗随着你携带的所有物品中最高的噬魂附魔等级而提升。灵魂不足时，你无法使用它。"
     }

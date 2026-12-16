@@ -1,0 +1,3363 @@
+{
+  "mod_elements": [
+    {
+      "name": "BowTicks",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bow_ticks",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/BowTicksProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PowerBow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "power_bow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/power_bow_0.json",
+          "src/main/resources/assets/goety_unique/models/item/power_bow_3.json",
+          "src/main/resources/assets/goety_unique/models/item/power_bow_1.json",
+          "src/main/java/net/mcreator/goetyunique/item/PowerBowItem.java",
+          "src/main/resources/assets/goety_unique/models/item/power_bow.json",
+          "src/main/resources/assets/goety_unique/models/item/power_bow_2.json"
+        ]
+      }
+    },
+    {
+      "name": "ProjectileGetOwner",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "projectile_get_owner",
+      "metadata": {
+        "return_type": "entity",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ProjectileGetOwnerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Overcharge",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overcharge",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/potion/OverchargeMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "OverchargedLevels",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overcharged_levels",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OverchargedLevelsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "number"
+      }
+    },
+    {
+      "name": "OverchargeDisplayCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overcharge_display_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OverchargeDisplayConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OverchargeDisplayText",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overcharge_display_text",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OverchargeDisplayTextProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OverchargeDisplay",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overcharge_display",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/screens/OverchargeDisplayOverlay.java"
+        ]
+      }
+    },
+    {
+      "name": "OverchargeReset",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overcharge_reset",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OverchargeResetProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ElitePowerBowOvercharge",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "elite_power_bow_overcharge",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ElitePowerBowOverchargeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ElitePowerBow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "elite_power_bow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/ElitePowerBowItem.java",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_3.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_2.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_6.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_1.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_0.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_4.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow.json",
+          "src/main/resources/assets/goety_unique/models/item/elite_power_bow_5.json"
+        ]
+      }
+    },
+    {
+      "name": "GetPotency",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_potency",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GetPotencyProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrossbowCharged",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crossbow_charged",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/CrossbowChargedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SoulCrossbow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "soul_crossbow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/soul_crossbow_2.json",
+          "src/main/java/net/mcreator/goetyunique/item/SoulCrossbowItem.java",
+          "src/main/resources/assets/goety_unique/models/item/soul_crossbow_1.json",
+          "src/main/resources/assets/goety_unique/models/item/soul_crossbow_0.json",
+          "src/main/resources/assets/goety_unique/models/item/soul_crossbow.json",
+          "src/main/resources/assets/goety_unique/models/item/soul_crossbow_3.json",
+          "src/main/resources/assets/goety_unique/models/item/soul_crossbow_4.json"
+        ]
+      }
+    },
+    {
+      "name": "SoulBolt",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "soul_bolt",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/entity/SoulBoltEntity.java",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/SoulBoltRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "SoulBoltHitBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_bolt_hit_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/SoulBoltHitBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SoulBoltHitEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_bolt_hit_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/SoulBoltHitEntityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NoGravityProjectiles",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "no_gravity_projectiles",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/NoGravityProjectilesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SoulCrossbowPull",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_crossbow_pull",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/SoulCrossbowPullProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SoulCrossbowShoot",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_crossbow_shoot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/SoulCrossbowShootProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ProjectileDrop",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "projectile_drop",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ProjectileDropProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GetSouls",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "get_souls",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/GetSouls.java"
+        ]
+      }
+    },
+    {
+      "name": "GetSoulEater",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_soul_eater",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GetSoulEaterProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SoulCrossbowGetSouls",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_crossbow_get_souls",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/SoulCrossbowGetSoulsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ForgingCore",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forging_core",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/forging_core.json",
+          "src/main/java/net/mcreator/goetyunique/item/ForgingCoreItem.java"
+        ]
+      }
+    },
+    {
+      "name": "DuplicationCore",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "duplication_core",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/DuplicationCoreItem.java",
+          "src/main/resources/assets/goety_unique/models/item/duplication_core.json"
+        ]
+      }
+    },
+    {
+      "name": "GiantFireworkHit",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "giant_firework_hit",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GiantFireworkHitProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GiantFireworksParticle",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "giant_fireworks_particle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GiantFireworksParticleProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GiantFireworkHitEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "giant_firework_hit_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GiantFireworkHitEntityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GiantFirework",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "giant_firework",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/renderer/GiantFireworkRenderer.java",
+          "src/main/java/net/mcreator/goetyunique/entity/GiantFireworkEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "LightningQuiver",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lightning_quiver",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/lightning_quiver.json",
+          "src/main/resources/assets/goety_unique/models/item/lightning_quiver_0.json",
+          "src/main/java/net/mcreator/goetyunique/item/LightningQuiverItem.java",
+          "src/main/resources/assets/goety_unique/models/item/lightning_quiver_1.json"
+        ]
+      }
+    },
+    {
+      "name": "ItemsActivated",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "items_activated",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ItemsActivatedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OneDurability",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "one_durability",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OneDurabilityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "QuiversActivate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "quivers_activate",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/QuiversActivateProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FletchingTableForQuivers",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fletching_table_for_quivers",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/world/inventory/FletchingTableForQuiversMenu.java",
+          "src/main/java/net/mcreator/goetyunique/client/gui/FletchingTableForQuiversScreen.java",
+          "src/main/java/net/mcreator/goetyunique/network/FletchingTableForQuiversButtonMessage.java"
+        ]
+      }
+    },
+    {
+      "name": "Test",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/TestProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ThunderingEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thundering_effect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ThunderingEffectProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SoulBoltMagicDamage",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "soul_bolt_magic_damage",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/SoulBoltMagicDamage.java"
+        ]
+      }
+    },
+    {
+      "name": "GiantFireworkRocket",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "giant_firework_rocket",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/GiantFireworkRocketItem.java",
+          "src/main/resources/assets/goety_unique/models/item/giant_firework_rocket.json"
+        ]
+      }
+    },
+    {
+      "name": "ThunderArrow",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "thunder_arrow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/entity/ThunderArrowEntity.java",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/ThunderArrowRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "ThunderingArrow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "thundering_arrow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/thundering_arrow.json",
+          "src/main/java/net/mcreator/goetyunique/item/ThunderingArrowItem.java"
+        ]
+      }
+    },
+    {
+      "name": "GetDuration",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_duration",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GetDurationProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GiveThunderArrows",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_thunder_arrows",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GiveThunderArrowsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Capacity",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "capacity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/enchantment/CapacityEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "VoidArrow",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "void_arrow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/entity/VoidArrowEntity.java",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/VoidArrowRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "VoidedArrow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "voided_arrow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/voided_arrow.json",
+          "src/main/java/net/mcreator/goetyunique/item/VoidedArrowItem.java"
+        ]
+      }
+    },
+    {
+      "name": "VoidArrowEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "void_arrow_effect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/VoidArrowEffectProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VoidQuiver",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "void_quiver",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/void_quiver.json",
+          "src/main/java/net/mcreator/goetyunique/item/VoidQuiverItem.java",
+          "src/main/resources/assets/goety_unique/models/item/void_quiver_0.json",
+          "src/main/resources/assets/goety_unique/models/item/void_quiver_1.json"
+        ]
+      }
+    },
+    {
+      "name": "GiveVoidArrows",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_void_arrows",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GiveVoidArrowsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reinforcement",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reinforcement",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/enchantment/ReinforcementEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "NoArrows",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "no_arrows",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/NoArrowsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "QuiverRepairRecipes",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "quiver_repair_recipes",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/QuiverRepairRecipes.java"
+        ]
+      }
+    },
+    {
+      "name": "LQRepair",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "lq_repair",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/lq_repair.json"
+        ]
+      }
+    },
+    {
+      "name": "FTDisplayCondition1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ft_display_condition_1",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/FTDisplayCondition1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FTDisplayCondition2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ft_display_condition_2",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/FTDisplayCondition2Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FletchingTableButton",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fletching_table_button",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/FletchingTableButtonProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GUOpenFletchingTable",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_open_fletching_table",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUOpenFletchingTableProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LQRepair2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "lq_repair_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/lq_repair_2.json"
+        ]
+      }
+    },
+    {
+      "name": "CorruptedCrossbowBeams",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrupted_crossbow_beams",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/CorruptedCrossbowBeamsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CorruptedCrossbowChargeBeams",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrupted_crossbow_charge_beams",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/CorruptedCrossbowChargeBeamsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CorruptedCrossbow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "corrupted_crossbow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow.json",
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow_1.json",
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow_3.json",
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow_2.json",
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow_5.json",
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow_0.json",
+          "src/main/java/net/mcreator/goetyunique/item/CorruptedCrossbowItem.java",
+          "src/main/resources/assets/goety_unique/models/item/corrupted_crossbow_4.json"
+        ]
+      }
+    },
+    {
+      "name": "MiniCorruptionBeam",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mini_corruption_beam",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/renderer/MiniCorruptionBeamRenderer.java",
+          "src/main/java/net/mcreator/goetyunique/entity/MiniCorruptionBeamEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "CorruptedCrossbowFire",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "corrupted_crossbow_fire",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/CorruptedCrossbowFireProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GoetyUnique",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goety_unique",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "DeathArrow",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "death_arrow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/entity/DeathArrowEntity.java",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/DeathArrowRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "GoetyUniqueIcon",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goety_unique_icon",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/GoetyUniqueIconItem.java",
+          "src/main/resources/assets/goety_unique/models/item/goety_unique_icon.json"
+        ]
+      }
+    },
+    {
+      "name": "CacaphonousCleaver",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cacaphonous_cleaver",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/cacaphonous_cleaver.json",
+          "src/main/java/net/mcreator/goetyunique/item/CacaphonousCleaverItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SoulTrail",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_trail",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/particle/SoulTrailParticle.java",
+          "src/main/resources/assets/goety_unique/particles/soul_trail.json"
+        ]
+      }
+    },
+    {
+      "name": "SoulProjectileIcon",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_projectile_icon",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/SoulProjectileIconItem.java",
+          "src/main/resources/assets/goety_unique/models/item/soul_projectile_icon.json"
+        ]
+      }
+    },
+    {
+      "name": "SoulProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "soul_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/entity/SoulProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "SoulProjectileLaunch",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul_projectile_launch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/SoulProjectileLaunchProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AmethystAlloyIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "amethyst_alloy_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/AmethystAlloyIngotItem.java",
+          "src/main/resources/assets/goety_unique/models/item/amethyst_alloy_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "Darkshard",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "darkshard",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/darkshard.json",
+          "src/main/java/net/mcreator/goetyunique/item/DarkshardItem.java"
+        ]
+      }
+    },
+    {
+      "name": "EchoStroke",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "echo_stroke",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/potion/EchoStrokeMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "EchoStrike",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "echo_strike",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/particle/EchoStrikeParticle.java",
+          "src/main/resources/assets/goety_unique/particles/echo_strike.json"
+        ]
+      }
+    },
+    {
+      "name": "EchoStrokeEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "echo_stroke_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/EchoStrokeEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "DarkshardGiveEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "darkshard_give_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/DarkshardGiveEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "DarkshardAirSweep",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "darkshard_air_sweep",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/DarkshardAirSweepProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidian",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/loot_tables/blocks/polished_obsidian.json",
+          "src/main/java/net/mcreator/goetyunique/block/PolishedObsidianBlock.java",
+          "src/main/resources/assets/goety_unique/models/item/polished_obsidian.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian.json",
+          "src/main/resources/assets/goety_unique/blockstates/polished_obsidian.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_stairs.json",
+          "src/main/java/net/mcreator/goetyunique/block/PolishedObsidianStairsBlock.java",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/polished_obsidian_stairs.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_stairs_inner.json",
+          "src/main/resources/assets/goety_unique/models/item/polished_obsidian_stairs.json",
+          "src/main/resources/assets/goety_unique/blockstates/polished_obsidian_stairs.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_stairs_outer.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/polished_obsidian_slab.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_slab_full.json",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/polished_obsidian_slab.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_slab.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_slab_top.json",
+          "src/main/resources/assets/goety_unique/blockstates/polished_obsidian_slab.json",
+          "src/main/java/net/mcreator/goetyunique/block/PolishedObsidianSlabBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianWall",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_wall_post.json",
+          "src/main/java/net/mcreator/goetyunique/block/PolishedObsidianWallBlock.java",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_wall_inventory.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_wall_side_tall.json",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/polished_obsidian_wall.json",
+          "src/main/resources/assets/goety_unique/models/item/polished_obsidian_wall.json",
+          "src/main/resources/assets/goety_unique/blockstates/polished_obsidian_wall.json",
+          "src/main/resources/assets/goety_unique/models/block/polished_obsidian_wall.json"
+        ]
+      }
+    },
+    {
+      "name": "ChiseledPolishedObsidian",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chiseled_polished_obsidian",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/block/ChiseledPolishedObsidianBlock.java",
+          "src/main/resources/assets/goety_unique/models/block/chiseled_polished_obsidian.json",
+          "src/main/resources/assets/goety_unique/models/item/chiseled_polished_obsidian.json",
+          "src/main/resources/assets/goety_unique/blockstates/chiseled_polished_obsidian.json",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/chiseled_polished_obsidian.json"
+        ]
+      }
+    },
+    {
+      "name": "ChiseledPolishedObsidianLight",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/loot_tables/blocks/obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/item/obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/block/obsidian_light.json",
+          "src/main/java/net/mcreator/goetyunique/block/ChiseledPolishedObsidianLightBlock.java",
+          "src/main/resources/assets/goety_unique/blockstates/obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "SnoutPatternChiseledPolishedObsidianLight",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "snout_pattern_obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/loot_tables/blocks/snout_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/blockstates/snout_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/block/snout_pattern_obsidian_light.json",
+          "src/main/java/net/mcreator/goetyunique/block/SnoutPatternChiseledPolishedObsidianLightBlock.java",
+          "src/main/resources/assets/goety_unique/models/item/snout_pattern_obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "HungerPatternChiseledPolishedObsidianLight",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hunger_pattern_obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/block/hunger_pattern_obsidian_light.json",
+          "src/main/java/net/mcreator/goetyunique/block/HungerPatternChiseledPolishedObsidianLightBlock.java",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/hunger_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/item/hunger_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/blockstates/hunger_pattern_obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "SpikePatternChiseledPolishedObsidianLight",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spike_pattern_obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/block/spike_pattern_obsidian_light.json",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/spike_pattern_obsidian_light.json",
+          "src/main/java/net/mcreator/goetyunique/block/SpikePatternChiseledPolishedObsidianLightBlock.java",
+          "src/main/resources/assets/goety_unique/blockstates/spike_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/item/spike_pattern_obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "MonstrosityPatternChiseledPolishedObsidianLight",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "monstrosity_pattern_obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/monstrosity_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/blockstates/monstrosity_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/block/monstrosity_pattern_obsidian_light.json",
+          "src/main/java/net/mcreator/goetyunique/block/MonstrosityPatternChiseledPolishedObsidianLightBlock.java",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/monstrosity_pattern_obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "HaloPatternChiseledPolishedObsidianLight",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "halo_pattern_obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/loot_tables/blocks/halo_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/blockstates/halo_pattern_obsidian_light.json",
+          "src/main/resources/assets/goety_unique/models/block/halo_pattern_obsidian_light.json",
+          "src/main/java/net/mcreator/goetyunique/block/HaloPatternChiseledPolishedObsidianLightBlock.java",
+          "src/main/resources/assets/goety_unique/models/item/halo_pattern_obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "Tame",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tame",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/command/TameCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "TameCommand",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tame_command",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/TameCommandProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VoidArrowParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "void_arrow_particle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/particle/VoidArrowParticleParticle.java",
+          "src/main/resources/assets/goety_unique/particles/void_arrow_particle.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeaconAnimation",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_beacon_animation",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ObsidianBeaconAnimationProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeaconAnimationFalse",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_beacon_animation_false",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ObsidianBeaconAnimationFalseProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeacon",
+      "type": "block",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "obsidian_beacon",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/block/entity/ObsidianBeaconBlockEntity.java",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/block/ObsidianBeaconRenderer.java",
+          "src/main/resources/assets/goety_unique/models/block/obsidian_beacon.json",
+          "src/main/java/net/mcreator/goetyunique/block/ObsidianBeaconBlock.java",
+          "src/main/resources/assets/goety_unique/models/item/obsidian_beacon.json",
+          "src/main/resources/assets/goety_unique/blockstates/obsidian_beacon.json",
+          "src/main/resources/data/goety_unique/loot_tables/blocks/obsidian_beacon.json"
+        ]
+      }
+    },
+    {
+      "name": "OBSBPlace",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsb_place",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OBSBPlaceProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "OBSBMaterials",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsb_materials",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/OBSBMaterialsProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeam",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "obsidian_beam",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/particle/ObsidianBeamParticle.java",
+          "src/main/resources/assets/goety_unique/particles/obsidian_beam.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeaconTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_beacon_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ObsidianBeaconTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeaconAnimationHold",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_beacon_animation_hold",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ObsidianBeaconAnimationHoldProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "BeaconDisplayTextCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "beacon_display_text_condition",
+      "metadata": {
+        "return_type": "logic",
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/BeaconDisplayTextConditionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "BeaconDisplayText",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "beacon_display_text",
+      "metadata": {
+        "return_type": "string",
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/BeaconDisplayTextProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeaconShow",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_beacon_show",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/screens/ObsidianBeaconShowOverlay.java"
+        ]
+      }
+    },
+    {
+      "name": "GUAdvancements",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_advancements",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/advancements/gu_advancements.json"
+        ]
+      }
+    },
+    {
+      "name": "GoetyObsidianBeaconBlockEntity",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "goety_obsidian_beacon_block_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/GoetyObsidianBeaconBlockEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "OBSBBlockEntityFactory",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "obsb_block_entity_factory",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/OBSBBlockEntityFactory.java"
+        ]
+      }
+    },
+    {
+      "name": "ForgingCoreCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "forging_core_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/forging_core_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "ForgingCoreCraftGR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "forging_core_craft_gr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/forging_core_craft_gr.json"
+        ]
+      }
+    },
+    {
+      "name": "DuplicationCoreCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "duplication_core_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/duplication_core_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "PowerBowCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "power_bow_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/power_bow_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "ElitePowerBowCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "elite_power_bow_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/elite_power_bow_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "SoulCrossbowCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "soul_crossbow_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/soul_crossbow_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CorruptedCrossbowCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "corrupted_crossbow_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/corrupted_crossbow_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CorruptedCrossbowCraft2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "corrupted_crossbow_craft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/corrupted_crossbow_craft_2.json"
+        ]
+      }
+    },
+    {
+      "name": "GFRCraft1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gfr_craft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/gfr_craft_1.json"
+        ]
+      }
+    },
+    {
+      "name": "GFRCraft2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gfr_craft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/gfr_craft_2.json"
+        ]
+      }
+    },
+    {
+      "name": "ThunderingQuiverCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "thundering_quiver_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/thundering_quiver_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "VoidQuiverCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "void_quiver_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/void_quiver_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CacaphonousCleaverCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cacaphonous_cleaver_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/cacaphonous_cleaver_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CacaphonousCleaverCraftGFD",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cacaphonous_cleaver_craft_gfd",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/cacaphonous_cleaver_craft_gfd.json"
+        ]
+      }
+    },
+    {
+      "name": "DarkshardCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "darkshard_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/darkshard_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "AmethystIngotCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "amethyst_ingot_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/amethyst_ingot_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "polished_obsidian_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianCraftCataclysm",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "polished_obsidian_craft_cataclysm",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_craft_cataclysm.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianReverseCataclysm",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "polished_obsidian_reverse_cataclysm",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_reverse_cataclysm.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianSlab1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_slab_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_slab_1.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianSlab2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_slab_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_slab_2.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianStairs1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_stairs_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_stairs_1.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianStairs2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_stairs_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_stairs_2.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianWall1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_wall_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_wall_1.json"
+        ]
+      }
+    },
+    {
+      "name": "PolishedObsidianWall2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polished_obsidian_wall_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/polished_obsidian_wall_2.json"
+        ]
+      }
+    },
+    {
+      "name": "ChiseledPolishedObsidian2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chiseled_polished_obsidian_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/chiseled_polished_obsidian_2.json"
+        ]
+      }
+    },
+    {
+      "name": "ChiseledPolishedObsidian1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chiseled_polished_obsidian_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/chiseled_polished_obsidian_1.json"
+        ]
+      }
+    },
+    {
+      "name": "ChiseledObsidianLight",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chiseled_obsidian_light",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/chiseled_obsidian_light.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianLight1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_light_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/obsidian_light_1.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianLight2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_light_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/obsidian_light_2.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianLight3",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_light_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/obsidian_light_3.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianLight4",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_light_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/obsidian_light_4.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianLight5",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_light_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/obsidian_light_5.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianBeaconCraft2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "obsidian_beacon_craft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/obsidian_beacon_craft_2.json"
+        ]
+      }
+    },
+    {
+      "name": "GUItemsCraftSound",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_items_craft_sound",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUItemsCraftSoundProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GUMonolithOwnerProtect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gu_monolith_owner_protect",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUMonolithOwnerProtectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GUMonolithChainRender",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gu_monolith_chain_render",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUMonolithChainRenderProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GUItemLores",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_item_lores",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUItemLoresProcedure.java"
+        ],
+        "return_type": "string"
+      }
+    },
+    {
+      "name": "CursedRanger",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cursed_ranger",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/CursedRangerItem.java",
+          "src/main/resources/assets/goety_unique/models/item/cursed_ranger_chestplate.json"
+        ]
+      }
+    },
+    {
+      "name": "CursedRangerBlock1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cursed_ranger_block_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/CursedRangerBlock1Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Blocking",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blocking",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/particle/BlockingParticle.java",
+          "src/main/resources/assets/goety_unique/particles/blocking.json"
+        ]
+      }
+    },
+    {
+      "name": "DoubleDamage",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "double_damage",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/potion/DoubleDamageMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "DoubleDamageEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "double_damage_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/DoubleDamageEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "HauntedHorseArmor",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "haunted_horse_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/haunted_horse_armor_spawn_egg.json",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/HauntedHorseArmorRenderer.java",
+          "src/main/java/net/mcreator/goetyunique/entity/HauntedHorseArmorEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "CursedHorseArmor",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cursed_horse_armor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/CursedHorseArmorItem.java",
+          "src/main/resources/assets/goety_unique/models/item/cursed_horse_armor.json"
+        ]
+      }
+    },
+    {
+      "name": "CloseRanger",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "close_ranger",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/close_ranger_3.json",
+          "src/main/resources/assets/goety_unique/models/item/close_ranger.json",
+          "src/main/resources/assets/goety_unique/models/item/close_ranger_0.json",
+          "src/main/resources/assets/goety_unique/models/item/close_ranger_4.json",
+          "src/main/java/net/mcreator/goetyunique/item/CloseRangerItem.java",
+          "src/main/resources/assets/goety_unique/models/item/close_ranger_2.json",
+          "src/main/resources/assets/goety_unique/models/item/close_ranger_1.json"
+        ]
+      }
+    },
+    {
+      "name": "ArrowDamageFromCloseRanger",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "arrow_damage_from_close_ranger",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/ArrowDamageFromCloseRangerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GUArrowModifications",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_arrow_modifications",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUArrowModificationsProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CloseRangerCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "close_ranger_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/close_ranger_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CursedRangerChestplateCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cursed_ranger_chestplate_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/goety_unique/recipes/cursed_ranger_chestplate_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "MinibossBarHandler",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "miniboss_bar_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/MinibossBarHandler.java"
+        ]
+      }
+    },
+    {
+      "name": "MinibossBarCommand",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miniboss_bar_command",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/MinibossBarCommandProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "entity.soulbolt.shoot",
+      "files": [
+        "soulboltfire"
+      ],
+      "category": "player",
+      "subtitle": "Soul Bolt Fired"
+    },
+    {
+      "name": "entity.soulbolt.hit",
+      "files": [
+        "soulboltimpact_2"
+      ],
+      "category": "neutral",
+      "subtitle": "Soul Bolt Impact"
+    },
+    {
+      "name": "entity.thunder_arrow.shoot",
+      "files": [
+        "thunderarrow"
+      ],
+      "category": "neutral",
+      "subtitle": "Arrow Fired"
+    },
+    {
+      "name": "entity.void_arrow.shoot",
+      "files": [
+        "voidarrow"
+      ],
+      "category": "neutral",
+      "subtitle": "Arrow Fired"
+    },
+    {
+      "name": "entity.minicorruptionbeam.shoot",
+      "files": [
+        "corruptedcrossbow"
+      ],
+      "category": "neutral",
+      "subtitle": "Corruption Beam Fires"
+    },
+    {
+      "name": "block.beacon.open",
+      "files": [
+        "beaconopen"
+      ],
+      "category": "block",
+      "subtitle": "Beacon Rumbles"
+    },
+    {
+      "name": "block.dark_altar.pick.power_bow",
+      "files": [
+        "powerbowpick"
+      ],
+      "category": "block",
+      "subtitle": "Power Bow Whooshes"
+    },
+    {
+      "name": "block.dark_altar.pick.elite_power_bow",
+      "files": [
+        "epbpick"
+      ],
+      "category": "block",
+      "subtitle": "String of Elite Power Bow Vibrates"
+    },
+    {
+      "name": "block.dark_altar.pick.soul_crossbow",
+      "files": [
+        "soulcrossbowpick"
+      ],
+      "category": "block",
+      "subtitle": "Soul Crossbow Haunts"
+    },
+    {
+      "name": "block.dark_altar.pick.corrupted_crossbow",
+      "files": [
+        "corruptedcrossbowpick"
+      ],
+      "category": "block",
+      "subtitle": "Corrupted Crossbow Soars"
+    },
+    {
+      "name": "block.dark_altar.pick.claymore",
+      "files": [
+        "claymorepick"
+      ],
+      "category": "block",
+      "subtitle": "Claymore Flashes"
+    },
+    {
+      "name": "block.dark_altar.pick.soul_heal",
+      "files": [
+        "soulheal"
+      ],
+      "category": "block",
+      "subtitle": "Soul Heal"
+    },
+    {
+      "name": "block.dark_altar.pick.lightning_quiver",
+      "files": [
+        "thunderquiver"
+      ],
+      "category": "block",
+      "subtitle": "Lighting Quiver Charges"
+    },
+    {
+      "name": "block.dark_altar.pick.void_quiver",
+      "files": [
+        "voidquiver"
+      ],
+      "category": "block",
+      "subtitle": "Void Quiver Echoes"
+    },
+    {
+      "name": "item.powerbow.shoot",
+      "files": [
+        "pbshoot"
+      ],
+      "category": "player",
+      "subtitle": "Power Bow Shoots"
+    },
+    {
+      "name": "item.eiltepowerbow.shoot",
+      "files": [
+        "epbshoot"
+      ],
+      "category": "neutral",
+      "subtitle": "Elite Power Bow Shoots"
+    }
+  ],
+  "tag_elements": {
+    "ENTITIES:goety_unique:no_gravity_projectiles": [
+      "CUSTOM:SoulBolt",
+      "CUSTOM:GiantFirework"
+    ],
+    "ITEMS:goety_unique:quivers": [
+      "CUSTOM:LightningQuiver",
+      "CUSTOM:VoidQuiver"
+    ],
+    "ENTITIES:minecraft:arrows": [
+      "CUSTOM:ThunderArrow",
+      "CUSTOM:VoidArrow"
+    ],
+    "ITEMS:minecraft:arrows": [
+      "CUSTOM:GiantFireworkRocket",
+      "CUSTOM:ThunderingArrow",
+      "CUSTOM:VoidedArrow"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:HaloPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:MonstrosityPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:SpikePatternChiseledPolishedObsidianLight",
+      "~CUSTOM:HungerPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:SnoutPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:ChiseledPolishedObsidianLight",
+      "~CUSTOM:ChiseledPolishedObsidian",
+      "~CUSTOM:PolishedObsidianWall",
+      "~CUSTOM:PolishedObsidianSlab",
+      "~CUSTOM:PolishedObsidianStairs",
+      "~CUSTOM:PolishedObsidian"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:HaloPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:MonstrosityPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:SpikePatternChiseledPolishedObsidianLight",
+      "~CUSTOM:HungerPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:SnoutPatternChiseledPolishedObsidianLight",
+      "~CUSTOM:ChiseledPolishedObsidianLight",
+      "~CUSTOM:ChiseledPolishedObsidian",
+      "~CUSTOM:PolishedObsidianWall",
+      "~CUSTOM:PolishedObsidianSlab",
+      "~CUSTOM:PolishedObsidianStairs",
+      "~CUSTOM:PolishedObsidian"
+    ],
+    "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:PolishedObsidianStairs"
+    ],
+    "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:PolishedObsidianSlab"
+    ],
+    "BLOCKS:minecraft:walls": [
+      "~CUSTOM:PolishedObsidianWall"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:CacaphonousCleaver"
+    ],
+    "ITEMS:minecraft:swords": [
+      "CUSTOM:Darkshard"
+    ],
+    "ITEMS:forge:tools/knives": [
+      "CUSTOM:CacaphonousCleaver"
+    ],
+    "ITEMS:farmersdelight:tools/knives": [
+      "CUSTOM:CacaphonousCleaver"
+    ],
+    "ITEMS:goety_unique:obsidian_lights": [
+      "CUSTOM:ChiseledPolishedObsidianLight",
+      "CUSTOM:SnoutPatternChiseledPolishedObsidianLight",
+      "CUSTOM:HungerPatternChiseledPolishedObsidianLight",
+      "CUSTOM:SpikePatternChiseledPolishedObsidianLight",
+      "CUSTOM:MonstrosityPatternChiseledPolishedObsidianLight",
+      "CUSTOM:HaloPatternChiseledPolishedObsidianLight"
+    ]
+  },
+  "tab_element_order": {
+    "CUSTOM:GoetyUnique": [
+      "ForgingCore",
+      "DuplicationCore",
+      "CacaphonousCleaver",
+      "PowerBow",
+      "ElitePowerBow",
+      "SoulCrossbow",
+      "CorruptedCrossbow",
+      "CloseRanger",
+      "LightningQuiver",
+      "ThunderingArrow",
+      "VoidQuiver",
+      "VoidedArrow",
+      "GiantFireworkRocket",
+      "Darkshard",
+      "PolishedObsidian",
+      "PolishedObsidianStairs",
+      "PolishedObsidianSlab",
+      "PolishedObsidianWall",
+      "ChiseledPolishedObsidian",
+      "HaloPatternChiseledPolishedObsidianLight",
+      "MonstrosityPatternChiseledPolishedObsidianLight",
+      "SpikePatternChiseledPolishedObsidianLight",
+      "HungerPatternChiseledPolishedObsidianLight",
+      "SnoutPatternChiseledPolishedObsidianLight",
+      "ChiseledPolishedObsidianLight",
+      "ObsidianBeacon",
+      "CursedRanger",
+      "HauntedHorseArmor"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "subtitles.entity.soulbolt.shoot": "Casts Spell",
+      "item.goety_unique.soul_projectile_icon": "Soul Projectile Icon",
+      "item.goety_unique.power_bow": "Power Bow",
+      "subtitles.entity.thunder_arrow.shoot": "Arrow Fired",
+      "info.goety_unique.soul_crossbow": "Consumes soul but ammo,  amount depends on greatest Soul Eater level of your inventory items.",
+      "gui.goety_unique.fletching_table_for_quivers.button_fill": "Fill",
+      "enchantment.goety_unique.capacity": "Capacity",
+      "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "Refill Quivers",
+      "item.goety_unique.voided_arrow": "Voided Arrow",
+      "item.goety_unique.corrupted_crossbow": "Corrupted Crossbow",
+      "subtitles.entity.soulbolt.hit": "Soul Bolt Impact",
+      "item.goety_unique.lightning_quiver": "Lightning Quiver",
+      "hud.goety_unique.overcharge": "Overcharge:",
+      "item.goety_unique.thundering_arrow": "Thundering Arrow",
+      "subtitles.entity.solubolt.shoot": "Casts Spell",
+      "enchantment.goety_unique.reinforcement": "Reinforcement",
+      "item.goety_unique.void_quiver": "Void Quiver",
+      "item.goety_unique.cacaphonous_cleaver": "Cacaphonous Cleaver",
+      "item.goety_unique.duplication_core": "Duplication Core",
+      "item.goety_unique.amethyst_alloy_ingot": "Amethyst Alloy Ingot",
+      "subtitles.entity.minicorruptionbeam.shoot": "Corruption Beam Fires",
+      "info.goety_unique.thundering_arrow": "Gives Storm\u0027s Wrath Effect",
+      "info.goety_unique.thundering_arrow_duration": "Seconds:",
+      "info.goety_unique.elite_power_bow": "Charges for multiple times. Enchant with reinforcement to increase the maximum times for charging.",
+      "item.goety_unique.giant_firework_rocket": "Giant Firework Rocket",
+      "item_group.goety_unique.goety_unique": "Goety Unique",
+      "info.goety_unique.power_bow": "Fully charged arrows are accelarated",
+      "info.goety_unique.thundering_arrow_amplifier": "Level:",
+      "info.goety_unique.voided_arrow": "Gives Void Touched Effect",
+      "subtitles.entity.void_arrow.shoot": "Arrow Fired",
+      "info.goety_unique.quiver_arrows": "Arrows:",
+      "item.goety_unique.elite_power_bow": "Elite Power Bow",
+      "item.goety_unique.goety_unique_icon": "Goety Unique Icon",
+      "item.goety_unique.soul_crossbow": "Soul Crossbow",
+      "item.goety_unique.forging_core": "Forging Core",
+      "effect.goety_unique.overcharge": "Overcharge",
+      "item.goety_unique.darkshard": "The Darkshard",
+      "effect.goety_unique.echo_stroke": "Echo Stroke",
+      "info.goety_unique.darkshard": "§5Real Sweeping",
+      "info.goety_unique.darkshard2": "§5Attacked Mobs Take Constant Melee Damage",
+      "block.goety_unique.polished_obsidian": "Polished Obsidian",
+      "block.goety_unique.polished_obsidian_stairs": "Polished Obsidian Stairs",
+      "block.goety_unique.polished_obsidian_slab": "Polished Obsidian Slab",
+      "block.goety_unique.polished_obsidian_wall": "Polished Obsidian Wall",
+      "block.goety_unique.chiseled_polished_obsidian": "Chiseled Polished Obsidian",
+      "block.goety_unique.halo_pattern_obsidian_light": "Halo Pattern Obsidian Light",
+      "block.goety_unique.monstrosity_pattern_obsidian_light": "Monstrosity Pattern Obsidian Light",
+      "block.goety_unique.spike_pattern_obsidian_light": "Spike Pattern Obsidian Light",
+      "block.goety_unique.hunger_pattern_obsidian_light": "Hunger Pattern Obsidian Light",
+      "block.goety_unique.snout_pattern_obsidian_light": "Snout Pattern Obsidian Light",
+      "block.goety_unique.obsidian_light": " Chiseled Obsidian Light",
+      "command.goety_unique.tame1": "Tamed ",
+      "command.goety_unique.tame2": " By ",
+      "command.goety_unique.tame.fail1": "Cannot Tame ",
+      "command.goety_unique.tame_no_entity": "Invalid Entity",
+      "block.goety_unique.obsidian_beacon": "Obsidian Beacon",
+      "subtitles.block.beacon.open": "Beacon Rumbles",
+      "hud.goety_unique.cooldown": "Cooldown: ",
+      "hud.goety_unique.left": "Spawns Left: ",
+      "advancements.gu_advancements.title": "Goety Unique",
+      "advancements.gu_advancements.descr": "The Artifacts of Dark Magic",
+      "subtitles.block.dark_altar.pick.power_bow": "Power Bow Whooshes",
+      "subtitles.block.dark_altar.pick.elite_power_bow": "String of Elite Power Bow Vibrates",
+      "subtitles.block.dark_altar.pick.soul_crossbow": "Soul Crossbow Haunts",
+      "subtitles.block.dark_altar.pick.corrupted_crossbow": "Corrupted Crossbow Soars",
+      "subtitles.block.dark_altar.pick.claymore": "Claymore Flashes",
+      "subtitles.block.dark_altar.pick.soul_heal": "Soul Heal",
+      "subtitles.block.dark_altar.pick.lightning_quiver": "Lighting Quiver Charges",
+      "subtitles.block.dark_altar.pick.void_quiver": "Void Quiver Echoes",
+      "subtitles.item.powerbow.shoot": "Power Bow Strongly Shoots",
+      "subtitles.item.eiltepowerbow.shoot": "Elite Power Bow Strongly Shoots",
+      "item.goety_unique.cursed_ranger_chestplate": "Cursed Ranger Chestplate",
+      "info.goety_unique.cursed_ranger_chestplate1": "§6Blocks all damage from left. Enchant with reinforcement to expand blocking range",
+      "info.goety_unique.cursed_ranger_chestplate2": "§9When in full new cursed knight armor:",
+      "info.goety_unique.cursed_ranger_chestplate3": "§5Hold §6Shift §5to see effect details",
+      "info.goety_unique.cursed_ranger_chestplate4": "§b16% Soul Discount",
+      "info.goety_unique.cursed_ranger_chestplate5": "§5+ §6 60% §5 Resistance to Fire Damage",
+      "info.goety_unique.cursed_ranger_chestplate6": "§5+ §6 60% §5 Resistance to Magic Damage",
+      "info.goety_unique.cursed_ranger_chestplate7": "§5+ §6 60% §5 Resistance to Explosion Damage",
+      "effect.goety_unique.double_damage": "Double Damage",
+      "info.goety_unique.damaged": "Damaged",
+      "item.goety_unique.haunted_horse_armor_spawn_egg": "Haunted Horse Armor Spawn Egg",
+      "entity.goety_unique.haunted_horse_armor": "Haunted Horse Armor",
+      "item.goety_unique.cursed_horse_armor": "Cursed Horse Armor",
+      "item.goety_unique.close_ranger": "Close Ranger"
+    },
+    "zh_cn": {
+      "subtitles.entity.soulbolt.shoot": "施法",
+      "item.goety_unique.soul_projectile_icon": "灵魂弹射物图标",
+      "item.goety_unique.power_bow": "力量弓",
+      "subtitles.entity.thunder_arrow.shoot": "箭：被射出",
+      "info.goety_unique.soul_crossbow": "无需箭矢，消耗灵魂，消耗量取决于物品栏中最高的噬魂附魔等级",
+      "gui.goety_unique.fletching_table_for_quivers.button_fill": "装填",
+      "enchantment.goety_unique.capacity": "容量",
+      "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "装填箭袋",
+      "item.goety_unique.voided_arrow": "虚空箭",
+      "item.goety_unique.corrupted_crossbow": "腐化弩",
+      "subtitles.entity.soulbolt.hit": "灵魂箭冲击",
+      "item.goety_unique.lightning_quiver": "雷霆箭袋",
+      "hud.goety_unique.overcharge": "多重充能：",
+      "item.goety_unique.thundering_arrow": "雷霆箭",
+      "subtitles.entity.solubolt.shoot": "施法",
+      "enchantment.goety_unique.reinforcement": "强化",
+      "item.goety_unique.void_quiver": "虚空箭袋",
+      "item.goety_unique.cacaphonous_cleaver": "灵魂砍刀",
+      "item.goety_unique.duplication_core": "复制核心",
+      "item.goety_unique.amethyst_alloy_ingot": "水晶合金锭",
+      "subtitles.entity.minicorruptionbeam.shoot": "腐化光束：射击",
+      "info.goety_unique.thundering_arrow": "给予风暴之怒效果",
+      "info.goety_unique.thundering_arrow_duration": "秒数：",
+      "info.goety_unique.elite_power_bow": "可蓄力多次 附魔强化以提高层数上限",
+      "item.goety_unique.giant_firework_rocket": "巨型烟花火箭",
+      "item_group.goety_unique.goety_unique": "诡厄巫法：独特",
+      "info.goety_unique.power_bow": "满蓄力箭矢将加速",
+      "info.goety_unique.thundering_arrow_amplifier": "等级：",
+      "info.goety_unique.voided_arrow": "给予虚空之蚀效果",
+      "subtitles.entity.void_arrow.shoot": "箭：被射出",
+      "info.goety_unique.quiver_arrows": "箭矢：",
+      "item.goety_unique.elite_power_bow": "精英力量弓",
+      "item.goety_unique.goety_unique_icon": "诡厄巫法：独特 图标",
+      "item.goety_unique.soul_crossbow": "灵魂弩",
+      "item.goety_unique.forging_core": "锻造核心",
+      "effect.goety_unique.overcharge": "多重充能",
+      "item.goety_unique.darkshard": "暗晶剑",
+      "effect.goety_unique.echo_stroke": "回响之击",
+      "info.goety_unique.darkshard": "§5真实横扫",
+      "info.goety_unique.darkshard2": "§5被击中的生物持续受到近战伤害",
+      "block.goety_unique.polished_obsidian": "磨制黑曜石",
+      "block.goety_unique.polished_obsidian_stairs": "磨制黑曜石楼梯",
+      "block.goety_unique.polished_obsidian_slab": "磨制黑曜石台阶",
+      "block.goety_unique.polished_obsidian_wall": "磨制黑曜石墙",
+      "block.goety_unique.chiseled_polished_obsidian": "雕纹磨制黑曜石",
+      "block.goety_unique.halo_pattern_obsidian_light": "光环纹黑曜石灯",
+      "block.goety_unique.monstrosity_pattern_obsidian_light": "巨兽纹黑曜石灯",
+      "block.goety_unique.spike_pattern_obsidian_light": "尖刺纹黑曜石灯",
+      "block.goety_unique.hunger_pattern_obsidian_light": "饥饿纹黑曜石灯",
+      "block.goety_unique.snout_pattern_obsidian_light": "猪鼻纹黑曜石灯",
+      "block.goety_unique.obsidian_light": "雕纹黑曜石灯",
+      "command.goety_unique.tame1": "驯服了 ",
+      "command.goety_unique.tame2": " 使其主人为",
+      "command.goety_unique.tame.fail1": "无法驯服 ",
+      "command.goety_unique.tame_no_entity": "无效的实体",
+      "block.goety_unique.obsidian_beacon": "黑曜石信标",
+      "subtitles.block.beacon.open": "信标：隆隆作响",
+      "hud.goety_unique.cooldown": "冷却时间：",
+      "hud.goety_unique.left": "还可以生成：",
+      "advancements.gu_advancements.title": "Goety Unique",
+      "advancements.gu_advancements.descr": "The Artifacts of Dark Magic",
+      "subtitles.block.dark_altar.pick.power_bow": "力量弓：呼啸",
+      "subtitles.block.dark_altar.pick.elite_power_bow": "精英力量弓：弓弦颤动",
+      "subtitles.block.dark_altar.pick.soul_crossbow": "灵魂弩：作祟",
+      "subtitles.block.dark_altar.pick.corrupted_crossbow": "腐化弩：尖啸",
+      "subtitles.block.dark_altar.pick.claymore": "大剑：闪烁",
+      "subtitles.block.dark_altar.pick.soul_heal": "灵魂治疗",
+      "subtitles.block.dark_altar.pick.lightning_quiver": "雷霆箭袋：充能",
+      "subtitles.block.dark_altar.pick.void_quiver": "虚空箭袋：回响",
+      "subtitles.item.powerbow.shoot": "力量弓：强力射击",
+      "subtitles.item.eiltepowerbow.shoot": "精英力量弓：强力射击",
+      "item.goety_unique.cursed_ranger_chestplate": "诅咒游侠胸甲",
+      "info.goety_unique.cursed_ranger_chestplate1": "§6格挡来自左侧的伤害，附魔强化以提高范围",
+      "info.goety_unique.cursed_ranger_chestplate2": "§9装备全套新诅咒骑士盔甲时：",
+      "info.goety_unique.cursed_ranger_chestplate3": "§5按住 §6Shift §5查看详情",
+      "info.goety_unique.cursed_ranger_chestplate4": "§b16%灵魂折扣",
+      "info.goety_unique.cursed_ranger_chestplate5": "§5+§6 60% §5火焰伤害抗性",
+      "info.goety_unique.cursed_ranger_chestplate6": "§5+§6 60% §5魔法伤害抗性",
+      "info.goety_unique.cursed_ranger_chestplate7": "§5+§6 60% §5爆炸伤害抗性",
+      "effect.goety_unique.double_damage": "双倍伤害",
+      "info.goety_unique.damaged": "损坏",
+      "item.goety_unique.haunted_horse_armor_spawn_egg": "缠魂马铠刷怪蛋",
+      "entity.goety_unique.haunted_horse_armor": "缠魂马铠",
+      "item.goety_unique.cursed_horse_armor": "诅咒金属马铠",
+      "item.goety_unique.close_ranger": "近战游侠弩"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModModels.java",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModSounds.java",
+      "src/main/resources/assets/goety_unique/sounds.json",
+      "src/main/java/net/mcreator/goetyunique/GoetyUniqueMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModTabs.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModScreens.java",
+      "src/main/java/net/mcreator/goetyunique/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModMenus.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModMobEffects.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModParticles.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModParticleTypes.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModEnchantments.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModBlocks.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModBlockEntities.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModItems.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModEntityRenderers.java",
+      "src/main/java/net/mcreator/goetyunique/init/GoetyUniqueModEntities.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "goety_unique",
+    "modName": "Goety Unique",
+    "version": "1.0.0-dev2",
+    "author": "FZ_, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "goetyuniqueicon",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.goetyunique"
+  },
+  "mcreatorVersion": 202500228610
+}

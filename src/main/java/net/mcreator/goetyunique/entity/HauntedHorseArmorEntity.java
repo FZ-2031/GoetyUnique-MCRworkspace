@@ -290,9 +290,10 @@ public class HauntedHorseArmorEntity extends Horse {
 					? this.trapItem("goety_unique", "power_bow")
 					: this.trapItem("goety_unique", "close_ranger"));
 			mob.setItemSlot(EquipmentSlot.OFFHAND, ItemStack.EMPTY);   // 清掉 finalizeSpawn 给的盾牌
-			this.enchantGear(mob, serverlevel);                        // 按难度给全套装备随机附魔
-			mob.startRiding(vehicle, true);                            // 先骑乘（force）
-			serverlevel.addFreshEntity(mob);                           // 后入世界，与原版陷阱逻辑一致
+						this.enchantGear(mob, serverlevel);              // 按难度给全套装备随机附魔
+			net.mcreator.goetyunique.MinibossBarHandler.register(mob);   // ← 新增：诡厄巫法小 boss 条
+			mob.startRiding(vehicle, true);                  // 先骑乘（force）
+           serverlevel.addFreshEntity(mob);                           // 后入世界，与原版陷阱逻辑一致
 		}
 	}
 

@@ -1,0 +1,7 @@
+{
+  "name": "怪物图鉴",
+  "description": "记载了这个世界的原住民的信息。",
+  "icon": "minecraft:spawner",
+  "parent": "goety:goetyunique/exploration",
+  "sortnum": 0
+}

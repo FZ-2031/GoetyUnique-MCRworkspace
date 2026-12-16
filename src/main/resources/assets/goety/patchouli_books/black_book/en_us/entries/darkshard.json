@@ -1,0 +1,27 @@
+{
+  "name": "The Darkshard",
+  "icon": "goety_unique:darkshard",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Darkshard is a greatsword that makes the enemies tremble with the power of its strengthful hits echo within them. It applies the Echo Stroke effect which deals constant melee damage. Also its sweeps would deal full damage. It could also trigger a sweep as you wield the broadsword in the air."
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety_unique:darkshard_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§oA legendary sword forged in the Deep Dark with amethyst alloy in the blade."
+    },
+{
+ "type":"patchouli:crafting",
+ "recipe":"goety_unique:amethyst_ingot_craft",
+"title":"Amethyst Alloy Ingot"
+}
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:darkshard": 1
+  }
+}

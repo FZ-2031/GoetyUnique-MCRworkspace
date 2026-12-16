@@ -1,0 +1,27 @@
+{
+  "name": "暗晶剑",
+  "icon": "goety_unique:darkshard",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "暗晶剑重击的力量在敌人身上回荡，使他们从骨子里颤抖。它将给予回响之击状态效果，使敌人持续受到近战伤害。其横扫能够造成全额伤害。你也可以对着空气挥舞这把大剑来发动横扫攻击。"
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety_unique:darkshard_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§o这把传奇之剑是在深暗之域锻造的，剑身熔铸了紫水晶合金。"
+    },
+{
+ "type":"patchouli:crafting",
+ "recipe":"goety_unique:amethyst_ingot_craft",
+"title":"水晶合金锭"
+}
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:darkshard": 2
+  }
+}

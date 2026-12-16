@@ -1,0 +1,26 @@
+{
+  "name": "诅咒游侠胸甲",
+  "icon": "goety_unique:cursed_ranger_chestplate",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "这件胸甲的左臂上铸造了一面轻便盾牌，现在你的副手空出来了。盾牌会自动格挡左侧的有来源伤害，不需要长按右键。附魔强化将提高格挡范围。 合成它还激发了诅咒金属的奥术力量，当你其他所有部位都装备诅咒骑士盔甲，将获得灵魂折扣和数种伤害的抗性。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你不喜欢数学，可以跳过这一页。此胸甲的格挡机制是计算两个向量之间的夹角，第一个向量是从穿戴者到直接攻击者之间的向量，第二个则是穿戴者的视角向量。从上面看，如果夹角在60到120度之间，而且第二个向量在第一个的逆时针方向的话，就会触发格挡。每级强化附魔，将把范围向顺时针逆时针两个方向各扩大15度。最大的检测范围是15到165度，这是强化III的效果。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:cursed_ranger_chestplate_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§o“带厚重肩甲的防护胸甲，可用来弹开远程攻击。”注：这句描述的来源未知，与胸甲实际的效果有出入。"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:cursed_ranger_chestplate": 2
+  }
+}

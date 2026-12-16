@@ -1,0 +1,26 @@
+{
+  "name": "Close Ranger",
+  "icon": "goety_unique:close_ranger",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This heavy crossbow comes from the Nameless Kingdom in the deserts. Two huge armor plates at the front work like great fists, and you can wield the crossbow with might to punch your enemy. You can even enchant it with Sharpness——this won't directly make the crossbow itself sharper, and activates the power of the potions imbued to give you the Rallied effect instead, which strengthens melee attacks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The arrows shot from this crossbow are also strengthened. They deal double damage within 8 blocks, with each level of Reinforcement enchantment increasing the range by two blocks. Also they dent the enemies'armor like a Fell Blade. Their damage could be affected by your modifiers on the attack damage attribute (Which means, your melee damage)."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:close_ranger_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§oJudge your enemies up close and personal."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:close_ranger": 2
+  }
+}

@@ -11,7 +11,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.network.chat.Component;
 
 import net.mcreator.goetyunique.procedures.QuiversActivateProcedure;
-import net.mcreator.goetyunique.procedures.GiveVoidArrowsProcedure;
+import net.mcreator.goetyunique.procedures.GiveThunderArrowsProcedure;
 import net.mcreator.goetyunique.procedures.GUItemLoresProcedure;
 
 import java.util.List;
@@ -48,6 +48,6 @@ public class VoidQuiverItem extends Item {
 	@Override
 	public void inventoryTick(ItemStack itemstack, Level world, Entity entity, int slot, boolean selected) {
 		super.inventoryTick(itemstack, world, entity, slot, selected);
-		GiveVoidArrowsProcedure.execute(world, entity, itemstack);
+		GiveThunderArrowsProcedure.execute(world, entity, itemstack);
 	}
 }

@@ -2,7 +2,7 @@
   "name": "Corrupted Crossbow",
   "icon": "goety_unique:corrupted_crossbow",
   "category": "goety:goetyunique/crafts",
-  "advancement": "goety:goety/gain_night_beacon"
+  "advancement": "goety:goety/gain_night_beacon",
   "pages": [
     {
       "type": "patchouli:text",

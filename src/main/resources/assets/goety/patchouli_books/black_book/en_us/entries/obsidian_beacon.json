@@ -1,0 +1,23 @@
+{
+  "name": "Obsidian Beacon",
+  "icon": "goety_unique:obsidian_beacon",
+  "category": "goety:goetyunique/crafts",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Apostle defends themselves with obsidian monoliths--is it an arcane device or living creature? Anyway, with focuses carved into the pattern of those monoliths, obsidian, and the philosopher's stone, you crafted a machine to build the protective totems of your own."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:obsidian_beacon_craft_2"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "Insert crying obsidian to start the summoning. Every time four monoliths are built, the beacon has to cool for 3 minutes. The beacon is so big and heavy that each time you put it on the ground you have to rest for 150 seconds."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:obsidian_beacon": 2
+  }
+}

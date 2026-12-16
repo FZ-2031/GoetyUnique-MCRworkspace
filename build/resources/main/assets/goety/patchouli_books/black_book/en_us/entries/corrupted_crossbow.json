@@ -1,0 +1,23 @@
+{
+  "name": "Corrupted Crossbow",
+  "icon": "goety_unique:corrupted_crossbow",
+  "category": "goety:goetyunique/crafts",
+  "advancement": "goety:goety/gain_night_beacon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This crossbow lets you release the power of the Corruption Focus ignoring common I-frames, whilst decreasing the soul cost. It fires miniature corruption beams along with the loaded arrow, when souls are unenough, the beams will be replaced by death arrows of apostles."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:corrupted_crossbow_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "Enchanting with Reinforcement increases the amount of beams, but every two levels can create only one."
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:corrupted_crossbow": 2
+  }
+}

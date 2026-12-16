@@ -1,0 +1,18 @@
+{
+  "name": "Power Bow",
+  "icon": "goety_unique:power_bow",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A mob holding this bow would be the nightmare of adventurers. Those fighters who once got caught in herds of skeletons in full armor and wielding this weapon have taken severe damage."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:power_bow_craft"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:power_bow": 2
+  }
+}

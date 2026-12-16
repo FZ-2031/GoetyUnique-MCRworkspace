@@ -1,0 +1,26 @@
+{
+  "name": "近战游侠弩",
+  "icon": "goety_unique:close_ranger",
+  "category": "goety:goetyunique/crafts/dungeonsii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "这把重型弩自沙漠的无名王国流传而出。前方两侧有巨拳一般的装甲板，你可以用力挥动它来打击敌人。 它甚至可以附魔锋利——不能直接使弩更加“锋利”，却能激发其中注入的药水力量，给予增强近战伤害的斗志效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "弩射出的箭矢也相当强大。在8格距离以内，箭矢能够造成双倍伤害。每级强化附魔能增加3格距离。它们还能像堕落之刃一样击破敌人的盔甲。箭矢攻击力受到你的攻击伤害属性（即近战伤害）影响。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:close_ranger_craft"
+    },
+ {
+      "type": "patchouli:text",
+      "text": "§o贴近敌人，当面审判。"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:close_ranger": 2
+  }
+}

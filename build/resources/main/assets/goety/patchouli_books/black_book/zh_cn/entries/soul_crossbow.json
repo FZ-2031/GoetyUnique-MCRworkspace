@@ -1,0 +1,22 @@
+{
+  "name": "灵魂弩",
+  "icon": "goety_unique:soul_crossbow",
+  "category": "goety:goetyunique/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "拥有一把无需为箭矢发愁的远程武器，又不用让它承担无法以经验修补的诅咒，曾是多少人的梦想。现在你可以利用灵魂能量来实现它。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_unique:soul_crossbow_craft"
+    },
+   {
+      "type": "patchouli:text",
+      "text": "而且，它造成的是无视无敌帧的魔法伤害。但是，其灵魂消耗随着你携带的所有物品中最高的噬魂附魔等级而提升。灵魂不足时，你无法使用它。"
+    }
+ ],
+  "extra_recipe_mappings": {
+    "goety_unique:soul_crossbow": 2
+  }
+}
