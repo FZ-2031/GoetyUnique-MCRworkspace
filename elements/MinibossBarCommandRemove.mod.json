@@ -1,0 +1,8 @@
+{
+  "_fv": 79,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable type=\"Entity\" id=\"entity\">entity</variable></variables><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"variables_set_entity\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" is_player_var=\"false\" has_entity=\"false\"></mutation><field name=\"VAR\">local:entity</field><value name=\"VAL\"><block type=\"get_command_parameter_entity\"><field name=\"param\">target</field></block></value><next><block type=\"java_code\"><field name=\"CODE\">net.mcreator.goetyunique.MinibossBarHandler.unregister(entity);&amp;#10;</field></block></next></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

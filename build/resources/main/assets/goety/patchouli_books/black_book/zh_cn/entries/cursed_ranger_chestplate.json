@@ -15,10 +15,11 @@
       "type": "goety:ritual",
       "recipe": "goety_unique:cursed_ranger_chestplate_craft"
     },
- {
-      "type": "patchouli:text",
-      "text": "§o“带厚重肩甲的防护胸甲，可用来弹开远程攻击。”注：这句描述的来源未知，与胸甲实际的效果有出入。"
-    }
+{
+  "type": "patchouli:text",
+  "text": "§o “带厚重的肩甲的防护胸甲，可用来弹开远程攻击。”§r 注：这句描述的来源未知，与胸甲实际的效果有出入。"
+}
+
  ],
   "extra_recipe_mappings": {
     "goety_unique:cursed_ranger_chestplate": 2

@@ -1803,18 +1803,6 @@
       }
     },
     {
-      "name": "Tame",
-      "type": "command",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "tame",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/goetyunique/command/TameCommand.java"
-        ]
-      }
-    },
-    {
       "name": "TameCommand",
       "type": "procedure",
       "compiles": true,
@@ -2880,6 +2868,54 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/goetyunique/MinibossBarHandler.java"
+        ]
+      }
+    },
+    {
+      "name": "MinibossBarCommand",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miniboss_bar_command",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/MinibossBarCommandProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "MinibossBarCommandRemove",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miniboss_bar_command_remove",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/MinibossBarCommandRemoveProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GoetyuniqueCommand",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goetyunique_command",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/command/GoetyuniqueCommandCommand.java"
         ]
       }
     }

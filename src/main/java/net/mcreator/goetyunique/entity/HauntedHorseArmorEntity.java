@@ -48,6 +48,8 @@ import net.mcreator.goetyunique.init.GoetyUniqueModEntities;
 import net.minecraft.sounds.SoundEvents;
 
 
+
+
 public class HauntedHorseArmorEntity extends Horse {
 	public HauntedHorseArmorEntity(PlayMessages.SpawnEntity packet, Level world) {
 		this(GoetyUniqueModEntities.HAUNTED_HORSE_ARMOR.get(), world);
@@ -234,6 +236,8 @@ public class HauntedHorseArmorEntity extends Horse {
 					&& this.level().getNearestPlayer(this, 8.0D) != null) {
 				this.triggerTrap();
 			}
+			
+
 		}
 	}
 
@@ -242,7 +246,8 @@ public class HauntedHorseArmorEntity extends Horse {
 		this.getPersistentData().putBoolean("SkeletonTrap", false);   // 1. 立刻改回 false
 		ServerLevel serverlevel = (ServerLevel) this.level();
 
-		this.spawnTrapRider(serverlevel, this);                       // 2. 缠魂甲胄骑上自己
+		this.spawnTrapRider(serverlevel, this);
+// 2. 缠魂甲胄骑上自己
 
 		for (int i = 0; i < 3; i++) {                                 // 3. 再生成 3 对 马+骑手
 			HauntedHorseArmorEntity horse = (HauntedHorseArmorEntity) this.getType().create(serverlevel);
@@ -259,15 +264,8 @@ public class HauntedHorseArmorEntity extends Horse {
 			}
 		}
 
-		// 4. 末影守望者战斗音乐（唱片机同款 RECORDS 通道）——仅当 NBT "TrapMusic" 为真时播放
-		if (this.getPersistentData().getBoolean("TrapMusic")) {
-			SoundEvent music = ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety:ender_keeper_theme"));
-			if (music != null) {
-				serverlevel.playSound(null, this.blockPosition(), music, SoundSource.RECORDS, 4.0F, 1.0F);
-			}
-		}
 
-		// 5. 只有效果的闪电
+		// 4. 只有效果的闪电
 		LightningBolt lightningbolt = EntityType.LIGHTNING_BOLT.create(serverlevel);
 		if (lightningbolt != null) {
 			lightningbolt.moveTo(this.getX(), this.getY(), this.getZ());
@@ -291,8 +289,17 @@ public class HauntedHorseArmorEntity extends Horse {
 					: this.trapItem("goety_unique", "close_ranger"));
 			mob.setItemSlot(EquipmentSlot.OFFHAND, ItemStack.EMPTY);   // 清掉 finalizeSpawn 给的盾牌
 						this.enchantGear(mob, serverlevel);              // 按难度给全套装备随机附魔
-			net.mcreator.goetyunique.MinibossBarHandler.register(mob);   // ← 新增：诡厄巫法小 boss 条
+			if (this.getPersistentData().getBoolean("TrapBossbars")) {
+				net.mcreator.goetyunique.MinibossBarHandler.register(mob);   // 小 boss 条：仅当主马 NBT "TrapBossbars" 为真
+			}
+					if (vehicle == this && this.getPersistentData().getBoolean("TrapMusic")) {
+				mob.getPersistentData().putString("GUBossMusicTheme", "goety:ender_keeper_theme");
+				mob.getPersistentData().putFloat("GUBossMusicVolume", 2.0F);
+			}
+
+
 			mob.startRiding(vehicle, true);                  // 先骑乘（force）
+                // 先骑乘（force）
            serverlevel.addFreshEntity(mob);                           // 后入世界，与原版陷阱逻辑一致
 		}
 	}
@@ -330,17 +337,20 @@ public class HauntedHorseArmorEntity extends Horse {
 			EnchantmentHelper.enchantItem(level.random, stack, power, false);
 		}
 	}
+		
+
 
 	private ItemStack trapItem(String namespace, String path) {
 		return new ItemStack(ForgeRegistries.ITEMS.getValue(ResourceLocation.parse(namespace + ":" + path)));
 	}
 
 	// ===== 陷阱状态随存档保留 =====
-	@Override
+		@Override
 	public void addAdditionalSaveData(CompoundTag tag) {
 		super.addAdditionalSaveData(tag);
 		tag.putBoolean("SkeletonTrap", this.getPersistentData().getBoolean("SkeletonTrap"));
 		tag.putBoolean("TrapMusic", this.getPersistentData().getBoolean("TrapMusic"));
+		tag.putBoolean("TrapBossbars", this.getPersistentData().getBoolean("TrapBossbars"));   // ← 新增
 	}
 
 	@Override
@@ -348,6 +358,7 @@ public class HauntedHorseArmorEntity extends Horse {
 		super.readAdditionalSaveData(tag);
 		this.getPersistentData().putBoolean("SkeletonTrap", tag.getBoolean("SkeletonTrap"));
 		this.getPersistentData().putBoolean("TrapMusic", tag.getBoolean("TrapMusic"));
+		this.getPersistentData().putBoolean("TrapBossbars", tag.getBoolean("TrapBossbars"));   // ← 新增
 	}
 
 	// ===== 永无幼年 + 生成即装备诅咒马铠 =====

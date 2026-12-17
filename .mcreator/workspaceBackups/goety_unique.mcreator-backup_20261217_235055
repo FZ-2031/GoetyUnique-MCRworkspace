@@ -1803,18 +1803,6 @@
       }
     },
     {
-      "name": "Tame",
-      "type": "command",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "tame",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/goetyunique/command/TameCommand.java"
-        ]
-      }
-    },
-    {
       "name": "TameCommand",
       "type": "procedure",
       "compiles": true,
@@ -2884,15 +2872,62 @@
       }
     },
     {
-      "name": "MinibossBarAdder",
-      "type": "item",
+      "name": "MinibossBarCommand",
+      "type": "procedure",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "miniboss_bar_adder",
+      "registry_name": "miniboss_bar_command",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/MinibossBarCommandProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "MinibossBarCommandRemove",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miniboss_bar_command_remove",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/MinibossBarCommandRemoveProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GoetyuniqueCommand",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goetyunique_command",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/goetyunique/item/MinibossBarAdderItem.java",
-          "src/main/resources/assets/goety_unique/models/item/miniboss_bar_adder.json"
+          "src/main/java/net/mcreator/goetyunique/command/GoetyuniqueCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "BossMusicHandler",
+      "type": "code",
+      "compiles": false,
+      "locked_code": true,
+      "registry_name": "boss_music_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/BossMusicHandler.java"
         ]
       }
     }
@@ -3220,8 +3255,7 @@
       "item.goety_unique.haunted_horse_armor_spawn_egg": "Haunted Horse Armor Spawn Egg",
       "entity.goety_unique.haunted_horse_armor": "Haunted Horse Armor",
       "item.goety_unique.cursed_horse_armor": "Cursed Horse Armor",
-      "item.goety_unique.close_ranger": "Close Ranger",
-      "item.goety_unique.miniboss_bar_adder": "Miniboss Bar Adder"
+      "item.goety_unique.close_ranger": "Close Ranger"
     },
     "zh_cn": {
       "subtitles.entity.soulbolt.shoot": "施法",
@@ -3308,8 +3342,7 @@
       "item.goety_unique.haunted_horse_armor_spawn_egg": "缠魂马铠刷怪蛋",
       "entity.goety_unique.haunted_horse_armor": "缠魂马铠",
       "item.goety_unique.cursed_horse_armor": "诅咒金属马铠",
-      "item.goety_unique.close_ranger": "近战游侠弩",
-      "item.goety_unique.miniboss_bar_adder": "Miniboss Bar Adder"
+      "item.goety_unique.close_ranger": "近战游侠弩"
     }
   },
   "metadata": {

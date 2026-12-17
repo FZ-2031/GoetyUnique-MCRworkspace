@@ -15,6 +15,7 @@ import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.commands.Commands;
 
 import net.mcreator.goetyunique.procedures.TameCommandProcedure;
+import net.mcreator.goetyunique.procedures.MinibossBarCommandRemoveProcedure;
 import net.mcreator.goetyunique.procedures.MinibossBarCommandProcedure;
 
 import java.util.HashMap;
@@ -22,7 +23,7 @@ import java.util.HashMap;
 import com.mojang.brigadier.arguments.StringArgumentType;
 
 @Mod.EventBusSubscriber
-public class TameCommand {
+public class GoetyuniqueCommandCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
 		event.getDispatcher().register(Commands.literal("goetyunique").requires(s -> s.hasPermission(2)).then(
@@ -68,7 +69,7 @@ public class TameCommand {
 
 					TameCommandProcedure.execute(arguments);
 					return 0;
-				})))).then(Commands.literal("minibossbar").then(Commands.argument("target", EntityArgument.entities()).then(Commands.argument("arguments", StringArgumentType.greedyString()).executes(arguments -> {
+				})))).then(Commands.literal("minibossbar").then(Commands.literal("add").then(Commands.argument("target", EntityArgument.entities()).then(Commands.argument("arguments", StringArgumentType.greedyString()).executes(arguments -> {
 					Level world = arguments.getSource().getUnsidedLevel();
 					double x = arguments.getSource().getPosition().x();
 					double y = arguments.getSource().getPosition().y();
@@ -110,7 +111,49 @@ public class TameCommand {
 
 					MinibossBarCommandProcedure.execute(arguments);
 					return 0;
-				}))));
+				}))).then(Commands.literal("remove").then(Commands.argument("target", EntityArgument.entities()).then(Commands.argument("arguments", StringArgumentType.greedyString()).executes(arguments -> {
+					Level world = arguments.getSource().getUnsidedLevel();
+					double x = arguments.getSource().getPosition().x();
+					double y = arguments.getSource().getPosition().y();
+					double z = arguments.getSource().getPosition().z();
+					Entity entity = arguments.getSource().getEntity();
+					if (entity == null && world instanceof ServerLevel _servLevel)
+						entity = FakePlayerFactory.getMinecraft(_servLevel);
+					Direction direction = Direction.DOWN;
+					if (entity != null)
+						direction = entity.getDirection();
+					HashMap<String, String> cmdparams = new HashMap<>();
+					int index = -1;
+					for (String param : arguments.getInput().split("\\s+")) {
+						if (index >= 0)
+							cmdparams.put(Integer.toString(index), param);
+						index++;
+					}
+
+					MinibossBarCommandRemoveProcedure.execute(arguments);
+					return 0;
+				})).executes(arguments -> {
+					Level world = arguments.getSource().getUnsidedLevel();
+					double x = arguments.getSource().getPosition().x();
+					double y = arguments.getSource().getPosition().y();
+					double z = arguments.getSource().getPosition().z();
+					Entity entity = arguments.getSource().getEntity();
+					if (entity == null && world instanceof ServerLevel _servLevel)
+						entity = FakePlayerFactory.getMinecraft(_servLevel);
+					Direction direction = Direction.DOWN;
+					if (entity != null)
+						direction = entity.getDirection();
+					HashMap<String, String> cmdparams = new HashMap<>();
+					int index = -1;
+					for (String param : arguments.getInput().split("\\s+")) {
+						if (index >= 0)
+							cmdparams.put(Integer.toString(index), param);
+						index++;
+					}
+
+					MinibossBarCommandRemoveProcedure.execute(arguments);
+					return 0;
+				})))));
 	}
 
 }

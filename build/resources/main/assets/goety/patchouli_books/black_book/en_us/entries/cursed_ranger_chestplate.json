@@ -15,12 +15,12 @@
       "type": "goety:ritual",
       "recipe": "goety_unique:cursed_ranger_chestplate_craft"
     },
- {
-      "type": "patchouli:text",
-      "text": "§o"A protective chestplate with thick pauldrons to deflect ranged attacks." Note--the source of this description is unknown as it differs from the actual item."
-    }
+{
+  "type": "patchouli:text",
+  "text": "§o\"A protective chestplate with thick pauldrons to deflect ranged attacks.\"§r Note--the source of this description is unknown as it differs from the actual item."
+}
  ],
   "extra_recipe_mappings": {
-    "goety_unique:cursed_ranger_chestplate": 3
+    "goety_unique:cursed_ranger_chestplate": 2
   }
 }

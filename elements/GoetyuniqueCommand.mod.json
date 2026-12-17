@@ -1,0 +1,10 @@
+{
+  "_fv": 79,
+  "_type": "command",
+  "definition": {
+    "commandName": "goetyunique",
+    "type": "STANDARD",
+    "permissionLevel": "2",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"618\" y=\"157\"><next><block type=\"literal\"><field name=\"name\">tame</field><statement name=\"args\"><block type=\"entity\"><field name=\"name\">tamed</field><field name=\"type\">entity</field><statement name=\"args\"><block type=\"entity\"><field name=\"name\">tamer</field><field name=\"type\">entity</field><statement name=\"args\"><block type=\"old_command\"><field name=\"procedure\">TameCommand</field></block></statement></block></statement></block></statement><next><block type=\"literal\"><field name=\"name\">minibossbar</field><statement name=\"args\"><block type=\"literal\"><field name=\"name\">add</field><statement name=\"args\"><block type=\"entity\"><field name=\"name\">target</field><field name=\"type\">entities</field><statement name=\"args\"><block type=\"old_command\"><field name=\"procedure\">MinibossBarCommand</field></block></statement></block></statement><next><block type=\"literal\"><field name=\"name\">remove</field><statement name=\"args\"><block type=\"entity\"><field name=\"name\">target</field><field name=\"type\">entities</field><statement name=\"args\"><block type=\"old_command\"><field name=\"procedure\">MinibossBarCommandRemove</field></block></statement></block></statement></block></next></block></statement></block></next></block></next></block></xml>"
+  }
+}
