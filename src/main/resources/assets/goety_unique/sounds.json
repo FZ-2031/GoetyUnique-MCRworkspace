@@ -142,5 +142,23 @@
         "stream": false
       }
     ]
+  },
+  "item.call_of_the_void.fuse_shot": {
+    "subtitle": "subtitles.item.call_of_the_void.fuse_shot",
+    "sounds": [
+      {
+        "name": "goety_unique:callofthevoidshoot",
+        "stream": false
+      }
+    ]
+  },
+  "block.dark_altar.pick.call_of_the_void": {
+    "subtitle": "subtitles.block.dark_altar.pick.call_of_the_void",
+    "sounds": [
+      {
+        "name": "goety_unique:callofthevoiddrop",
+        "stream": false
+      }
+    ]
   }
 }

@@ -29,10 +29,10 @@ public class OverchargedLevelsProcedure {
 		if (entity == null)
 			return 0;
 		if (entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(GoetyUniqueModMobEffects.OVERCHARGE.get())) {
-			if ((entity instanceof LivingEntity _entUseItem1 ? _entUseItem1.getUseItem() : ItemStack.EMPTY).getItem() instanceof BowItem) {
+			if ((entity instanceof LivingEntity _entUseTicks1 ? _entUseTicks1.getTicksUsingItem() : 0) > 0 && (entity instanceof LivingEntity _entUseItem2 ? _entUseItem2.getUseItem() : ItemStack.EMPTY).getItem() instanceof BowItem) {
 				entity.getPersistentData().putDouble("overchargelevels",
 						Math.min((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(GoetyUniqueModMobEffects.OVERCHARGE.get()) ? _livEnt.getEffect(GoetyUniqueModMobEffects.OVERCHARGE.get()).getAmplifier() : 0) + 1,
-								(entity instanceof LivingEntity _entUseTicks4 ? _entUseTicks4.getTicksUsingItem() : 0) / 20d));
+								(entity instanceof LivingEntity _entUseTicks5 ? _entUseTicks5.getTicksUsingItem() : 0) / 20d));
 			}
 		}
 		return entity.getPersistentData().getDouble("overchargelevels");

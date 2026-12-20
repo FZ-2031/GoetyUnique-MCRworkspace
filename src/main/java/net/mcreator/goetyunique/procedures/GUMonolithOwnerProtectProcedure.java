@@ -20,15 +20,12 @@ import java.util.UUID;
 public class GUMonolithOwnerProtectProcedure {
 
     /** 保护半径改为 32 格 */
-    private static final double RANGE = 32.0D;
+    private static final double RANGE = 128.0D;
 
     private static final String MONOLITH_ID = "goety:obsidian_monolith";
 
     @SubscribeEvent
     public static void onLivingAttack(LivingAttackEvent event) {
-        // 启示录已加载时不生效（保护逻辑让给它）
-        if (ModList.get() != null && ModList.get().isLoaded("goety_revelation"))
-            return;
         LivingEntity victim = event.getEntity();
         Level level = victim.level();
         if (level.isClientSide())

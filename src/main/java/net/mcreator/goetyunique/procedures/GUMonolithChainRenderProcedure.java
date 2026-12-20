@@ -21,6 +21,7 @@ import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 
+import java.lang.reflect.Method;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
@@ -35,10 +36,57 @@ public class GUMonolithChainRenderProcedure {
 
     private static final String MONOLITH_ID = "goety:obsidian_monolith";
 
-    /** 主人是使徒时不画——本体渲染器已经会给使徒画锁链，避免重复 */
+    /** 主人是使徒时不画——本体渲染器永远会给使徒画锁链，避免重复 */
     private static final String APOSTLE_ID = "goety:apostle";
 
-    private static final double MAX_DIST = 32.0D;
+    private static final double MAX_DIST = 128.0D;
+
+    // ============ Goety 本体锁链渲染的"接管检测"（反射，避免编译期依赖） ============
+    // 本体渲染器只在 客户端 clientId 已回填(>-1) 且 !isEmerging() 时才画链。
+    // 我们只在它画不了的情况下补画：钻出期间、以及主人进世界超 1 秒后
+    // 才生成的巨柱（回填窗口永久关闭，clientId 保持 -1，重进存档也不会画）。
+    private static volatile boolean hooksChecked = false;
+    private static Class<?> ioOwnedClass, monolithClass;
+    private static Method mGetOwnerClientId, mIsEmerging;
+
+    private static void initGoetyHooks() {
+        if (hooksChecked)
+            return;
+        synchronized (GUMonolithChainRenderProcedure.class) {
+            if (hooksChecked)
+                return;
+            try {
+                ioOwnedClass = Class.forName("com.Polarice3.Goety.api.entities.IOwned");
+                mGetOwnerClientId = ioOwnedClass.getMethod("getOwnerClientId");
+            } catch (Throwable ignored) {
+            }
+            try {
+                monolithClass = Class.forName("com.Polarice3.Goety.common.entities.neutral.AbstractMonolith");
+                mIsEmerging = monolithClass.getMethod("isEmerging");
+            } catch (Throwable ignored) {
+            }
+            hooksChecked = true;
+        }
+    }
+
+    /** 返回 true = Goety 本体会画这条链，我们跳过；false = 本体画不了，我们补位 */
+    private static boolean goetyWillDraw(Entity e) {
+        initGoetyHooks();
+        if (ioOwnedClass != null && ioOwnedClass.isInstance(e)) {
+            try {
+                int clientId = (Integer) mGetOwnerClientId.invoke(e);
+                if (clientId <= -1)
+                    return false; // clientId 未回填：本体这个会话永远不画 → 我们画
+                // clientId 已回填：钻出期间本体还不画 → 我们画；钻出后本体接管 → 跳过
+                if (monolithClass != null && monolithClass.isInstance(e))
+                    return !(Boolean) mIsEmerging.invoke(e);
+                return true;
+            } catch (Throwable ignored) {
+                return false;
+            }
+        }
+        return false;
+    }
 
     @SubscribeEvent
     public static void onRenderLevelStage(RenderLevelStageEvent event) {
@@ -46,9 +94,6 @@ public class GUMonolithChainRenderProcedure {
             return;
         // 贴图在 Goety jar 里，没装就不画（避免紫黑棋盘格）
         if (ModList.get() == null || !ModList.get().isLoaded("goety"))
-            return;
-        // 启示录已加载时不画，锁链渲染让给它
-        if (ModList.get().isLoaded("goety_revelation"))
             return;
         Minecraft mc = Minecraft.getInstance();
         ClientLevel level = mc.level;
@@ -77,6 +122,9 @@ public class GUMonolithChainRenderProcedure {
                 continue;
             // 主人是使徒时不画——本体渲染器已经会给使徒画锁链，避免重复
             if (APOSTLE_ID.equals(ForgeRegistries.ENTITY_TYPES.getKey(owner.getType()).toString()))
+                continue;
+            // Goety 本体会画的情况交给本体，我们只补它画不了的窗口
+            if (goetyWillDraw(e))
                 continue;
 
             // 与本体渲染器完全一致的几何：两端锚身体中心，面向摄像机，半宽 0.25

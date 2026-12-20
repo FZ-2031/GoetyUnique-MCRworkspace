@@ -33,6 +33,10 @@ public class GUItemLoresProcedure {
 					+ ("\n" + ("\u00A79" + (Component.translatable("info.goety_unique.thundering_arrow_amplifier").getString() + "" + (new java.text.DecimalFormat("##.##").format(1 + itemstack.getOrCreateTag().getDouble("amplifier")) + ""
 							+ ("\n" + ("\u00A79" + (Component.translatable("info.goety_unique.thundering_arrow_duration").getString() + "" + new java.text.DecimalFormat("##.##").format(2 + itemstack.getOrCreateTag().getDouble("duration"))))))))));
 		}
+		if (itemstack.getItem() == GoetyUniqueModItems.CALL_OF_THE_VOID.get()) {
+			return ("\u00A75" + Component.translatable("info.goety_unique.call_of_the_void1").getString()) + ""
+					+ ("\n" + (Component.translatable("info.goety_unique.call_of_the_void2").getString() + "" + new java.text.DecimalFormat("##.##").format(itemstack.getOrCreateTag().getDouble("ShotsToTrigger"))));
+		}
 		return "";
 	}
 }

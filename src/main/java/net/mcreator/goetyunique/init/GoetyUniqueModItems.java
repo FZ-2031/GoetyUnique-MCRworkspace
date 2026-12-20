@@ -25,6 +25,7 @@ import net.mcreator.goetyunique.procedures.NoArrowsProcedure;
 import net.mcreator.goetyunique.procedures.ItemsActivatedProcedure;
 import net.mcreator.goetyunique.procedures.CrossbowChargedProcedure;
 import net.mcreator.goetyunique.procedures.CorruptedCrossbowBeamsProcedure;
+import net.mcreator.goetyunique.procedures.CallOfTheVoidChargesProcedure;
 import net.mcreator.goetyunique.procedures.BowTicksProcedure;
 import net.mcreator.goetyunique.item.VoidedArrowItem;
 import net.mcreator.goetyunique.item.VoidQuiverItem;
@@ -43,6 +44,7 @@ import net.mcreator.goetyunique.item.CursedRangerItem;
 import net.mcreator.goetyunique.item.CursedHorseArmorItem;
 import net.mcreator.goetyunique.item.CorruptedCrossbowItem;
 import net.mcreator.goetyunique.item.CloseRangerItem;
+import net.mcreator.goetyunique.item.CallOfTheVoidItem;
 import net.mcreator.goetyunique.item.CacaphonousCleaverItem;
 import net.mcreator.goetyunique.item.AmethystAlloyIngotItem;
 import net.mcreator.goetyunique.GoetyUniqueMod;
@@ -82,6 +84,8 @@ public class GoetyUniqueModItems {
 	public static final RegistryObject<Item> HAUNTED_HORSE_ARMOR_SPAWN_EGG = REGISTRY.register("haunted_horse_armor_spawn_egg", () -> new ForgeSpawnEggItem(GoetyUniqueModEntities.HAUNTED_HORSE_ARMOR, -14403518, -14732739, new Item.Properties()));
 	public static final RegistryObject<Item> CURSED_HORSE_ARMOR = REGISTRY.register("cursed_horse_armor", CursedHorseArmorItem::new);
 	public static final RegistryObject<Item> CLOSE_RANGER = REGISTRY.register("close_ranger", CloseRangerItem::new);
+	public static final RegistryObject<Item> VOID_GOLEM_SPAWN_EGG = REGISTRY.register("void_golem_spawn_egg", () -> new ForgeSpawnEggItem(GoetyUniqueModEntities.VOID_GOLEM, -16777216, -13434778, new Item.Properties()));
+	public static final RegistryObject<Item> CALL_OF_THE_VOID = REGISTRY.register("call_of_the_void", CallOfTheVoidItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items
@@ -112,6 +116,8 @@ public class GoetyUniqueModItems {
 					(itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CorruptedCrossbowBeamsProcedure.execute(itemStackToRender));
 			ItemProperties.register(CLOSE_RANGER.get(), ResourceLocation.parse("goety_unique:close_ranger_ticks"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) BowTicksProcedure.execute(entity, itemStackToRender));
 			ItemProperties.register(CLOSE_RANGER.get(), ResourceLocation.parse("goety_unique:close_ranger_charged"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CrossbowChargedProcedure.execute(itemStackToRender));
+			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_ticks"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) BowTicksProcedure.execute(entity, itemStackToRender));
+			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_charges"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CallOfTheVoidChargesProcedure.execute(itemStackToRender));
 		});
 	}
 }

@@ -36,6 +36,9 @@
       },
       {
         "value": "CUSTOM:CloseRanger"
+      },
+      {
+        "value": "CUSTOM:CallOfTheVoid"
       }
     ],
     "isTreasureEnchantment": false,

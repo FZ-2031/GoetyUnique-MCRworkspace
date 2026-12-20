@@ -40,4 +40,8 @@ public class GoetyUniqueModSounds {
 			() -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "block.dark_altar.pick.void_quiver")));
 	public static final RegistryObject<SoundEvent> ITEM_POWERBOW_SHOOT = REGISTRY.register("item.powerbow.shoot", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "item.powerbow.shoot")));
 	public static final RegistryObject<SoundEvent> ITEM_EILTEPOWERBOW_SHOOT = REGISTRY.register("item.eiltepowerbow.shoot", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "item.eiltepowerbow.shoot")));
+	public static final RegistryObject<SoundEvent> ITEM_CALL_OF_THE_VOID_FUSE_SHOT = REGISTRY.register("item.call_of_the_void.fuse_shot",
+			() -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "item.call_of_the_void.fuse_shot")));
+	public static final RegistryObject<SoundEvent> BLOCK_DARK_ALTAR_PICK_CALL_OF_THE_VOID = REGISTRY.register("block.dark_altar.pick.call_of_the_void",
+			() -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "block.dark_altar.pick.call_of_the_void")));
 }

@@ -2930,6 +2930,112 @@
           "src/main/java/net/mcreator/goetyunique/BossMusicHandler.java"
         ]
       }
+    },
+    {
+      "name": "VoidGolem",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "void_golem",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/void_golem_spawn_egg.json",
+          "src/main/java/net/mcreator/goetyunique/entity/VoidGolemEntity.java",
+          "src/main/java/net/mcreator/goetyunique/client/renderer/VoidGolemRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "CallOfTheVoidCharges",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "call_of_the_void_charges",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/CallOfTheVoidChargesProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CallOfTheVoid",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "call_of_the_void",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void_5.json",
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void_3.json",
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void_0.json",
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void_2.json",
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void_1.json",
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void.json",
+          "src/main/resources/assets/goety_unique/models/item/call_of_the_void_4.json",
+          "src/main/java/net/mcreator/goetyunique/item/CallOfTheVoidItem.java"
+        ]
+      }
+    },
+    {
+      "name": "FusedShotDisplayCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fused_shot_display_condition",
+      "metadata": {
+        "return_type": "logic",
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/FusedShotDisplayConditionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FusedShotDisplayText",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fused_shot_display_text",
+      "metadata": {
+        "return_type": "string",
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/FusedShotDisplayTextProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FusedShotDisplay",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fused_shot_display",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/screens/FusedShotDisplayOverlay.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -3061,6 +3167,22 @@
       ],
       "category": "neutral",
       "subtitle": "Elite Power Bow Shoots"
+    },
+    {
+      "name": "item.call_of_the_void.fuse_shot",
+      "files": [
+        "callofthevoidshoot"
+      ],
+      "category": "neutral",
+      "subtitle": "Fused Shot from Call of The Void"
+    },
+    {
+      "name": "block.dark_altar.pick.call_of_the_void",
+      "files": [
+        "callofthevoiddrop"
+      ],
+      "category": "neutral",
+      "subtitle": "String of Call of The Void Echoes"
     }
   ],
   "tag_elements": {
@@ -3166,7 +3288,9 @@
       "ChiseledPolishedObsidianLight",
       "ObsidianBeacon",
       "CursedRanger",
-      "HauntedHorseArmor"
+      "HauntedHorseArmor",
+      "VoidGolem",
+      "CallOfTheVoid"
     ]
   },
   "language_map": {
@@ -3255,7 +3379,15 @@
       "item.goety_unique.haunted_horse_armor_spawn_egg": "Haunted Horse Armor Spawn Egg",
       "entity.goety_unique.haunted_horse_armor": "Haunted Horse Armor",
       "item.goety_unique.cursed_horse_armor": "Cursed Horse Armor",
-      "item.goety_unique.close_ranger": "Close Ranger"
+      "item.goety_unique.close_ranger": "Close Ranger",
+      "entity.goety_unique.void_golem": "Void Golem",
+      "item.goety_unique.void_golem_spawn_egg": "Void Golem Spawn Egg",
+      "item.goety_unique.call_of_the_void": "Call Of The Void",
+      "subtitles.item.call_of_the_void.fuse_shot": "Fused Shot from Call of The Void",
+      "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes",
+      "hud.goety_unique.fused_shot": "Fused Shot:",
+      "info.goety_unique.call_of_the_void2": "Shots Left To Trigger:",
+      "info.goety_unique.call_of_the_void1": "Void-Fused Shot"
     },
     "zh_cn": {
       "subtitles.entity.soulbolt.shoot": "施法",
@@ -3342,7 +3474,15 @@
       "item.goety_unique.haunted_horse_armor_spawn_egg": "缠魂马铠刷怪蛋",
       "entity.goety_unique.haunted_horse_armor": "缠魂马铠",
       "item.goety_unique.cursed_horse_armor": "诅咒金属马铠",
-      "item.goety_unique.close_ranger": "近战游侠弩"
+      "item.goety_unique.close_ranger": "近战游侠弩",
+      "entity.goety_unique.void_golem": "虚空巨像",
+      "item.goety_unique.void_golem_spawn_egg": "虚空巨像刷怪蛋",
+      "item.goety_unique.call_of_the_void": "虚空召唤",
+      "subtitles.item.call_of_the_void.fuse_shot": "虚空召唤：火线射击",
+      "subtitles.block.dark_altar.pick.call_of_the_void": "虚空召唤：弓弦回响",
+      "hud.goety_unique.fused_shot": "火线射击：",
+      "info.goety_unique.call_of_the_void2": "距离触发还需要射箭：",
+      "info.goety_unique.call_of_the_void1": "虚空·火线射击"
     }
   },
   "metadata": {

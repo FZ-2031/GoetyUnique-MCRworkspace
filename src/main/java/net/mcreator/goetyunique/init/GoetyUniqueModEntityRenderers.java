@@ -10,6 +10,7 @@ import net.minecraftforge.api.distmarker.Dist;
 
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 
+import net.mcreator.goetyunique.client.renderer.VoidGolemRenderer;
 import net.mcreator.goetyunique.client.renderer.VoidArrowRenderer;
 import net.mcreator.goetyunique.client.renderer.ThunderArrowRenderer;
 import net.mcreator.goetyunique.client.renderer.SoulBoltRenderer;
@@ -30,5 +31,6 @@ public class GoetyUniqueModEntityRenderers {
 		event.registerEntityRenderer(GoetyUniqueModEntities.DEATH_ARROW.get(), DeathArrowRenderer::new);
 		event.registerEntityRenderer(GoetyUniqueModEntities.SOUL_PROJECTILE.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(GoetyUniqueModEntities.HAUNTED_HORSE_ARMOR.get(), HauntedHorseArmorRenderer::new);
+		event.registerEntityRenderer(GoetyUniqueModEntities.VOID_GOLEM.get(), VoidGolemRenderer::new);
 	}
 }

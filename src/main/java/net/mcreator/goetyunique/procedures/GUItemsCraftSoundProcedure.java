@@ -113,6 +113,16 @@ public class GUItemsCraftSoundProcedure {
 					}
 					return;
 				}
+				if (item.getItem() == GoetyUniqueModItems.CALL_OF_THE_VOID.get()) {
+					if (world instanceof Level _level) {
+						if (!_level.isClientSide()) {
+							_level.playSound(null, BlockPos.containing(x, y + 1, z), ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety_unique:block.dark_altar.pick.call_of_the_void")), SoundSource.BLOCKS, 2, 1);
+						} else {
+							_level.playLocalSound(x, (y + 1), z, ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety_unique:block.dark_altar.pick.call_of_the_void")), SoundSource.BLOCKS, 2, 1, false);
+						}
+					}
+					return;
+				}
 			}
 		}
 	}

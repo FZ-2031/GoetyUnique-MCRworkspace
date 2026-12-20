@@ -1,0 +1,120 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "goety_unique:item/callofthevoid1"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -80,
+        260,
+        -40
+      ],
+      "translation": [
+        -1,
+        -2,
+        2.5
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -80,
+        -280,
+        40
+      ],
+      "translation": [
+        -1,
+        -2,
+        2.5
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_unique:call_of_the_void_ticks": 1,
+        "goety_unique:call_of_the_void_charges": 0
+      },
+      "model": "goety_unique:item/call_of_the_void_0"
+    },
+    {
+      "predicate": {
+        "goety_unique:call_of_the_void_ticks": 3,
+        "goety_unique:call_of_the_void_charges": 0
+      },
+      "model": "goety_unique:item/call_of_the_void_1"
+    },
+    {
+      "predicate": {
+        "goety_unique:call_of_the_void_ticks": 4,
+        "goety_unique:call_of_the_void_charges": 0
+      },
+      "model": "goety_unique:item/call_of_the_void_2"
+    },
+    {
+      "predicate": {
+        "goety_unique:call_of_the_void_ticks": 1,
+        "goety_unique:call_of_the_void_charges": 1
+      },
+      "model": "goety_unique:item/call_of_the_void_3"
+    },
+    {
+      "predicate": {
+        "goety_unique:call_of_the_void_ticks": 3,
+        "goety_unique:call_of_the_void_charges": 1
+      },
+      "model": "goety_unique:item/call_of_the_void_4"
+    },
+    {
+      "predicate": {
+        "goety_unique:call_of_the_void_ticks": 4,
+        "goety_unique:call_of_the_void_charges": 1
+      },
+      "model": "goety_unique:item/call_of_the_void_5"
+    }
+  ]
+}

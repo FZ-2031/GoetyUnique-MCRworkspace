@@ -15,6 +15,7 @@ import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Entity;
 
+import net.mcreator.goetyunique.entity.VoidGolemEntity;
 import net.mcreator.goetyunique.entity.VoidArrowEntity;
 import net.mcreator.goetyunique.entity.ThunderArrowEntity;
 import net.mcreator.goetyunique.entity.SoulProjectileEntity;
@@ -46,6 +47,10 @@ public class GoetyUniqueModEntities {
 			EntityType.Builder.<HauntedHorseArmorEntity>of(HauntedHorseArmorEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(HauntedHorseArmorEntity::new)
 
 					.sized(1.3964844f, 1.6f));
+	public static final RegistryObject<EntityType<VoidGolemEntity>> VOID_GOLEM = register("void_golem",
+			EntityType.Builder.<VoidGolemEntity>of(VoidGolemEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(VoidGolemEntity::new)
+
+					.sized(2.7f, 3.9f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
@@ -57,11 +62,13 @@ public class GoetyUniqueModEntities {
 	public static void init(FMLCommonSetupEvent event) {
 		event.enqueueWork(() -> {
 			HauntedHorseArmorEntity.init();
+			VoidGolemEntity.init();
 		});
 	}
 
 	@SubscribeEvent
 	public static void registerAttributes(EntityAttributeCreationEvent event) {
 		event.put(HAUNTED_HORSE_ARMOR.get(), HauntedHorseArmorEntity.createAttributes().build());
+		event.put(VOID_GOLEM.get(), VoidGolemEntity.createAttributes().build());
 	}
 }

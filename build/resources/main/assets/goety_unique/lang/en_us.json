@@ -83,5 +83,13 @@
   "item.goety_unique.haunted_horse_armor_spawn_egg": "Haunted Horse Armor Spawn Egg",
   "entity.goety_unique.haunted_horse_armor": "Haunted Horse Armor",
   "item.goety_unique.cursed_horse_armor": "Cursed Horse Armor",
-  "item.goety_unique.close_ranger": "Close Ranger"
+  "item.goety_unique.close_ranger": "Close Ranger",
+  "entity.goety_unique.void_golem": "Void Golem",
+  "item.goety_unique.void_golem_spawn_egg": "Void Golem Spawn Egg",
+  "item.goety_unique.call_of_the_void": "Call Of The Void",
+  "subtitles.item.call_of_the_void.fuse_shot": "Fused Shot from Call of The Void",
+  "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes",
+  "hud.goety_unique.fused_shot": "Fused Shot:",
+  "info.goety_unique.call_of_the_void2": "Shots Left To Trigger:",
+  "info.goety_unique.call_of_the_void1": "Void-Fused Shot"
 }

@@ -45,5 +45,7 @@ public class GoetyUniqueModTabs {
 				tabData.accept(GoetyUniqueModBlocks.OBSIDIAN_BEACON.get().asItem());
 				tabData.accept(GoetyUniqueModItems.CURSED_RANGER_CHESTPLATE.get());
 				tabData.accept(GoetyUniqueModItems.HAUNTED_HORSE_ARMOR_SPAWN_EGG.get());
+				tabData.accept(GoetyUniqueModItems.VOID_GOLEM_SPAWN_EGG.get());
+				tabData.accept(GoetyUniqueModItems.CALL_OF_THE_VOID.get());
 			}).withSearchBar().build());
 }
