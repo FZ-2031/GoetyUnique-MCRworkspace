@@ -35,7 +35,7 @@ public class GUItemLoresProcedure {
 		}
 		if (itemstack.getItem() == GoetyUniqueModItems.CALL_OF_THE_VOID.get()) {
 			return ("\u00A75" + Component.translatable("info.goety_unique.call_of_the_void1").getString()) + ""
-					+ ("\n" + (Component.translatable("info.goety_unique.call_of_the_void2").getString() + "" + new java.text.DecimalFormat("##.##").format(itemstack.getOrCreateTag().getDouble("ShotsToTrigger"))));
+					+ ("\n" + (Component.translatable("info.goety_unique.call_of_the_void2").getString() + "" + new java.text.DecimalFormat("##.##").format(itemstack.getOrCreateTag().getDouble("FusedShots"))));
 		}
 		return "";
 	}

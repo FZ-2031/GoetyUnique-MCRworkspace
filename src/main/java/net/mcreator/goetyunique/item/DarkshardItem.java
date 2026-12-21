@@ -56,7 +56,7 @@ public class DarkshardItem extends SwordItem {
 			public Ingredient getRepairIngredient() {
 				return Ingredient.of(new ItemStack(Blocks.AMETHYST_CLUSTER));
 			}
-		}, 3, -3.4f, new Item.Properties());
+		}, 7, -3.4f, new Item.Properties());
 	}
 
 	@Override

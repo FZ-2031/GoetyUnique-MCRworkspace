@@ -20,17 +20,18 @@ public class GoetyUniqueModTabs {
 				tabData.accept(GoetyUniqueModItems.FORGING_CORE.get());
 				tabData.accept(GoetyUniqueModItems.DUPLICATION_CORE.get());
 				tabData.accept(GoetyUniqueModItems.CACAPHONOUS_CLEAVER.get());
+				tabData.accept(GoetyUniqueModItems.DARKSHARD.get());
 				tabData.accept(GoetyUniqueModItems.POWER_BOW.get());
 				tabData.accept(GoetyUniqueModItems.ELITE_POWER_BOW.get());
+				tabData.accept(GoetyUniqueModItems.CALL_OF_THE_VOID.get());
 				tabData.accept(GoetyUniqueModItems.SOUL_CROSSBOW.get());
-				tabData.accept(GoetyUniqueModItems.CORRUPTED_CROSSBOW.get());
 				tabData.accept(GoetyUniqueModItems.CLOSE_RANGER.get());
+				tabData.accept(GoetyUniqueModItems.CORRUPTED_CROSSBOW.get());
 				tabData.accept(GoetyUniqueModItems.LIGHTNING_QUIVER.get());
 				tabData.accept(GoetyUniqueModItems.THUNDERING_ARROW.get());
 				tabData.accept(GoetyUniqueModItems.VOID_QUIVER.get());
 				tabData.accept(GoetyUniqueModItems.VOIDED_ARROW.get());
 				tabData.accept(GoetyUniqueModItems.GIANT_FIREWORK_ROCKET.get());
-				tabData.accept(GoetyUniqueModItems.DARKSHARD.get());
 				tabData.accept(GoetyUniqueModBlocks.POLISHED_OBSIDIAN.get().asItem());
 				tabData.accept(GoetyUniqueModBlocks.POLISHED_OBSIDIAN_STAIRS.get().asItem());
 				tabData.accept(GoetyUniqueModBlocks.POLISHED_OBSIDIAN_SLAB.get().asItem());
@@ -46,6 +47,5 @@ public class GoetyUniqueModTabs {
 				tabData.accept(GoetyUniqueModItems.CURSED_RANGER_CHESTPLATE.get());
 				tabData.accept(GoetyUniqueModItems.HAUNTED_HORSE_ARMOR_SPAWN_EGG.get());
 				tabData.accept(GoetyUniqueModItems.VOID_GOLEM_SPAWN_EGG.get());
-				tabData.accept(GoetyUniqueModItems.CALL_OF_THE_VOID.get());
 			}).withSearchBar().build());
 }

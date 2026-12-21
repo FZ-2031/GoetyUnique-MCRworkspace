@@ -50,9 +50,9 @@ public class GUArrowModificationsProcedure {
 				if (launcher != null) {
 					if (!(ForgeRegistries.ENTITY_TYPES.getKey(entity.getType()).toString()).equals("goety:void_shock_bomb")) {
 						if ((launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.CALL_OF_THE_VOID.get()) {
-							shots = (launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrCreateTag().getDouble("ShotsToTrigger");
-							if (shots >= 1) {
-								(launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("ShotsToTrigger", (shots - 1));
+							shots = (launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrCreateTag().getDouble("FusedShots");
+							if (shots < 5 - Math.min(3, (launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()))) {
+								(launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("FusedShots", (shots + 1));
 							} else {
 								if (world instanceof Level _level) {
 									if (!_level.isClientSide()) {
@@ -64,6 +64,7 @@ public class GUArrowModificationsProcedure {
 								if (world instanceof Level _level && !_level.isClientSide()) {
 									EntityType<?> _bombType = ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("goety:void_shock_bomb"));
 									if (_bombType != null) {
+										// ---------- 第一发：始终发射 ----------
 										Entity _bomb = _bombType.create(_level);
 										if (_bomb != null) {
 											_bomb.moveTo(x, y, z, entity.getYRot(), entity.getXRot());
@@ -80,10 +81,64 @@ public class GUArrowModificationsProcedure {
 											}
 											_level.addFreshEntity(_bomb);
 										}
+										// ---------- 条件：副手是 Goety 法杖(IWand)且法术类型为 void ----------
+										boolean _extra = false;
+										if (launcher instanceof LivingEntity _living) {
+											ItemStack _offhand = _living.getOffhandItem();
+											java.util.ArrayDeque<Class<?>> _queue = new java.util.ArrayDeque<>();
+											_queue.add(_offhand.getItem().getClass());
+											Class<?> _wandIf = null;
+											while (!_queue.isEmpty() && _wandIf == null) {
+												Class<?> _c = _queue.poll();
+												if ("com.Polarice3.Goety.api.items.magic.IWand".equals(_c.getName())) {
+													_wandIf = _c;
+												} else {
+													if (_c.getSuperclass() != null)
+														_queue.add(_c.getSuperclass());
+													for (Class<?> _i : _c.getInterfaces())
+														_queue.add(_i);
+												}
+											}
+											if (_wandIf != null) {
+												try {
+													Object _type = _wandIf.getMethod("getSpellType").invoke(_offhand.getItem());
+													String _name;
+													try {
+														_name = (String) _type.getClass().getMethod("getBaseName").invoke(_type);
+													} catch (Exception _e2) {
+														_name = ((Enum<?>) _type).name();
+													}
+													_extra = "void".equalsIgnoreCase(_name);
+												} catch (Exception _e) {
+													_extra = false;
+												}
+											}
+										}
+										// ---------- 额外两发：暮色森林上/下箭关系（同点、垂直速度 ±0.15）----------
+										if (_extra) {
+											Vec3 _base = entity.getDeltaMovement();
+											for (int j = -1; j <= 1; j += 2) {
+												Entity _bomb2 = _bombType.create(_level);
+												if (_bomb2 != null) {
+													_bomb2.moveTo(x, y, z, entity.getYRot(), entity.getXRot());
+													_bomb2.setDeltaMovement(_base.add(0.0D, 0.0075D * 20.0D * j, 0.0D));
+													if (_bomb2 instanceof net.minecraft.world.entity.projectile.Projectile _proj2) {
+														_proj2.setOwner(launcher);
+														try {
+															java.lang.reflect.Method _m1 = _bomb2.getClass().getMethod("setOwnerId", java.util.UUID.class);
+															_m1.invoke(_bomb2, launcher.getUUID());
+															java.lang.reflect.Method _m2 = _bomb2.getClass().getMethod("setOwnerClientId", int.class);
+															_m2.invoke(_bomb2, launcher.getId());
+														} catch (Exception _e) {
+														}
+													}
+													_level.addFreshEntity(_bomb2);
+												}
+											}
+										}
 									}
 								}
-								(launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("ShotsToTrigger",
-										(5 - Math.min(3, (launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()))));
+								(launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("FusedShots", 0);
 								if (event != null && event.isCancelable()) {
 									event.setCanceled(true);
 								} else if (event != null && event.hasResult()) {
@@ -94,9 +149,9 @@ public class GUArrowModificationsProcedure {
 						} else if ((launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.CALL_OF_THE_VOID.get()
 								&& ((launcher instanceof LivingEntity _mainhand ? (_mainhand.getMainHandItem().getUseDuration() == 0 || _mainhand.getMainHandItem().isEdible()) : false)
 										|| launcher instanceof Player _plrCldCheck16 && _plrCldCheck16.getCooldowns().isOnCooldown((launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()))) {
-							shots = (launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getOrCreateTag().getDouble("ShotsToTrigger");
-							if (shots >= 1) {
-								(launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("ShotsToTrigger", (shots - 1));
+							shots = (launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getOrCreateTag().getDouble("FusedShots");
+							if (shots < 5 - Math.min(3, (launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()))) {
+								(launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("FusedShots", (shots + 1));
 							} else {
 								if (world instanceof Level _level) {
 									if (!_level.isClientSide()) {
@@ -126,8 +181,7 @@ public class GUArrowModificationsProcedure {
 										}
 									}
 								}
-								(launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("ShotsToTrigger",
-										(5 - Math.min(3, (launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()))));
+								(launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getOrCreateTag().putDouble("FusedShots", 0);
 								if (event != null && event.isCancelable()) {
 									event.setCanceled(true);
 								} else if (event != null && event.hasResult()) {
@@ -137,7 +191,7 @@ public class GUArrowModificationsProcedure {
 							}
 						}
 					}
-					if ((entity instanceof Projectile _projEnt ? _projEnt.getDeltaMovement().length() : 0) >= 2.9 || !(launcher instanceof Player)) {
+					if ((entity instanceof Projectile _projEnt ? _projEnt.getDeltaMovement().length() : 0) >= 2.99 || !(launcher instanceof Player)) {
 						if (launcher instanceof LivingEntity _livEnt28 && _livEnt28.hasEffect(GoetyUniqueModMobEffects.OVERCHARGE.get())) {
 							overchargelevels = Math.max(1, launcher.getPersistentData().getDouble("overchargelevels"));
 							entity.setDeltaMovement(new Vec3((entity.getDeltaMovement().x() * overchargelevels), (entity.getDeltaMovement().y() * overchargelevels), (entity.getDeltaMovement().z() * overchargelevels)));
@@ -151,7 +205,7 @@ public class GUArrowModificationsProcedure {
 							}
 						}
 						if ((launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.POWER_BOW.get()) {
-							entity.setDeltaMovement(new Vec3((entity.getDeltaMovement().x() * 2), (entity.getDeltaMovement().y() * 2), (entity.getDeltaMovement().z() * 2)));
+							entity.setDeltaMovement(new Vec3((entity.getDeltaMovement().x() * 1.6), (entity.getDeltaMovement().y() * 1.6), (entity.getDeltaMovement().z() * 1.6)));
 							if (world instanceof Level _level) {
 								if (!_level.isClientSide()) {
 									_level.playSound(null, BlockPos.containing(x, y, z), ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety_unique:item.powerbow.shoot")), SoundSource.NEUTRAL, 1, 1);
@@ -162,7 +216,7 @@ public class GUArrowModificationsProcedure {
 						} else if ((launcher instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.POWER_BOW.get()
 								&& ((launcher instanceof LivingEntity _mainhand ? (_mainhand.getMainHandItem().getUseDuration() == 0 || _mainhand.getMainHandItem().isEdible()) : false)
 										|| launcher instanceof Player _plrCldCheck46 && _plrCldCheck46.getCooldowns().isOnCooldown((launcher instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()))) {
-							entity.setDeltaMovement(new Vec3((entity.getDeltaMovement().x() * 2), (entity.getDeltaMovement().y() * 2), (entity.getDeltaMovement().z() * 2)));
+							entity.setDeltaMovement(new Vec3((entity.getDeltaMovement().x() * 1.6), (entity.getDeltaMovement().y() * 1.6), (entity.getDeltaMovement().z() * 1.6)));
 							if (world instanceof Level _level) {
 								if (!_level.isClientSide()) {
 									_level.playSound(null, BlockPos.containing(x, y, z), ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety_unique:item.powerbow.shoot")), SoundSource.NEUTRAL, 1, 1);

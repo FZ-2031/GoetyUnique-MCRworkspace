@@ -2956,6 +2956,10 @@
           {
             "name": "itemstack",
             "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ],
         "return_type": "number",
@@ -2968,7 +2972,7 @@
       "name": "CallOfTheVoid",
       "type": "item",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "call_of_the_void",
       "metadata": {
         "files": [
@@ -3014,10 +3018,26 @@
           {
             "name": "entity",
             "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ],
         "files": [
           "src/main/java/net/mcreator/goetyunique/procedures/FusedShotDisplayTextProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FusedShotDisplay",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fused_shot_display",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/client/screens/FusedShotDisplayOverlay.java"
         ]
       }
     }
@@ -3248,17 +3268,18 @@
       "ForgingCore",
       "DuplicationCore",
       "CacaphonousCleaver",
+      "Darkshard",
       "PowerBow",
       "ElitePowerBow",
+      "CallOfTheVoid",
       "SoulCrossbow",
-      "CorruptedCrossbow",
       "CloseRanger",
+      "CorruptedCrossbow",
       "LightningQuiver",
       "ThunderingArrow",
       "VoidQuiver",
       "VoidedArrow",
       "GiantFireworkRocket",
-      "Darkshard",
       "PolishedObsidian",
       "PolishedObsidianStairs",
       "PolishedObsidianSlab",
@@ -3273,8 +3294,7 @@
       "ObsidianBeacon",
       "CursedRanger",
       "HauntedHorseArmor",
-      "VoidGolem",
-      "CallOfTheVoid"
+      "VoidGolem"
     ]
   },
   "language_map": {
@@ -3368,7 +3388,10 @@
       "item.goety_unique.void_golem_spawn_egg": "Void Golem Spawn Egg",
       "item.goety_unique.call_of_the_void": "Call Of The Void",
       "subtitles.item.call_of_the_void.fuse_shot": "Fused Shot from Call of The Void",
-      "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes"
+      "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes",
+      "hud.goety_unique.fused_shot": "Fused Shot:",
+      "info.goety_unique.call_of_the_void2": "Shots Fired:",
+      "info.goety_unique.call_of_the_void1": "Void-Fused Shot"
     },
     "zh_cn": {
       "subtitles.entity.soulbolt.shoot": "施法",
@@ -3458,9 +3481,12 @@
       "item.goety_unique.close_ranger": "近战游侠弩",
       "entity.goety_unique.void_golem": "虚空巨像",
       "item.goety_unique.void_golem_spawn_egg": "虚空巨像刷怪蛋",
-      "item.goety_unique.call_of_the_void": "Call Of The Void",
-      "subtitles.item.call_of_the_void.fuse_shot": "Fused Shot from Call of The Void",
-      "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes"
+      "item.goety_unique.call_of_the_void": "虚空召唤",
+      "subtitles.item.call_of_the_void.fuse_shot": "虚空召唤：火线射击",
+      "subtitles.block.dark_altar.pick.call_of_the_void": "虚空召唤：弓弦回响",
+      "hud.goety_unique.fused_shot": "火线射击：",
+      "info.goety_unique.call_of_the_void2": "已发射的次数:",
+      "info.goety_unique.call_of_the_void1": "虚空·火线射击"
     }
   },
   "metadata": {

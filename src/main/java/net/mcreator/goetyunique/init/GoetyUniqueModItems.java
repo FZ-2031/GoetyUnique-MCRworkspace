@@ -117,7 +117,8 @@ public class GoetyUniqueModItems {
 			ItemProperties.register(CLOSE_RANGER.get(), ResourceLocation.parse("goety_unique:close_ranger_ticks"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) BowTicksProcedure.execute(entity, itemStackToRender));
 			ItemProperties.register(CLOSE_RANGER.get(), ResourceLocation.parse("goety_unique:close_ranger_charged"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CrossbowChargedProcedure.execute(itemStackToRender));
 			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_ticks"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) BowTicksProcedure.execute(entity, itemStackToRender));
-			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_charges"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CallOfTheVoidChargesProcedure.execute(itemStackToRender));
+			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_charges"),
+					(itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CallOfTheVoidChargesProcedure.execute(entity != null ? entity.level() : clientWorld, itemStackToRender));
 		});
 	}
 }
