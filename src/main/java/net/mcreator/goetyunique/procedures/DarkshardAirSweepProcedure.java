@@ -7,16 +7,26 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
+import net.minecraftforge.common.ForgeMod;
 import net.minecraftforge.api.distmarker.Dist;
 
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.goetyunique.init.GoetyUniqueModItems;
@@ -25,6 +35,7 @@ import net.mcreator.goetyunique.GoetyUniqueMod;
 import javax.annotation.Nullable;
 
 import java.util.function.Supplier;
+import java.util.Comparator;
 
 @Mod.EventBusSubscriber(value = {Dist.CLIENT})
 public class DarkshardAirSweepProcedure {
@@ -68,56 +79,44 @@ public class DarkshardAirSweepProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
-		Entity e = null;
-		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.DARKSHARD.get()) {
-			e = entity;
-			if (e instanceof net.minecraft.world.entity.player.Player && !e.level().isClientSide() && ((net.minecraft.world.entity.player.Player) e).getAttackStrengthScale(0.5F) > 0.9F && entity.onGround()) {
-				if (world instanceof Level _level) {
-					if (!_level.isClientSide()) {
-						_level.playSound(null, BlockPos.containing(x, y, z), ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("entity.player.attack.sweep")), SoundSource.NEUTRAL, 1, 1);
-					} else {
-						_level.playLocalSound(x, y, z, ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("entity.player.attack.sweep")), SoundSource.NEUTRAL, 1, 1, false);
+		boolean found = false;
+		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.DARKSHARD.get()
+				|| (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == GoetyUniqueModItems.BROADSWORD.get()) {
+			if (entity instanceof net.minecraft.world.entity.player.Player && !entity.level().isClientSide() && ((net.minecraft.world.entity.player.Player) entity).getAttackStrengthScale(0.5F) > 0.9F && entity.onGround()) {
+				{
+					final Vec3 _center = new Vec3(x, y, z);
+					for (Entity entityiterator : world.getEntitiesOfClass(Entity.class,
+							new AABB(_center, _center).inflate(
+									(2 * (entity instanceof LivingEntity _livingEntity5 && _livingEntity5.getAttributes().hasAttribute(ForgeMod.ENTITY_REACH.get()) ? _livingEntity5.getAttribute(ForgeMod.ENTITY_REACH.get()).getValue() : 0)) / 2d),
+							e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+						if (entityiterator != entity && entityiterator instanceof LivingEntity _tgt && entity instanceof LivingEntity _src && !(_tgt instanceof net.minecraft.world.entity.decoration.ArmorStand _as && _as.isMarker())
+								&& !_src.isAlliedTo(_tgt) && !_tgt.isAlliedTo(_src) && _src.getLookAngle().normalize().dot(new Vec3(_tgt.getX() - _src.getX(), _tgt.getY(0.5) - _src.getY(0.5), _tgt.getZ() - _src.getZ()).normalize()) > 0.5) {
+							if (Math.sqrt(Math.pow(entity.getY() - entityiterator.getY(), 2) + Math.pow(entity.getX() - entityiterator.getX(), 2) + Math.pow(entity.getZ() - entityiterator.getZ(), 2)) <= (entity instanceof LivingEntity _livingEntity12
+									&& _livingEntity12.getAttributes().hasAttribute(ForgeMod.ENTITY_REACH.get()) ? _livingEntity12.getAttribute(ForgeMod.ENTITY_REACH.get()).getValue() : 0)) {
+								found = true;
+								entityiterator.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.PLAYER_ATTACK), entity),
+										(float) ((1 + 0.25 * (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getEnchantmentLevel(Enchantments.SWEEPING_EDGE))
+												* (entity instanceof LivingEntity _livingEntity15 && _livingEntity15.getAttributes().hasAttribute(Attributes.ATTACK_DAMAGE) ? _livingEntity15.getAttribute(Attributes.ATTACK_DAMAGE).getValue() : 0)));
+							}
+						}
 					}
 				}
-				net.minecraft.world.entity.player.Player player = (net.minecraft.world.entity.player.Player) e;
-				net.minecraft.world.item.ItemStack stack = player.getMainHandItem();
-				net.minecraft.world.entity.LivingEntity exempt = null;
-				float baseDamage = (float) player.getAttributeValue(net.minecraft.world.entity.ai.attributes.Attributes.ATTACK_DAMAGE);
-				int sweepingLevel = net.minecraft.world.item.enchantment.EnchantmentHelper.getEnchantmentLevel(net.minecraft.world.item.enchantment.Enchantments.SWEEPING_EDGE, player);
-				double range = 2.0D;
-				double entityReach = player.getAttributeValue(net.minecraftforge.common.ForgeMod.ENTITY_REACH.get());
-				net.minecraft.world.phys.AABB sweepBox = player.getBoundingBox().inflate(range, 0.25D, range);
-				boolean hitAny = false;
-				for (net.minecraft.world.entity.LivingEntity target : player.level().getEntitiesOfClass(net.minecraft.world.entity.LivingEntity.class, sweepBox)) {
-					if (target == player || target == exempt)
-						continue;
-					if (target instanceof net.minecraft.world.entity.decoration.ArmorStand && ((net.minecraft.world.entity.decoration.ArmorStand) target).isMarker())
-						continue;
-					if (!player.canAttack(target) || player.isAlliedTo(target) || target.isAlliedTo(player))
-						continue;
-					if (player.distanceToSqr(target) > net.minecraft.util.Mth.square(range + entityReach))
-						continue;
-					float bonus = net.minecraft.world.item.enchantment.EnchantmentHelper.getDamageBonus(stack, target.getMobType());
-					int capped = Math.min(sweepingLevel, 10);
-					float damage = (baseDamage + bonus) * (1.0F + capped * 0.1F);
-					float yaw = player.getYRot() * ((float) Math.PI / 180F);
-					target.knockback(0.4F, net.minecraft.util.Mth.sin(yaw), -net.minecraft.util.Mth.cos(yaw));
-					target.hurt(player.damageSources().playerAttack(player), damage);
-					hitAny = true;
+				if (found) {
+					if (world instanceof Level _level) {
+						if (!_level.isClientSide()) {
+							_level.playSound(null, BlockPos.containing(x, y, z), ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety_unique:block.dark_altar.pick.claymore")), SoundSource.NEUTRAL, 1, 1);
+						} else {
+							_level.playLocalSound(x, y, z, ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse("goety_unique:block.dark_altar.pick.claymore")), SoundSource.NEUTRAL, 1, 1, false);
+						}
+					}
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.SWEEP_ATTACK, (x + entity.getLookAngle().x), (y + entity.getLookAngle().y + 0.75 * entity.getBbHeight()), (z + entity.getLookAngle().z), 1, 0, 0, 0, 0);
 				}
-				if (hitAny) {
-					player.sweepAttack();
-				}
-				float yawRad = player.getYRot() * ((float) Math.PI / 180F);
-				for (int i = -2; i <= 2; i++) {
-					float a = yawRad + i * 0.28F;
-					double px = player.getX() - net.minecraft.util.Mth.sin(a) * 2.2D;
-					double pz = player.getZ() + net.minecraft.util.Mth.cos(a) * 2.2D;
-					double vx = -net.minecraft.util.Mth.sin(a) * 0.25D;
-					double vz = net.minecraft.util.Mth.cos(a) * 0.25D;
-					((net.minecraft.server.level.ServerLevel) player.level()).sendParticles(net.minecraft.core.particles.ParticleTypes.SWEEP_ATTACK, px, player.getY(0.5D), pz, 0, vx, 0.0D, vz, 0.0D);
-				}
+			} else {
+				return;
 			}
+		} else {
+			return;
 		}
 	}
 }

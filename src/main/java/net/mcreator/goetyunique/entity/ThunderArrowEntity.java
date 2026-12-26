@@ -77,7 +77,7 @@ public class ThunderArrowEntity extends AbstractArrow implements ItemSupplier {
 	@Override
 	public void onHitEntity(EntityHitResult entityHitResult) {
 		super.onHitEntity(entityHitResult);
-		ThunderingEffectProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ(), entityHitResult.getEntity(), this);
+		ThunderingEffectProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ(), entityHitResult.getEntity(), this,this.getOwner());
 	}
 		@Override
 	public void onHitBlock(net.minecraft.world.phys.BlockHitResult blockHitResult) {

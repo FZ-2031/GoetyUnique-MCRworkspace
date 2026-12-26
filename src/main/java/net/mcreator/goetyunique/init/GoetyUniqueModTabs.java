@@ -19,8 +19,12 @@ public class GoetyUniqueModTabs {
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.goety_unique.goety_unique")).icon(() -> new ItemStack(GoetyUniqueModItems.GOETY_UNIQUE_ICON.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(GoetyUniqueModItems.FORGING_CORE.get());
 				tabData.accept(GoetyUniqueModItems.DUPLICATION_CORE.get());
-				tabData.accept(GoetyUniqueModItems.CACAPHONOUS_CLEAVER.get());
+				tabData.accept(GoetyUniqueModItems.SINISTER_SWORD.get());
+				tabData.accept(GoetyUniqueModItems.LULLABY_BLADE.get());
+				tabData.accept(GoetyUniqueModItems.BROADSWORD.get());
 				tabData.accept(GoetyUniqueModItems.DARKSHARD.get());
+				tabData.accept(GoetyUniqueModItems.WHIRLWIND_AXE.get());
+				tabData.accept(GoetyUniqueModItems.CACAPHONOUS_CLEAVER.get());
 				tabData.accept(GoetyUniqueModItems.POWER_BOW.get());
 				tabData.accept(GoetyUniqueModItems.ELITE_POWER_BOW.get());
 				tabData.accept(GoetyUniqueModItems.CALL_OF_THE_VOID.get());

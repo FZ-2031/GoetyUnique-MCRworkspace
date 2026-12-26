@@ -1,0 +1,8 @@
+{
+  "_fv": 79,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"550\" y=\"239\"><field name=\"trigger\">entity_attacked</field><next><block type=\"controls_if\"><mutation else=\"1\"></mutation><value name=\"IF0\"><block type=\"entity_haspotioneffect\"><field name=\"potion\">CUSTOM:DeepFear</field><value name=\"entity\"><block type=\"entity_from_deps\"></block></value></block></value><statement name=\"DO0\"><block type=\"controls_if\"><value name=\"IF0\"><block type=\"damagesource_is_tagged_in\"><value name=\"damagesource\"><block type=\"damagesource_from_deps\"></block></value><value name=\"tag\"><block type=\"text\"><field name=\"TEXT\">minecraft:witch_resistant_to</field></block></value></block></value><statement name=\"DO0\"><block type=\"controls_if\"><value name=\"IF0\"><block type=\"java_code_get\"><field name=\"CODE\">damagesource != null &amp;&amp; damagesource.getMsgId().equals(\"goety.phobia\")&amp;#10;</field></block></value><statement name=\"DO0\"><block type=\"controls_if\"><value name=\"IF0\"><block type=\"logic_entity_compare\"><field name=\"entity\">EntityLiving</field><value name=\"compareTo\"><block type=\"entity_from_deps\"></block></value></block></value><statement name=\"DO0\"><block type=\"java_code\"><field name=\"CODE\">((LivingEntity) entity).invulnerableTime = 0;&amp;#10;</field></block></statement></block></statement></block></statement></block></statement><statement name=\"ELSE\"><block type=\"java_code\"><field name=\"CODE\">return;</field></block></statement></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

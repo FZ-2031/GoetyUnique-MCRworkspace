@@ -27,12 +27,15 @@ import net.mcreator.goetyunique.procedures.CrossbowChargedProcedure;
 import net.mcreator.goetyunique.procedures.CorruptedCrossbowBeamsProcedure;
 import net.mcreator.goetyunique.procedures.CallOfTheVoidChargesProcedure;
 import net.mcreator.goetyunique.procedures.BowTicksProcedure;
+import net.mcreator.goetyunique.item.WhirlwindAxeItem;
 import net.mcreator.goetyunique.item.VoidedArrowItem;
 import net.mcreator.goetyunique.item.VoidQuiverItem;
 import net.mcreator.goetyunique.item.ThunderingArrowItem;
 import net.mcreator.goetyunique.item.SoulProjectileIconItem;
 import net.mcreator.goetyunique.item.SoulCrossbowItem;
+import net.mcreator.goetyunique.item.SinisterSwordItem;
 import net.mcreator.goetyunique.item.PowerBowItem;
+import net.mcreator.goetyunique.item.LullabyBladeItem;
 import net.mcreator.goetyunique.item.LightningQuiverItem;
 import net.mcreator.goetyunique.item.GoetyUniqueIconItem;
 import net.mcreator.goetyunique.item.GiantFireworkRocketItem;
@@ -46,6 +49,7 @@ import net.mcreator.goetyunique.item.CorruptedCrossbowItem;
 import net.mcreator.goetyunique.item.CloseRangerItem;
 import net.mcreator.goetyunique.item.CallOfTheVoidItem;
 import net.mcreator.goetyunique.item.CacaphonousCleaverItem;
+import net.mcreator.goetyunique.item.BroadswordItem;
 import net.mcreator.goetyunique.item.AmethystAlloyIngotItem;
 import net.mcreator.goetyunique.GoetyUniqueMod;
 
@@ -86,6 +90,10 @@ public class GoetyUniqueModItems {
 	public static final RegistryObject<Item> CLOSE_RANGER = REGISTRY.register("close_ranger", CloseRangerItem::new);
 	public static final RegistryObject<Item> VOID_GOLEM_SPAWN_EGG = REGISTRY.register("void_golem_spawn_egg", () -> new ForgeSpawnEggItem(GoetyUniqueModEntities.VOID_GOLEM, -16777216, -13434778, new Item.Properties()));
 	public static final RegistryObject<Item> CALL_OF_THE_VOID = REGISTRY.register("call_of_the_void", CallOfTheVoidItem::new);
+	public static final RegistryObject<Item> BROADSWORD = REGISTRY.register("broadsword", BroadswordItem::new);
+	public static final RegistryObject<Item> SINISTER_SWORD = REGISTRY.register("sinister_sword", SinisterSwordItem::new);
+	public static final RegistryObject<Item> LULLABY_BLADE = REGISTRY.register("lullaby_blade", LullabyBladeItem::new);
+	public static final RegistryObject<Item> WHIRLWIND_AXE = REGISTRY.register("whirlwind_axe", WhirlwindAxeItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items

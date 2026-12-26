@@ -30,7 +30,7 @@ public class FletchingTableForQuiversMenu extends AbstractContainerMenu implemen
 	public final Map<String, Object> menuState = new HashMap<>() {
 		@Override
 		public Object put(String key, Object value) {
-			if (!this.containsKey(key) && this.size() >= 9)
+			if (!this.containsKey(key) && this.size() >= 10)
 				return null;
 			return super.put(key, value);
 		}
@@ -85,26 +85,26 @@ public class FletchingTableForQuiversMenu extends AbstractContainerMenu implemen
 					});
 			}
 		}
-		this.customSlots.put(0, this.addSlot(new SlotItemHandler(internal, 0, 26, 28) {
+		this.customSlots.put(0, this.addSlot(new SlotItemHandler(internal, 0, 44, 28) {
 			private final int slot = 0;
 			private int x = FletchingTableForQuiversMenu.this.x;
 			private int y = FletchingTableForQuiversMenu.this.y;
 		}));
-		this.customSlots.put(1, this.addSlot(new SlotItemHandler(internal, 1, 80, 28) {
+		this.customSlots.put(1, this.addSlot(new SlotItemHandler(internal, 1, 98, 28) {
 			private final int slot = 1;
 			private int x = FletchingTableForQuiversMenu.this.x;
 			private int y = FletchingTableForQuiversMenu.this.y;
 		}));
-		this.customSlots.put(2, this.addSlot(new SlotItemHandler(internal, 2, 134, 27) {
+		this.customSlots.put(2, this.addSlot(new SlotItemHandler(internal, 2, 152, 27) {
 			private final int slot = 2;
 			private int x = FletchingTableForQuiversMenu.this.x;
 			private int y = FletchingTableForQuiversMenu.this.y;
 		}));
 		for (int si = 0; si < 3; ++si)
 			for (int sj = 0; sj < 9; ++sj)
-				this.addSlot(new Slot(inv, sj + (si + 1) * 9, 0 + 8 + sj * 18, 0 + 84 + si * 18));
+				this.addSlot(new Slot(inv, sj + (si + 1) * 9, 18 + 8 + sj * 18, 0 + 84 + si * 18));
 		for (int si = 0; si < 9; ++si)
-			this.addSlot(new Slot(inv, si, 0 + 8 + si * 18, 0 + 142));
+			this.addSlot(new Slot(inv, si, 18 + 8 + si * 18, 0 + 142));
 	}
 
 	@Override

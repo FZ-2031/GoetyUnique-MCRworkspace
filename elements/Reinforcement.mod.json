@@ -39,6 +39,12 @@
       },
       {
         "value": "CUSTOM:CallOfTheVoid"
+      },
+      {
+        "value": "CUSTOM:SinisterSword"
+      },
+      {
+        "value": "CUSTOM:LullabyBlade"
       }
     ],
     "isTreasureEnchantment": false,

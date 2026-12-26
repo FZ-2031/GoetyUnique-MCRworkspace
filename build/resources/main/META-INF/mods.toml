@@ -15,7 +15,7 @@ authors="FZ_, MCreator"
 [[dependencies.goety_unique]]
 modId="goety"
 mandatory=true
-versionRange="[2.5.60.0,)"
+versionRange="[2.5.61.1,)"
 ordering="AFTER"
 side="BOTH"
 # End of user code block mod configuration

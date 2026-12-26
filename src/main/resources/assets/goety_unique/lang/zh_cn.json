@@ -4,9 +4,9 @@
   "item.goety_unique.power_bow": "力量弓",
   "subtitles.entity.thunder_arrow.shoot": "箭：被射出",
   "info.goety_unique.soul_crossbow": "无需箭矢，消耗灵魂，消耗量取决于物品栏中最高的噬魂附魔等级",
-  "gui.goety_unique.fletching_table_for_quivers.button_fill": "装填",
+  "gui.goety_unique.fletching_table_for_quivers.button_fill": "合成",
   "enchantment.goety_unique.capacity": "容量",
-  "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "装填箭袋",
+  "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "装填箭袋与合成药箭",
   "item.goety_unique.voided_arrow": "虚空箭",
   "item.goety_unique.corrupted_crossbow": "腐化弩",
   "subtitles.entity.soulbolt.hit": "灵魂箭冲击",
@@ -91,5 +91,15 @@
   "subtitles.block.dark_altar.pick.call_of_the_void": "虚空召唤：弓弦回响",
   "hud.goety_unique.fused_shot": "火线射击：",
   "info.goety_unique.call_of_the_void2": "已发射的次数:",
-  "info.goety_unique.call_of_the_void1": "虚空·火线射击"
+  "info.goety_unique.call_of_the_void1": "虚空·火线射击",
+  "item.goety_unique.broadsword": "大剑",
+  "item.goety_unique.sinister_sword": "邪恶之剑",
+  "effect.goety_unique.deep_fear": "深层恐惧",
+  "item.goety_unique.lullaby_blade": "安眠之刃",
+  "effect.goety_unique.hypnotism": "催眠",
+  "item.goety_unique.broadsword.description_0": "Real Sweeping",
+  "item.goety_unique.whirlwind_axe": "旋风斧",
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "放入箭袋对应材料、神秘核心或贤者之石",
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "放入箭袋、要蘸药水的箭矢或药水箭",
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "放入箭矢或酿造材料"
 }

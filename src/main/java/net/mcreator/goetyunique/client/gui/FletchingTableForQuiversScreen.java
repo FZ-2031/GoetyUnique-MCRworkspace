@@ -10,6 +10,7 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.GuiGraphics;
 
 import net.mcreator.goetyunique.world.inventory.FletchingTableForQuiversMenu;
+import net.mcreator.goetyunique.procedures.FTDisplayCondition3Procedure;
 import net.mcreator.goetyunique.procedures.FTDisplayCondition2Procedure;
 import net.mcreator.goetyunique.procedures.FTDisplayCondition1Procedure;
 import net.mcreator.goetyunique.network.FletchingTableForQuiversButtonMessage;
@@ -32,7 +33,7 @@ public class FletchingTableForQuiversScreen extends AbstractContainerScreen<Flet
 		this.y = container.y;
 		this.z = container.z;
 		this.entity = container.entity;
-		this.imageWidth = 176;
+		this.imageWidth = 212;
 		this.imageHeight = 166;
 	}
 
@@ -48,7 +49,24 @@ public class FletchingTableForQuiversScreen extends AbstractContainerScreen<Flet
 	public void render(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
 		this.renderBackground(guiGraphics);
 		super.render(guiGraphics, mouseX, mouseY, partialTicks);
-		this.renderTooltip(guiGraphics, mouseX, mouseY);
+		boolean customTooltipShown = false;
+		if (FTDisplayCondition1Procedure.execute(entity))
+			if (mouseX > leftPos + 40 && mouseX < leftPos + 64 && mouseY > topPos + 24 && mouseY < topPos + 48) {
+				guiGraphics.renderTooltip(font, Component.translatable("gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien"), mouseX, mouseY);
+				customTooltipShown = true;
+			}
+		if (FTDisplayCondition2Procedure.execute(entity))
+			if (mouseX > leftPos + 95 && mouseX < leftPos + 119 && mouseY > topPos + 24 && mouseY < topPos + 48) {
+				guiGraphics.renderTooltip(font, Component.translatable("gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or"), mouseX, mouseY);
+				customTooltipShown = true;
+			}
+		if (FTDisplayCondition3Procedure.execute(entity))
+			if (mouseX > leftPos + 148 && mouseX < leftPos + 172 && mouseY > topPos + 23 && mouseY < topPos + 47) {
+				guiGraphics.renderTooltip(font, Component.translatable("gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic"), mouseX, mouseY);
+				customTooltipShown = true;
+			}
+		if (!customTooltipShown)
+			this.renderTooltip(guiGraphics, mouseX, mouseY);
 	}
 
 	@Override
@@ -57,14 +75,8 @@ public class FletchingTableForQuiversScreen extends AbstractContainerScreen<Flet
 		RenderSystem.enableBlend();
 		RenderSystem.defaultBlendFunc();
 		guiGraphics.blit(texture, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight, this.imageWidth, this.imageHeight);
-		if (FTDisplayCondition2Procedure.execute(entity)) {
-			guiGraphics.blit(ResourceLocation.parse("goety_unique:textures/screens/quiver.png"), this.leftPos + 80, this.topPos + 28, 0, 0, 16, 16, 16, 16);
-		}
-		if (FTDisplayCondition1Procedure.execute(entity)) {
-			guiGraphics.blit(ResourceLocation.parse("goety_unique:textures/screens/arrow.png"), this.leftPos + 26, this.topPos + 28, 0, 0, 16, 16, 16, 16);
-		}
-		guiGraphics.blit(ResourceLocation.parse("goety_unique:textures/screens/leftarrow.png"), this.leftPos + 46, this.topPos + 20, 0, 0, 32, 32, 32, 32);
-		guiGraphics.blit(ResourceLocation.parse("goety_unique:textures/screens/rightarrow.png"), this.leftPos + 99, this.topPos + 20, 0, 0, 32, 32, 32, 32);
+		guiGraphics.blit(ResourceLocation.parse("goety_unique:textures/screens/leftarrow.png"), this.leftPos + 64, this.topPos + 20, 0, 0, 32, 32, 32, 32);
+		guiGraphics.blit(ResourceLocation.parse("goety_unique:textures/screens/rightarrow.png"), this.leftPos + 119, this.topPos + 20, 0, 0, 32, 32, 32, 32);
 		RenderSystem.disableBlend();
 	}
 
@@ -79,7 +91,7 @@ public class FletchingTableForQuiversScreen extends AbstractContainerScreen<Flet
 
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
-		guiGraphics.drawString(this.font, Component.translatable("gui.goety_unique.fletching_table_for_quivers.label_refill_quivers"), 57, 7, -12829636, false);
+		guiGraphics.drawString(this.font, Component.translatable("gui.goety_unique.fletching_table_for_quivers.label_refill_quivers"), 8, 9, -12829636, false);
 	}
 
 	@Override
@@ -92,7 +104,7 @@ public class FletchingTableForQuiversScreen extends AbstractContainerScreen<Flet
 				GoetyUniqueMod.PACKET_HANDLER.sendToServer(new FletchingTableForQuiversButtonMessage(0, x, y, z));
 				FletchingTableForQuiversButtonMessage.handleButtonAction(entity, 0, x, y, z);
 			}
-		}).bounds(this.leftPos + 65, this.topPos + 61, 46, 20).build();
+		}).bounds(this.leftPos + 81, this.topPos + 60, 46, 20).build();
 		this.addRenderableWidget(button_fill);
 	}
 }

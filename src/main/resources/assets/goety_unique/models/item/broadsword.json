@@ -1,0 +1,56 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "item/handheld",
+    "textures": {
+      "layer0": "goety_unique:item/broadsword"
+    },
+    	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 90, 45],
+			"translation": [0.5, 7.5, 0.75],
+			"scale": [1.5, 1.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 90, -45],
+			"translation": [-0.25, 7.5, 2.25],
+			"scale": [1.5, 1.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 90, 45],
+			"translation": [0.5, 5.75, 1.5],
+			"scale": [0.9, 0.9, 0.3]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, -45],
+			"translation": [0.5, 5.75, 1.5],
+			"scale": [0.9, 0.9, 0.3]
+		},
+		"head": {
+			"translation": [-2, 12.5, 0],
+			"scale": [1, 1, 0.3333]
+		}
+	}
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "goety_unique:item/broadsword_inventory"
+      }
+    },
+    "fixed": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "goety_unique:item/broadsword_inventory"
+      }
+    },
+    "ground": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "goety_unique:item/broadsword_inventory"
+      }
+    }
+  }
+}

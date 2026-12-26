@@ -217,41 +217,60 @@ public class ObsidianBeaconTickProcedure {
 							});
 						}
 					}
-					{
-						// ---------- 先读核心 Owner ----------
-						java.util.UUID _ownerId = null;
-						net.minecraft.world.level.block.entity.BlockEntity _be = world.getBlockEntity(BlockPos.containing(x, y, z));
-						if (_be != null && _be.getPersistentData().hasUUID("Owner"))
-							_ownerId = _be.getPersistentData().getUUID("Owner");
-						// ---------- 生成 ----------
-						net.minecraft.world.entity.EntityType<?> _type = net.minecraftforge.registries.ForgeRegistries.ENTITY_TYPES.getValue(new net.minecraft.resources.ResourceLocation(register));
-						if (world instanceof ServerLevel _lvl && _type != null) {
-							double[][] _offs = {{0, 0}, {3, 0}, {-3, 0}, {0, 3}, {0, -3}, {3, 3}, {-3, 3}, {3, -3}, {-3, -3}};
-							for (double[] _o : _offs) {
-								net.minecraft.world.entity.Entity _spawn = _type.create(_lvl);
-								if (_spawn == null)
-									break;
-								_spawn.moveTo(sx + _o[0], sy, sz + _o[1], _lvl.getRandom().nextFloat() * 360.0F, 0.0F);
-								// ---------- 认主：NBT 往返法（通用，不依赖任何 mod 类） ----------
-								// saveWithoutId 产出完整存档 NBT（含 Pos），load 回灌安全；
-								// 必须放在 finalizeSpawn 之前，否则 Goety 野生判定会召唤异教徒
-								if (_ownerId != null) {
-									net.minecraft.nbt.CompoundTag _tag = _spawn.saveWithoutId(new net.minecraft.nbt.CompoundTag());
-									_tag.putUUID("Owner", _ownerId);
-									_tag.putBoolean("Tamed", true); // 原版狼/猫用
-									_tag.putBoolean("Tame", true); // 马类用
-									_spawn.load(_tag);
-								}
-								if (_spawn instanceof net.minecraft.world.entity.Mob _mob)
-									_mob.finalizeSpawn(_lvl, _lvl.getCurrentDifficultyAt(_spawn.blockPosition()), net.minecraft.world.entity.MobSpawnType.COMMAND, null, null);
-								if (!_spawn.isRemoved() && _lvl.addFreshEntity(_spawn)) {
-									spawn = _spawn;
-									break;
+					// ---------- 先读核心 Owner ----------
+					java.util.UUID _ownerId = null;
+					net.minecraft.world.level.block.entity.BlockEntity _be = world.getBlockEntity(net.minecraft.core.BlockPos.containing(x, y, z));
+					if (_be != null && _be.getPersistentData().hasUUID("Owner")) {
+						_ownerId = _be.getPersistentData().getUUID("Owner");
+					}
+					// ---------- 生成 ----------
+					net.minecraft.world.entity.EntityType<?> _type = net.minecraftforge.registries.ForgeRegistries.ENTITY_TYPES.getValue(new net.minecraft.resources.ResourceLocation(register));
+					if (world instanceof net.minecraft.server.level.ServerLevel _lvl && _type != null) {
+						double[][] _offs = {{0, 0}, {3, 0}, {-3, 0}, {0, 3}, {0, -3}, {3, 3}, {-3, 3}, {3, -3}, {-3, -3}};
+						for (double[] _o : _offs) {
+							net.minecraft.world.entity.Entity _spawn = _type.create(_lvl);
+							if (_spawn == null)
+								break;
+							_spawn.moveTo(sx + _o[0], sy, sz + _o[1], _lvl.getRandom().nextFloat() * 360.0F, 0.0F);
+							// ---------- 认主第一步：NBT 往返法（通用，不依赖任何 mod 类） ----------
+							// saveWithoutId 产出完整存档 NBT（含 Pos），load 回灌安全；
+							// 必须放在 finalizeSpawn 之前，否则 Goety 野生判定会召唤异教徒
+							if (_ownerId != null) {
+								net.minecraft.nbt.CompoundTag _tag = _spawn.saveWithoutId(new net.minecraft.nbt.CompoundTag());
+								_tag.putUUID("Owner", _ownerId);
+								_tag.putBoolean("Tamed", true); // 原版狼/猫用
+								_tag.putBoolean("Tame", true); // 马类用
+								_spawn.load(_tag);
+							}
+							// ---------- 认主第二步：Goety 数据通道（锁链渲染的关键） ----------
+							// 反射调用 IOwned.setTrueOwner(LivingEntity)：写入 OwnerId + OwnerClientId，
+							// 两个字段都是 SynchedEntityData，服务端写入后自动同步到客户端。
+							// 之前缺这一步时，clientId 只能在主人进服 20 刻内由 ownerCheck() 回填，
+							// 中途召唤的柱子永远是 -1，ObsidianMonolithRenderer 就永远不画锁链。
+							if (_ownerId != null) {
+								net.minecraft.world.entity.Entity _ownerEnt = _lvl.getPlayerByUUID(_ownerId);
+								if (_ownerEnt == null)
+									_ownerEnt = _lvl.getEntity(_ownerId);
+								if (_ownerEnt instanceof net.minecraft.world.entity.LivingEntity _ownerLiv) {
+									try {
+										Class<?> _io = Class.forName("com.Polarice3.Goety.api.entities.IOwned");
+										if (_io.isInstance(_spawn)) {
+											_io.getMethod("setTrueOwner", net.minecraft.world.entity.LivingEntity.class).invoke(_spawn, _ownerLiv);
+										}
+									} catch (Throwable _ignored) {
+									}
 								}
 							}
+							if (_spawn instanceof net.minecraft.world.entity.Mob _mob)
+								_mob.finalizeSpawn(_lvl, _lvl.getCurrentDifficultyAt(_spawn.blockPosition()), net.minecraft.world.entity.MobSpawnType.COMMAND, null, null);
+							if (!_spawn.isRemoved() && _lvl.addFreshEntity(_spawn)) {
+								spawn = _spawn;
+								break;
+							}
 						}
-						if (spawn instanceof net.minecraft.world.entity.Mob _m)
-							_m.setTarget(null);
+					}
+					if (spawn instanceof net.minecraft.world.entity.Mob _m) {
+						_m.setTarget(null);
 					}
 				}
 			} else {

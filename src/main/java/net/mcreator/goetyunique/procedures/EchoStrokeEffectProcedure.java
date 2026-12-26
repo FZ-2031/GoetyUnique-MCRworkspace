@@ -25,14 +25,15 @@ public class EchoStrokeEffectProcedure {
 				_level.sendParticles((SimpleParticleType) (GoetyUniqueModParticleTypes.ECHO_STRIKE.get()), x, (y + entity.getBbHeight() * 0.5), z, 1, 0, 0, 0, 0);
 		}
 		if (n % 30 == 0) {
-			if (entity instanceof Mob _mobEnt3 && _mobEnt3.isAggressive()) {
+			if (entity instanceof Mob _mobEnt3 && _mobEnt3.isAggressive() && (entity instanceof Mob _mobEnt ? (Entity) _mobEnt.getTarget() : null) instanceof LivingEntity _livingEntity5
+					&& _livingEntity5.getAttributes().hasAttribute(Attributes.ATTACK_DAMAGE)) {
 				entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.MOB_ATTACK), (entity instanceof Mob _mobEnt ? (Entity) _mobEnt.getTarget() : null)),
-						(float) (((entity instanceof Mob _mobEnt ? (Entity) _mobEnt.getTarget() : null) instanceof LivingEntity _livingEntity5 && _livingEntity5.getAttributes().hasAttribute(Attributes.ATTACK_DAMAGE)
-								? _livingEntity5.getAttribute(Attributes.ATTACK_DAMAGE).getValue()
-								: 0) * (0.65 + 0.15 * (entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()) ? _livEnt.getEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()).getAmplifier() : 0))));
+						(float) (((entity instanceof Mob _mobEnt ? (Entity) _mobEnt.getTarget() : null) instanceof LivingEntity _livingEntity7 && _livingEntity7.getAttributes().hasAttribute(Attributes.ATTACK_DAMAGE)
+								? _livingEntity7.getAttribute(Attributes.ATTACK_DAMAGE).getValue()
+								: 0) * (1 + 0.1 * (entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()) ? _livEnt.getEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()).getAmplifier() : 0))));
 			} else {
 				entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.MOB_ATTACK)),
-						(float) (4 * (1 + 0.2 * (entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()) ? _livEnt.getEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()).getAmplifier() : 0))));
+						(float) (10 * (1 + 0.1 * (entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()) ? _livEnt.getEffect(GoetyUniqueModMobEffects.ECHO_STROKE.get()).getAmplifier() : 0))));
 			}
 		}
 	}

@@ -830,6 +830,10 @@
             "type": "entity"
           },
           {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -999,6 +1003,10 @@
           },
           {
             "name": "immediatesourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
             "type": "entity"
           }
         ]
@@ -2601,19 +2609,6 @@
       }
     },
     {
-      "name": "GUMonolithChainRender",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "gu_monolith_chain_render",
-      "metadata": {
-        "dependencies": [],
-        "files": [
-          "src/main/java/net/mcreator/goetyunique/procedures/GUMonolithChainRenderProcedure.java"
-        ]
-      }
-    },
-    {
       "name": "GUItemLores",
       "type": "procedure",
       "compiles": true,
@@ -3040,6 +3035,199 @@
           "src/main/java/net/mcreator/goetyunique/client/screens/FusedShotDisplayOverlay.java"
         ]
       }
+    },
+    {
+      "name": "GUNBTUtils",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gunbt_utils",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/GUNBTUtils.java"
+        ]
+      }
+    },
+    {
+      "name": "Broadsword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "broadsword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/broadsword.json",
+          "src/main/java/net/mcreator/goetyunique/item/BroadswordItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SinisterSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "sinister_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/sinister_sword.json",
+          "src/main/java/net/mcreator/goetyunique/item/SinisterSwordItem.java"
+        ]
+      }
+    },
+    {
+      "name": "GUWeaponMeleeDamages",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_weapon_melee_damages",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUWeaponMeleeDamagesProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "DeepFear",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deep_fear",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/potion/DeepFearMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "DeepFearDamageEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deep_fear_damage_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/DeepFearDamageEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "LullabyBlade",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "lullaby_blade",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/goety_unique/models/item/lullaby_blade.json",
+          "src/main/java/net/mcreator/goetyunique/item/LullabyBladeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Hypnotism",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hypnotism",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/potion/HypnotismMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "HypnotismTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hypnotism_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/HypnotismTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "WhirlwindAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "whirlwind_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/WhirlwindAxeItem.java",
+          "src/main/resources/assets/goety_unique/models/item/whirlwind_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "FTDisplayCondition3",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ft_display_condition_3",
+      "metadata": {
+        "return_type": "logic",
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/FTDisplayCondition3Procedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -3243,9 +3431,13 @@
       "~CUSTOM:PolishedObsidianWall"
     ],
     "ITEMS:minecraft:axes": [
+      "~CUSTOM:WhirlwindAxe",
       "~CUSTOM:CacaphonousCleaver"
     ],
     "ITEMS:minecraft:swords": [
+      "~CUSTOM:LullabyBlade",
+      "~CUSTOM:SinisterSword",
+      "~CUSTOM:Broadsword",
       "CUSTOM:Darkshard"
     ],
     "ITEMS:forge:tools/knives": [
@@ -3267,8 +3459,12 @@
     "CUSTOM:GoetyUnique": [
       "ForgingCore",
       "DuplicationCore",
-      "CacaphonousCleaver",
+      "SinisterSword",
+      "LullabyBlade",
+      "Broadsword",
       "Darkshard",
+      "WhirlwindAxe",
+      "CacaphonousCleaver",
       "PowerBow",
       "ElitePowerBow",
       "CallOfTheVoid",
@@ -3304,9 +3500,9 @@
       "item.goety_unique.power_bow": "Power Bow",
       "subtitles.entity.thunder_arrow.shoot": "Arrow Fired",
       "info.goety_unique.soul_crossbow": "Consumes soul but ammo,  amount depends on greatest Soul Eater level of your inventory items.",
-      "gui.goety_unique.fletching_table_for_quivers.button_fill": "Fill",
+      "gui.goety_unique.fletching_table_for_quivers.button_fill": "Craft",
       "enchantment.goety_unique.capacity": "Capacity",
-      "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "Refill Quivers",
+      "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "Refill Quivers And Craft Tipped Arrows",
       "item.goety_unique.voided_arrow": "Voided Arrow",
       "item.goety_unique.corrupted_crossbow": "Corrupted Crossbow",
       "subtitles.entity.soulbolt.hit": "Soul Bolt Impact",
@@ -3391,7 +3587,17 @@
       "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes",
       "hud.goety_unique.fused_shot": "Fused Shot:",
       "info.goety_unique.call_of_the_void2": "Shots Fired:",
-      "info.goety_unique.call_of_the_void1": "Void-Fused Shot"
+      "info.goety_unique.call_of_the_void1": "Void-Fused Shot",
+      "item.goety_unique.broadsword": "Broadsword",
+      "item.goety_unique.sinister_sword": "Sinister Sword",
+      "effect.goety_unique.deep_fear": "Deep Fear",
+      "item.goety_unique.lullaby_blade": "Lullaby Blade",
+      "effect.goety_unique.hypnotism": "Hypnotism",
+      "item.goety_unique.broadsword.description_0": "Real Sweeping",
+      "item.goety_unique.whirlwind_axe": "Whirlwind Axe",
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "Insert Quiver Material, Mystic Core or Philosopher\u0027s Stone",
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "Insert Quiver , Arrow to Tip or Tipped Arrow",
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "Insert Arrow or Potion Ingredient"
     },
     "zh_cn": {
       "subtitles.entity.soulbolt.shoot": "施法",
@@ -3399,9 +3605,9 @@
       "item.goety_unique.power_bow": "力量弓",
       "subtitles.entity.thunder_arrow.shoot": "箭：被射出",
       "info.goety_unique.soul_crossbow": "无需箭矢，消耗灵魂，消耗量取决于物品栏中最高的噬魂附魔等级",
-      "gui.goety_unique.fletching_table_for_quivers.button_fill": "装填",
+      "gui.goety_unique.fletching_table_for_quivers.button_fill": "合成",
       "enchantment.goety_unique.capacity": "容量",
-      "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "装填箭袋",
+      "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "装填箭袋与合成药箭",
       "item.goety_unique.voided_arrow": "虚空箭",
       "item.goety_unique.corrupted_crossbow": "腐化弩",
       "subtitles.entity.soulbolt.hit": "灵魂箭冲击",
@@ -3486,7 +3692,17 @@
       "subtitles.block.dark_altar.pick.call_of_the_void": "虚空召唤：弓弦回响",
       "hud.goety_unique.fused_shot": "火线射击：",
       "info.goety_unique.call_of_the_void2": "已发射的次数:",
-      "info.goety_unique.call_of_the_void1": "虚空·火线射击"
+      "info.goety_unique.call_of_the_void1": "虚空·火线射击",
+      "item.goety_unique.broadsword": "大剑",
+      "item.goety_unique.sinister_sword": "邪恶之剑",
+      "effect.goety_unique.deep_fear": "深层恐惧",
+      "item.goety_unique.lullaby_blade": "安眠之刃",
+      "effect.goety_unique.hypnotism": "催眠",
+      "item.goety_unique.broadsword.description_0": "Real Sweeping",
+      "item.goety_unique.whirlwind_axe": "旋风斧",
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "放入箭袋对应材料、神秘核心或贤者之石",
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "放入箭袋、要蘸药水的箭矢或药水箭",
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "放入箭矢或酿造材料"
     }
   },
   "metadata": {

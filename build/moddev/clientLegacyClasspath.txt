@@ -111,4 +111,4 @@ C:\Users\zuowe\.mcreator\gradle\caches\modules-2\files-2.1\org.slf4j\slf4j-api\2
 C:\Users\zuowe\.mcreator\gradle\caches\modules-2\files-2.1\org.slf4j\slf4j-simple\1.7.30\e606eac955f55ecf1d8edcccba04eb8ac98088dd\slf4j-simple-1.7.30.jar
 C:\Users\zuowe\.mcreator\gradle\caches\modules-2\files-2.1\org.spongepowered\mixin\0.8.5\9d1c0c3a304ae6697ecd477218fa61b850bf57fc\mixin-0.8.5.jar
 D:\goetyunique（2）\build\moddev\artifacts\client-extra-1.20.1-47.4.29.jar
-D:\goetyunique（2）\build\moddev\artifacts\forge-1.20.1-47.4.29.jar
+D:\goetyunique（2）\build\moddev\artifacts\forge-1.20.1-47.4.29-merged.jar

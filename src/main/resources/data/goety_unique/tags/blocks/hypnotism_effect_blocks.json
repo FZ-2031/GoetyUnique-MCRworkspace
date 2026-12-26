@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:beds",
+    "#goety:sarcophagus",
+    "minecraft:respawn_anchor",
+    {
+      "id": "#goety:recall_blocks",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ender_anchor",
+      "required": false
+    }
+  ]
+}

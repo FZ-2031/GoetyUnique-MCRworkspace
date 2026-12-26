@@ -3,7 +3,7 @@
   "_type": "gui",
   "definition": {
     "type": 1,
-    "width": 176,
+    "width": 212,
     "height": 166,
     "inventoryOffsetX": 0,
     "inventoryOffsetY": 0,
@@ -15,14 +15,14 @@
         "data": {
           "name": "label_refill_quivers",
           "text": {
-            "fixedValue": "Refill Quivers"
+            "fixedValue": "Refill Quivers And Craft Tipped Arrows"
           },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 183,
-          "y": 44,
+          "x": 116,
+          "y": 46,
           "locked": false
         }
       },
@@ -86,32 +86,6 @@
       {
         "type": "image",
         "data": {
-          "image": "quiver.png",
-          "use1Xscale": false,
-          "displayCondition": {
-            "name": "FTDisplayCondition2"
-          },
-          "x": 206,
-          "y": 65,
-          "locked": false
-        }
-      },
-      {
-        "type": "image",
-        "data": {
-          "image": "arrow.png",
-          "use1Xscale": false,
-          "displayCondition": {
-            "name": "FTDisplayCondition1"
-          },
-          "x": 152,
-          "y": 65,
-          "locked": false
-        }
-      },
-      {
-        "type": "image",
-        "data": {
           "image": "leftarrow.png",
           "use1Xscale": false,
           "x": 172,
@@ -124,7 +98,7 @@
         "data": {
           "image": "rightarrow.png",
           "use1Xscale": false,
-          "x": 225,
+          "x": 227,
           "y": 57,
           "locked": false
         }
@@ -133,15 +107,66 @@
         "type": "button",
         "data": {
           "name": "button_fill",
-          "text": "Fill",
+          "text": "Craft",
           "isUndecorated": false,
           "onClick": {
             "name": "FletchingTableButton"
           },
           "width": 46,
           "height": 20,
-          "x": 191,
-          "y": 98,
+          "x": 189,
+          "y": 97,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_insert_arrow_or_potion_ingredien",
+          "text": {
+            "fixedValue": "Insert Arrow or Potion Ingredient"
+          },
+          "displayCondition": {
+            "name": "FTDisplayCondition1"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 148,
+          "y": 61,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_insert_quiver_arrow_to_tip_or",
+          "text": {
+            "fixedValue": "Insert Quiver , Arrow to Tip or Tipped Arrow"
+          },
+          "displayCondition": {
+            "name": "FTDisplayCondition2"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 203,
+          "y": 61,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_insert_quiver_material_or_mystic",
+          "text": {
+            "fixedValue": "Insert Quiver Material, Mystic Core or Philosopher's Stone"
+          },
+          "displayCondition": {
+            "name": "FTDisplayCondition3"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 256,
+          "y": 60,
           "locked": false
         }
       }

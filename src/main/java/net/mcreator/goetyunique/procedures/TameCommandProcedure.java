@@ -14,11 +14,22 @@ public class TameCommandProcedure {
 		tamed = commandParameterEntity(arguments, "tamed");
 		tamer = commandParameterEntity(arguments, "tamer");
 		if (tamed != null && tamer != null && !tamed.level().isClientSide() && tamed != tamer) {
+			// ① 原版 NBT 往返认主（TamableAnimal：狼/猫；AbstractHorse：马/驴/骆驼）
 			net.minecraft.nbt.CompoundTag tag = tamed.saveWithoutId(new net.minecraft.nbt.CompoundTag());
-			tag.putUUID("Owner", tamer.getUUID()); // UUID 转成 [I; a,b,c,d] 写入 Owner
-			tag.putBoolean("Tamed", true); // 原版 TamableAnimal（狼/猫）
-			tag.putBoolean("Tame", true); // 马/驴/骆驼等 AbstractHorse
-			tamed.load(tag); // 重新读回，Owner/Tame 即刻生效
+			tag.putUUID("Owner", tamer.getUUID());
+			tag.putBoolean("Tamed", true);
+			tag.putBoolean("Tame", true);
+			tamed.load(tag);
+			// ② Goety 仆从类反射认主（IOwned.setTrueOwner：写 OwnerClientId，锁链渲染等客户端逻辑立即可用）
+			if (tamer instanceof net.minecraft.world.entity.LivingEntity _ownerLiv) {
+				try {
+					Class<?> _io = Class.forName("com.Polarice3.Goety.api.entities.IOwned");
+					if (_io.isInstance(tamed)) {
+						_io.getMethod("setTrueOwner", net.minecraft.world.entity.LivingEntity.class).invoke(tamed, _ownerLiv);
+					}
+				} catch (Throwable _ignored) {
+				}
+			}
 			final Entity tamedFinal = tamed;
 			final Entity tamerFinal = tamer;
 			arguments.getSource().sendSuccess(() -> net.minecraft.network.chat.Component.translatable("command.goety_unique.tame1").append(tamedFinal.getName()).append(net.minecraft.network.chat.Component.translatable("command.goety_unique.tame2"))

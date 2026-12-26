@@ -566,14 +566,14 @@ public class VoidGolemEntity extends Monster {
 				}
 			} else {
 				// 每次齐射附带 4~5 发 ender_goo，与首批 snareling_shot 同刻齐发
-				if (this.attackTime == SHOOT_START) {
+				if (this.attackTime >= SHOOT_START && this.attackTime <= SHOOT_START + 9 && this.attackTime % 3 == 0 ) {
 					VoidGolemEntity.this.fireEndGooSalvo(this.target);
 				}
 				// 4 波齐射：第 10 刻起每 3 刻一波（10/13/16/19），波内 3 发 snareling_shot 同刻齐发（重复执行），共 12 发，全部在 24 刻动画内
-				if (this.attackTime >= SHOOT_START && this.attackTime <= SHOOT_START + 9 && (this.attackTime - SHOOT_START) % 3 == 0) {
-					for (int i = 0; i < 3; i++) {
+				if (this.attackTime == SHOOT_START + 9 ) {
+					
 						VoidGolemEntity.this.fireSnarelingShot(this.target);
-					}
+					
 				}
 			}
 		}
@@ -612,7 +612,7 @@ public class VoidGolemEntity extends Monster {
 	private void fireEndGooSalvo(LivingEntity target) {
 		Vec3 forward = this.getViewVector(1.0F);
 		Vec3 left = this.calculateViewVector(0.0F, this.getYRot() - 90.0F);
-		int count = 4 + this.getRandom().nextInt(2);
+		int count = 4 + this.getRandom().nextInt(3);
 		for (int i = 0; i < count; i++) {
 			double sx = this.getX() + left.x * 2.0D + forward.x * 2.0D;
 			double sy = this.getY(0.65D);

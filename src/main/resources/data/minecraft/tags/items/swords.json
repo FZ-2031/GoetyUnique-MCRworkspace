@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "goety_unique:darkshard"
+    "goety_unique:broadsword",
+    "goety_unique:darkshard",
+    "goety_unique:lullaby_blade",
+    "goety_unique:sinister_sword"
   ]
 }

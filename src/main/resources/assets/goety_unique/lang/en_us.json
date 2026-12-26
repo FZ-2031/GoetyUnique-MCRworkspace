@@ -4,9 +4,9 @@
   "item.goety_unique.power_bow": "Power Bow",
   "subtitles.entity.thunder_arrow.shoot": "Arrow Fired",
   "info.goety_unique.soul_crossbow": "Consumes soul but ammo,  amount depends on greatest Soul Eater level of your inventory items.",
-  "gui.goety_unique.fletching_table_for_quivers.button_fill": "Fill",
+  "gui.goety_unique.fletching_table_for_quivers.button_fill": "Craft",
   "enchantment.goety_unique.capacity": "Capacity",
-  "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "Refill Quivers",
+  "gui.goety_unique.fletching_table_for_quivers.label_refill_quivers": "Refill Quivers And Craft Tipped Arrows",
   "item.goety_unique.voided_arrow": "Voided Arrow",
   "item.goety_unique.corrupted_crossbow": "Corrupted Crossbow",
   "subtitles.entity.soulbolt.hit": "Soul Bolt Impact",
@@ -91,5 +91,15 @@
   "subtitles.block.dark_altar.pick.call_of_the_void": "String of Call of The Void Echoes",
   "hud.goety_unique.fused_shot": "Fused Shot:",
   "info.goety_unique.call_of_the_void2": "Shots Fired:",
-  "info.goety_unique.call_of_the_void1": "Void-Fused Shot"
+  "info.goety_unique.call_of_the_void1": "Void-Fused Shot",
+  "item.goety_unique.broadsword": "Broadsword",
+  "item.goety_unique.sinister_sword": "Sinister Sword",
+  "effect.goety_unique.deep_fear": "Deep Fear",
+  "item.goety_unique.lullaby_blade": "Lullaby Blade",
+  "effect.goety_unique.hypnotism": "Hypnotism",
+  "item.goety_unique.broadsword.description_0": "Real Sweeping",
+  "item.goety_unique.whirlwind_axe": "Whirlwind Axe",
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "Insert Quiver Material, Mystic Core or Philosopher\u0027s Stone",
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "Insert Quiver , Arrow to Tip or Tipped Arrow",
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "Insert Arrow or Potion Ingredient"
 }

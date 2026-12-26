@@ -8,7 +8,7 @@
     "texture": "darkshard",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
-    "guiTexture": "",
+    "guiTexture": "darkshard_item",
     "name": "The Darkshard",
     "specialInformation": {
       "fixedValue": []

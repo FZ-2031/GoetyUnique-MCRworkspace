@@ -71,6 +71,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly "curse.maven:goety-586095:9170420"
-    compileOnly "curse.maven:curios-309927:6418456"
+    compileOnly "curse.maven:goety-586095:9943040"      // goety-2.5.61.1.jar (1.20.1)
+    compileOnly "curse.maven:curios-309927:6418456"     // 5.14.1 不变
 }
+
