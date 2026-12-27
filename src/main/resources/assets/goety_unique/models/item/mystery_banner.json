@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "goety_unique:item/mystery_banner"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_unique:mystery_banner_wore_on_head": 1
+      },
+      "model": "goety_unique:item/mystery_banner_0"
+    }
+  ]
+}

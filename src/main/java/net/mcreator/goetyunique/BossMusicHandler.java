@@ -123,7 +123,7 @@ public class BossMusicHandler {
 		ResourceLocation post = ResourceLocation.tryParse(
 				theme.getNamespace() + ":" + theme.getPath() + "_post");
 		if (ForgeRegistries.SOUND_EVENTS.getValue(post) == null) {
-			post = ResourceLocation.tryParse("goety:boss_post_second");   // 回落共用尾声
+			post = ResourceLocation.tryParse("goety:boss_post");   // 回落共用尾声
 		}
 		SESSIONS.put(boss.getUUID(), new Session(boss, theme, post, volume, 0.825F));
 	}

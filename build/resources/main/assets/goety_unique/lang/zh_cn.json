@@ -101,5 +101,11 @@
   "item.goety_unique.whirlwind_axe": "旋风斧",
   "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "放入箭袋对应材料、神秘核心或贤者之石",
   "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "放入箭袋、要蘸药水的箭矢或药水箭",
-  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "放入箭矢或酿造材料"
+  "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "放入箭矢或酿造材料",
+  "item.goety_unique.mystery_banner": "神秘旗帜",
+  "subtitles.raid_captain_music": "",
+  "item.goety_unique.captain_spawner.description_0": "右键方块生成随机的灾厄村民小boss袭击队长",
+  "item.goety_unique.captain_spawner": "袭击队长生成器",
+  "entity.goety_unique.raid_captain_title": "袭击队长",
+  "item.goety_unique.captain_spawner.description_1": "右键符合要求的灾厄村民将其转化为小boss袭击队长"
 }

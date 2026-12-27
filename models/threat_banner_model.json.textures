@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "threat_banner_head"
+      },
+      "name": "default"
+    }
+  }
+}

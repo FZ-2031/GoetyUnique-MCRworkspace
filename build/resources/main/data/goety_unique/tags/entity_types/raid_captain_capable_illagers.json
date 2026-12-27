@@ -1,0 +1,74 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:pillager",
+    "minecraft:vindicator",
+    "goety:piker",
+    "goety:inquillager",
+    "goety:conquillager",
+    {
+      "id": "illagerinvasion:marauder",
+      "required": false
+    },
+    {
+      "id": "illagerinvasion:basher",
+      "required": false
+    },
+    {
+      "id": "illagerinvasion:provoker",
+      "required": false
+    },
+    {
+      "id": "ravageandsavage:executioner",
+      "required": false
+    },
+    {
+      "id": "ravageandsavage:griefer",
+      "required": false
+    },
+    {
+      "id": "takesapillage:archer",
+      "required": false
+    },
+    {
+      "id": "takesapillage:skirmisher",
+      "required": false
+    },
+    {
+      "id": "illageandspillage:preserver",
+      "required": false
+    },
+    {
+      "id": "illageandspillage:igniter",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:explorer",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:blaster",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:executioner",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:wild_finder",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:trumpeter",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:javelin_thrower",
+      "required": false
+    },
+    {
+      "id": "jerotesvillage:fire_spitter",
+      "required": false
+    }
+  ]
+}

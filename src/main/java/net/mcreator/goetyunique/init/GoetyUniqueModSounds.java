@@ -44,4 +44,5 @@ public class GoetyUniqueModSounds {
 			() -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "item.call_of_the_void.fuse_shot")));
 	public static final RegistryObject<SoundEvent> BLOCK_DARK_ALTAR_PICK_CALL_OF_THE_VOID = REGISTRY.register("block.dark_altar.pick.call_of_the_void",
 			() -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "block.dark_altar.pick.call_of_the_void")));
+	public static final RegistryObject<SoundEvent> RAID_CAPTAIN_MUSIC = REGISTRY.register("raid_captain_music", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("goety_unique", "raid_captain_music")));
 }

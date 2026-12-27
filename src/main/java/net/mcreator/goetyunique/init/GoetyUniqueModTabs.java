@@ -36,6 +36,7 @@ public class GoetyUniqueModTabs {
 				tabData.accept(GoetyUniqueModItems.VOID_QUIVER.get());
 				tabData.accept(GoetyUniqueModItems.VOIDED_ARROW.get());
 				tabData.accept(GoetyUniqueModItems.GIANT_FIREWORK_ROCKET.get());
+				tabData.accept(GoetyUniqueModItems.MYSTERY_BANNER.get());
 				tabData.accept(GoetyUniqueModBlocks.POLISHED_OBSIDIAN.get().asItem());
 				tabData.accept(GoetyUniqueModBlocks.POLISHED_OBSIDIAN_STAIRS.get().asItem());
 				tabData.accept(GoetyUniqueModBlocks.POLISHED_OBSIDIAN_SLAB.get().asItem());
@@ -51,5 +52,6 @@ public class GoetyUniqueModTabs {
 				tabData.accept(GoetyUniqueModItems.CURSED_RANGER_CHESTPLATE.get());
 				tabData.accept(GoetyUniqueModItems.HAUNTED_HORSE_ARMOR_SPAWN_EGG.get());
 				tabData.accept(GoetyUniqueModItems.VOID_GOLEM_SPAWN_EGG.get());
+				tabData.accept(GoetyUniqueModItems.CAPTAIN_SPAWNER.get());
 			}).withSearchBar().build());
 }

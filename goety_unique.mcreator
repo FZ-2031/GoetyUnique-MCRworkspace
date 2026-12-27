@@ -3228,6 +3228,136 @@
           "src/main/java/net/mcreator/goetyunique/procedures/FTDisplayCondition3Procedure.java"
         ]
       }
+    },
+    {
+      "name": "IsHelmetSlotItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "is_helmet_slot_item",
+      "metadata": {
+        "return_type": "number",
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/IsHelmetSlotItemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "MysteryBanner",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mystery_banner",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/MysteryBannerItem.java",
+          "src/main/resources/assets/goety_unique/models/item/mystery_banner.json",
+          "src/main/resources/assets/goety_unique/models/item/mystery_banner_0.json"
+        ]
+      }
+    },
+    {
+      "name": "MysteryBannerHandler",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mystery_banner_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/MysteryBannerHandler.java"
+        ]
+      }
+    },
+    {
+      "name": "GUMysteryBannerClientHandler",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gu_mystery_banner_client_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/GUMysteryBannerClientHandler.java"
+        ]
+      }
+    },
+    {
+      "name": "GUConfig",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gu_config",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/GUConfig.java"
+        ]
+      }
+    },
+    {
+      "name": "GURaidCaptainPromotion",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gu_raid_captain_promotion",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GURaidCaptainPromotionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GUCaptainNaturalSpawnPromotion",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gu_captain_natural_spawn_promotion",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/procedures/GUCaptainNaturalSpawnPromotionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CaptainSpawner",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "captain_spawner",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/goetyunique/item/CaptainSpawnerItem.java",
+          "src/main/resources/assets/goety_unique/models/item/captain_spawner.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -3375,12 +3505,19 @@
       ],
       "category": "neutral",
       "subtitle": "String of Call of The Void Echoes"
+    },
+    {
+      "name": "raid_captain_music",
+      "files": [
+        "raid_captain"
+      ],
+      "category": "ambient",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
     "ENTITIES:goety_unique:no_gravity_projectiles": [
-      "CUSTOM:SoulBolt",
-      "CUSTOM:GiantFirework"
+      "CUSTOM:SoulBolt"
     ],
     "ITEMS:goety_unique:quivers": [
       "CUSTOM:LightningQuiver",
@@ -3476,6 +3613,7 @@
       "VoidQuiver",
       "VoidedArrow",
       "GiantFireworkRocket",
+      "MysteryBanner",
       "PolishedObsidian",
       "PolishedObsidianStairs",
       "PolishedObsidianSlab",
@@ -3490,7 +3628,8 @@
       "ObsidianBeacon",
       "CursedRanger",
       "HauntedHorseArmor",
-      "VoidGolem"
+      "VoidGolem",
+      "CaptainSpawner"
     ]
   },
   "language_map": {
@@ -3597,7 +3736,13 @@
       "item.goety_unique.whirlwind_axe": "Whirlwind Axe",
       "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "Insert Quiver Material, Mystic Core or Philosopher\u0027s Stone",
       "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "Insert Quiver , Arrow to Tip or Tipped Arrow",
-      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "Insert Arrow or Potion Ingredient"
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "Insert Arrow or Potion Ingredient",
+      "item.goety_unique.mystery_banner": "Mystery Banner",
+      "subtitles.raid_captain_music": "",
+      "item.goety_unique.captain_spawner.description_0": "Right click a block to spawn a random mini-boss raid captain",
+      "item.goety_unique.captain_spawner": "Captain Spawner",
+      "entity.goety_unique.raid_captain_title": " Raid Capatin",
+      "item.goety_unique.captain_spawner.description_1": "Right click a capable illager to make it become a raid captain mini-boss"
     },
     "zh_cn": {
       "subtitles.entity.soulbolt.shoot": "施法",
@@ -3702,7 +3847,13 @@
       "item.goety_unique.whirlwind_axe": "旋风斧",
       "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_material_or_mystic": "放入箭袋对应材料、神秘核心或贤者之石",
       "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_quiver_arrow_to_tip_or": "放入箭袋、要蘸药水的箭矢或药水箭",
-      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "放入箭矢或酿造材料"
+      "gui.goety_unique.fletching_table_for_quivers.tooltip_insert_arrow_or_potion_ingredien": "放入箭矢或酿造材料",
+      "item.goety_unique.mystery_banner": "神秘旗帜",
+      "subtitles.raid_captain_music": "",
+      "item.goety_unique.captain_spawner.description_0": "右键方块生成随机的灾厄村民小boss袭击队长",
+      "item.goety_unique.captain_spawner": "袭击队长生成器",
+      "entity.goety_unique.raid_captain_title": "袭击队长",
+      "item.goety_unique.captain_spawner.description_1": "右键符合要求的灾厄村民将其转化为小boss袭击队长"
     }
   },
   "metadata": {

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "goetyawaken:harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:the_slicer",
+      "required": false
+    }
+  ]
+}

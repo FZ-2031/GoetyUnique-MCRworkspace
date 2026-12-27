@@ -34,7 +34,7 @@ public class DarkshardGiveEffectProcedure {
 			return;
 		if (itemstack.getItem() == GoetyUniqueModItems.DARKSHARD.get()) {
 			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-				_entity.addEffect(new MobEffectInstance(GoetyUniqueModMobEffects.ECHO_STROKE.get(), 150 + 30 * itemstack.getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()),
+				_entity.addEffect(new MobEffectInstance(GoetyUniqueModMobEffects.ECHO_STROKE.get(), 60 + 30 * itemstack.getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()),
 						1 + itemstack.getEnchantmentLevel(GoetyUniqueModEnchantments.REINFORCEMENT.get()), false, false));
 		}
 		if (sourceentity.onGround() && sourceentity instanceof net.minecraft.world.entity.player.Player && !sourceentity.level().isClientSide() && ((net.minecraft.world.entity.player.Player) sourceentity).getAttackStrengthScale(0.5F) > 0.9F) {

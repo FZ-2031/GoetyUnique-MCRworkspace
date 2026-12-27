@@ -1,0 +1,7 @@
+{
+  "parent": "goety_unique:custom/threat_banner_model",
+  "textures": {
+    "0": "goety_unique:block/threat_banner_head",
+    "particle": "goety_unique:item/threat_banner_head"
+  }
+}

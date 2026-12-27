@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "goety_unique:whirlwind_axe",
+    {
+      "id": "goetyawaken:double_axe",
+      "required": false
+    }
+  ]
+}

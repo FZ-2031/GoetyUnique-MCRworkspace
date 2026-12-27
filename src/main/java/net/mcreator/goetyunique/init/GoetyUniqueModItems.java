@@ -23,6 +23,7 @@ import net.minecraft.client.renderer.item.ItemProperties;
 import net.mcreator.goetyunique.procedures.OverchargedLevelsProcedure;
 import net.mcreator.goetyunique.procedures.NoArrowsProcedure;
 import net.mcreator.goetyunique.procedures.ItemsActivatedProcedure;
+import net.mcreator.goetyunique.procedures.IsHelmetSlotItemProcedure;
 import net.mcreator.goetyunique.procedures.CrossbowChargedProcedure;
 import net.mcreator.goetyunique.procedures.CorruptedCrossbowBeamsProcedure;
 import net.mcreator.goetyunique.procedures.CallOfTheVoidChargesProcedure;
@@ -35,6 +36,7 @@ import net.mcreator.goetyunique.item.SoulProjectileIconItem;
 import net.mcreator.goetyunique.item.SoulCrossbowItem;
 import net.mcreator.goetyunique.item.SinisterSwordItem;
 import net.mcreator.goetyunique.item.PowerBowItem;
+import net.mcreator.goetyunique.item.MysteryBannerItem;
 import net.mcreator.goetyunique.item.LullabyBladeItem;
 import net.mcreator.goetyunique.item.LightningQuiverItem;
 import net.mcreator.goetyunique.item.GoetyUniqueIconItem;
@@ -47,6 +49,7 @@ import net.mcreator.goetyunique.item.CursedRangerItem;
 import net.mcreator.goetyunique.item.CursedHorseArmorItem;
 import net.mcreator.goetyunique.item.CorruptedCrossbowItem;
 import net.mcreator.goetyunique.item.CloseRangerItem;
+import net.mcreator.goetyunique.item.CaptainSpawnerItem;
 import net.mcreator.goetyunique.item.CallOfTheVoidItem;
 import net.mcreator.goetyunique.item.CacaphonousCleaverItem;
 import net.mcreator.goetyunique.item.BroadswordItem;
@@ -94,6 +97,8 @@ public class GoetyUniqueModItems {
 	public static final RegistryObject<Item> SINISTER_SWORD = REGISTRY.register("sinister_sword", SinisterSwordItem::new);
 	public static final RegistryObject<Item> LULLABY_BLADE = REGISTRY.register("lullaby_blade", LullabyBladeItem::new);
 	public static final RegistryObject<Item> WHIRLWIND_AXE = REGISTRY.register("whirlwind_axe", WhirlwindAxeItem::new);
+	public static final RegistryObject<Item> MYSTERY_BANNER = REGISTRY.register("mystery_banner", MysteryBannerItem::new);
+	public static final RegistryObject<Item> CAPTAIN_SPAWNER = REGISTRY.register("captain_spawner", CaptainSpawnerItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items
@@ -127,6 +132,8 @@ public class GoetyUniqueModItems {
 			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_ticks"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) BowTicksProcedure.execute(entity, itemStackToRender));
 			ItemProperties.register(CALL_OF_THE_VOID.get(), ResourceLocation.parse("goety_unique:call_of_the_void_charges"),
 					(itemStackToRender, clientWorld, entity, itemEntityId) -> (float) CallOfTheVoidChargesProcedure.execute(entity != null ? entity.level() : clientWorld, itemStackToRender));
+			ItemProperties.register(MYSTERY_BANNER.get(), ResourceLocation.parse("goety_unique:mystery_banner_wore_on_head"),
+					(itemStackToRender, clientWorld, entity, itemEntityId) -> (float) IsHelmetSlotItemProcedure.execute(entity, itemStackToRender));
 		});
 	}
 }

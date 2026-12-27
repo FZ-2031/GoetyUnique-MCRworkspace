@@ -160,5 +160,13 @@
         "stream": false
       }
     ]
+  },
+  "raid_captain_music": {
+    "sounds": [
+      {
+        "name": "goety_unique:raid_captain",
+        "stream": false
+      }
+    ]
   }
 }
